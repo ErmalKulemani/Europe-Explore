@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -30,6 +31,10 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+button {
+    font-family: inherit;
 }
 
 /* HEADER */
@@ -175,6 +180,8 @@ a {
     gap: 30px;
     margin-top: 36px;
     padding: 16px 23px;
+    border: none;
+    cursor: pointer;
     background: var(--accent);
     color: #07111e;
     border-radius: 3px;
@@ -193,7 +200,7 @@ a {
     transform: translateY(-3px);
 }
 
-/* DESTINATION CARDS */
+/* DESTINATION CAROUSEL */
 
 .destinations {
     position: absolute;
@@ -203,12 +210,35 @@ a {
     transform: translateY(-43%);
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 0;
+    width: min(448px, calc(28vw + 18px));
+    min-width: 348px;
 }
+
+/* VIEWPORT */
+
+.destinations-viewport {
+    width: 100%;
+    overflow: hidden;
+    outline: none;
+}
+
+/* TRACK */
+
+.destinations-track {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: max-content;
+    will-change: transform;
+}
+
+/* DESTINATION CARDS */
 
 .destination-card {
     position: relative;
     display: block;
+    flex: 0 0 clamp(165px, 14vw, 215px);
     width: clamp(165px, 14vw, 215px);
     height: clamp(330px, 48vh, 455px);
     min-height: 330px;
@@ -244,6 +274,10 @@ a {
 
 .destination-italy .destination-image {
     background-image: url('assets/images/italy-card.jpg');
+}
+
+.destination-norway .destination-image {
+    background-image: url('assets/images/norway-card.jpg');
 }
 
 /* CARD OVERLAY */
@@ -321,6 +355,60 @@ a {
     opacity: 1;
 }
 
+/* CAROUSEL ARROWS */
+
+.carousel-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(115,197,206,0.75);
+    border-radius: 50%;
+    background: rgba(7,17,30,0.85);
+    color: var(--accent);
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.carousel-arrow:hover {
+    background: var(--accent);
+    color: #07111e;
+    border-color: var(--accent);
+}
+
+.carousel-prev {
+    left: -19px;
+}
+
+.carousel-next {
+    right: -19px;
+}
+
+/* EXPLORE BUTTON EFFECT */
+
+.destinations-viewport.destinations-attention {
+    animation: destinationsAttention 0.8s ease;
+}
+
+@keyframes destinationsAttention {
+    0% {
+        filter: brightness(1);
+    }
+
+    45% {
+        filter: brightness(1.25);
+    }
+
+    100% {
+        filter: brightness(1);
+    }
+}
+
 /* TABLET */
 
 @media (max-width: 1050px) {
@@ -336,10 +424,16 @@ a {
 
     .destinations {
         right: 4%;
+        width: 342px;
+        min-width: 342px;
+    }
+
+    .destinations-track {
         gap: 12px;
     }
 
     .destination-card {
+        flex-basis: 165px;
         width: 165px;
         height: 390px;
     }
@@ -410,14 +504,17 @@ a {
         top: auto;
         right: auto;
         transform: none;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 13px;
         width: 100%;
+        min-width: 0;
+    }
+
+    .destinations-track {
+        gap: 13px;
     }
 
     .destination-card {
-        width: 100%;
+        flex: 0 0 calc((100vw - 13vw - 13px) / 2);
+        width: calc((100vw - 13vw - 13px) / 2);
         height: 320px;
         min-height: 0;
     }
@@ -437,17 +534,29 @@ a {
         font-size: 8px;
     }
 
+    .carousel-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 13px;
+    }
+
+    .carousel-prev {
+        left: -14px;
+    }
+
+    .carousel-next {
+        right: -14px;
+    }
+
 }
 
 /* SMALL MOBILE */
 
 @media (max-width: 380px) {
 
-    .destinations {
-        grid-template-columns: 1fr;
-    }
-
     .destination-card {
+        flex-basis: calc((100vw - 13vw - 13px) / 2);
+        width: calc((100vw - 13vw - 13px) / 2);
         height: 350px;
     }
 
