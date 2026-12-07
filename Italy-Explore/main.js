@@ -14,7 +14,7 @@ const destinations = [
             it: "Scopri la Città Eterna e la sua straordinaria storia."
         },
         category: { en: "CAPITAL CITY", it: "CAPITALE" },
-        image: "../assets/images/italy/Romepanorama.jpg"
+        image: "../assets/images/Italy/Rome.jpg"
     },
     {
         name: "Venice",
@@ -25,7 +25,7 @@ const destinations = [
             it: "Esplora i canali, i palazzi storici e una bellezza senza tempo."
         },
         category: { en: "CITY OF CANALS", it: "CITTÀ DEI CANALI" },
-        image: "../assets/images/italy/Venicepanorama.jpg"
+        image: "../assets/images/Italy/Venice.jpg"
     },
     {
         name: "Florence",
@@ -36,7 +36,7 @@ const destinations = [
             it: "Scopri la città simbolo del Rinascimento."
         },
         category: { en: "ART & CULTURE", it: "ARTE E CULTURA" },
-        image: "../assets/images/italy/Florencepanorama.jpg"
+        image: "../assets/images/Italy/Florence.jpg"
     },
     {
         name: "Milan",
@@ -47,7 +47,7 @@ const destinations = [
             it: "Vivi la moda italiana, il design e la vita moderna."
         },
         category: { en: "FASHION CAPITAL", it: "CAPITALE DELLA MODA" },
-        image: "../assets/images/italy/Milanpanorama.jpg"
+        image: "../assets/images/Italy/Milan.jpg"
     },
     {
         name: "Naples",
@@ -58,7 +58,7 @@ const destinations = [
             it: "Esplora le strade autentiche, la storia e la cultura mediterranea."
         },
         category: { en: "HISTORY & CULTURE", it: "STORIA E CULTURA" },
-        image: "../assets/images/italy/Naplespanorama.jpg"
+        image: "../assets/images/Italy/Naples.jpg"
     },
     {
         name: "Pisa",
@@ -69,7 +69,7 @@ const destinations = [
             it: "Visita la celebre Torre Pendente e il centro storico."
         },
         category: { en: "ICONIC LANDMARK", it: "MONUMENTO ICONICO" },
-        image: "../assets/images/italy/Pisapanorama.jpg"
+        image: "../assets/images/Italy/Pisa.jpg"
     },
     {
         name: "Verona",
@@ -80,7 +80,7 @@ const destinations = [
             it: "Scopri le vie romantiche e l'importante eredità romana."
         },
         category: { en: "HISTORIC CITY", it: "CITTÀ STORICA" },
-        image: "../assets/images/italy/Veronapanorama.jpg"
+        image: "../assets/images/Italy/Verona.jpg"
     },
     {
         name: "Bologna",
@@ -91,7 +91,7 @@ const destinations = [
             it: "Esplora le torri medievali, i portici e la ricca cultura gastronomica."
         },
         category: { en: "ART & GASTRONOMY", it: "ARTE E GASTRONOMIA" },
-        image: "../assets/images/italy/Bolognapanorama.jpg"
+        image: "../assets/images/Italy/Bologna.jpg"
     },
     {
         name: "Turin",
@@ -102,7 +102,7 @@ const destinations = [
             it: "Scopri piazze eleganti, musei e panorami alpini."
         },
         category: { en: "ELEGANT CITY", it: "CITTÀ ELEGANTE" },
-        image: "../assets/images/italy/Turinpanorama.jpg"
+        image: "../assets/images/Italy/Turin.jpg"
     },
     {
         name: "Genoa",
@@ -113,7 +113,7 @@ const destinations = [
             it: "Esplora il porto storico e gli splendidi paesaggi costieri."
         },
         category: { en: "COASTAL CITY", it: "CITTÀ DI MARE" },
-        image: "../assets/images/italy/Genoapanorama.jpg"
+        image: "../assets/images/Italy/Genoa.jpg"
     },
     {
         name: "Palermo",
@@ -124,7 +124,7 @@ const destinations = [
             it: "Vivi i colori, i sapori e la storia della Sicilia."
         },
         category: { en: "SICILIAN CULTURE", it: "CULTURA SICILIANA" },
-        image: "../assets/images/italy/Palermopanorama.jpg"
+        image: "../assets/images/Italy/Palermo.jpg"
     },
     {
         name: "Cagliari",
@@ -135,7 +135,7 @@ const destinations = [
             it: "Scopri i panorami sul mare e il cuore storico della Sardegna."
         },
         category: { en: "ISLAND ESCAPE", it: "FUGA SULL'ISOLA" },
-        image: "../assets/images/italy/Cagliaripanorama.jpg"
+        image: "../assets/images/Italy/Cagliari.jpg"
     }
 ];
 
