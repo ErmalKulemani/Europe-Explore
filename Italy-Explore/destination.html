@@ -1,17 +1,22 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Discover Italy's most beautiful cities, landscapes, history and culture with Italy Explore.">
-    <meta name="theme-color" content="#080D17">
+    <meta name="theme-color" content="#101d29">
 
     <title>Discover Italy | Italy Explore</title>
 
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="apple-touch-icon" href="../favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="destination.css">
@@ -26,9 +31,9 @@
         </a>
 
         <nav class="site-nav">
-            <a href="italy.html">Home</a>
-            <a href="#destination-overview">Explore</a>
-            <a href="map.html">City</a>
+            <a href="italy.html" data-en="Home" data-it="Home">Home</a>
+            <a href="cities.html" data-en="Destinations" data-it="Destinazioni">Destinations</a>
+            <a href="#destination-overview" data-en="Discover" data-it="Scopri">Discover</a>
         </nav>
 
         <div class="header-actions">
@@ -48,7 +53,7 @@
 
             <div class="destination-hero-content">
 
-                <span class="destination-label">EXPLORE ITALY</span>
+                <span class="destination-label">ITALY · TRAVEL GUIDE</span>
 
                 <h1 id="destinationName">Discover Italy</h1>
 
@@ -56,8 +61,8 @@
                     Explore the beauty, history and culture of Italy.
                 </p>
 
-                <a href="map.html" class="destination-back-button">
-                    ← BACK TO THE CITY
+                <a href="cities.html" class="destination-back-button">
+                    ← BACK TO DESTINATIONS
                 </a>
 
             </div>
@@ -67,8 +72,8 @@
         <section class="destination-overview" id="destination-overview">
 
             <div class="destination-section-heading">
-                <span>DISCOVER THE DESTINATION</span>
-                <h2>Overview</h2>
+                <span>THE DESTINATION</span>
+                <h2>Discover the city</h2>
             </div>
 
             <p id="destinationDescription">
@@ -83,7 +88,7 @@
                 </div>
 
                 <div class="destination-fact">
-                    <span>TYPE</span>
+                    <span>EXPERIENCE</span>
                     <strong id="destinationType">Destination</strong>
                 </div>
 
@@ -99,7 +104,7 @@
         <section class="destination-attractions">
 
             <div class="destination-section-heading">
-                <span>PLACES TO EXPLORE</span>
+                <span>PLACES & EXPERIENCES</span>
                 <h2>Main Attractions</h2>
             </div>
 
@@ -112,7 +117,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>© 2026 ITALY EXPLORE — Discover Italy</p>
+        <p>© 2026 ITALY EXPLORE — A JOURNEY THROUGH ITALY</p>
     </footer>
 
     <script src="destination.js" defer></script>
