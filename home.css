@@ -33,7 +33,13 @@ a {
     text-decoration: none;
 }
 
-/* HEADER */
+button {
+    font-family: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
 
 .site-header {
     position: absolute;
@@ -75,7 +81,9 @@ a {
     font-size: 21px;
 }
 
-/* HEADER TAGLINE */
+/* =========================================
+   HEADER TAGLINE
+========================================= */
 
 .header-tagline {
     color: rgba(143,203,216,0.9);
@@ -86,7 +94,9 @@ a {
     white-space: nowrap;
 }
 
-/* HERO */
+/* =========================================
+   HERO
+========================================= */
 
 .hero {
     position: relative;
@@ -130,7 +140,9 @@ a {
         );
 }
 
-/* LEFT CONTENT */
+/* =========================================
+   LEFT CONTENT
+========================================= */
 
 .hero-content {
     position: relative;
@@ -176,6 +188,8 @@ a {
     gap: 30px;
     margin-top: 36px;
     padding: 16px 23px;
+    border: none;
+    cursor: pointer;
     background: var(--accent);
     color: #07111e;
     border-radius: 3px;
@@ -194,29 +208,56 @@ a {
     transform: translateY(-3px);
 }
 
-/* DESTINATION CARDS */
+/* =========================================
+   DESTINATION CAROUSEL
+========================================= */
 
-.destinations {
+.destinations-wrapper {
     position: absolute;
     z-index: 3;
-    right: 6%;
     top: 50%;
+    right: 5%;
+    width: 48%;
     transform: translateY(-43%);
+    padding-bottom: 55px;
+}
+
+/* SCROLLABLE AREA */
+
+.destinations {
     display: flex;
     align-items: center;
     gap: 18px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 12px 3px 15px;
 }
+
+.destinations::-webkit-scrollbar {
+    display: none;
+}
+
+/* =========================================
+   DESTINATION CARDS
+========================================= */
 
 .destination-card {
     position: relative;
     display: block;
-    width: clamp(165px, 14vw, 215px);
+    flex: 0 0 clamp(190px, 18vw, 235px);
+    width: clamp(190px, 18vw, 235px);
     height: clamp(330px, 48vh, 455px);
     min-height: 330px;
     overflow: hidden;
     border: 1px solid rgba(255,255,255,0.27);
     border-radius: 5px;
     background: rgba(12,28,43,0.8);
+    scroll-snap-align: start;
     transition: transform 0.4s, border-color 0.4s;
 }
 
@@ -247,7 +288,13 @@ a {
     background-image: url('assets/images/italy-card.jpg');
 }
 
-/* CARD OVERLAY */
+.destination-norway .destination-image {
+    background-image: url('assets/images/norway-card.jpg');
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
 
 .destination-card::after {
     content: "";
@@ -262,7 +309,9 @@ a {
     );
 }
 
-/* CARD TOP */
+/* =========================================
+   CARD TOP
+========================================= */
 
 .destination-top {
     position: absolute;
@@ -278,7 +327,9 @@ a {
     font-weight: 600;
 }
 
-/* CARD INFORMATION */
+/* =========================================
+   CARD INFORMATION
+========================================= */
 
 .destination-info {
     position: absolute;
@@ -307,6 +358,8 @@ a {
     font-size: 12px;
 }
 
+/* CARD ARROW */
+
 .destination-arrow {
     position: absolute;
     z-index: 2;
@@ -322,7 +375,81 @@ a {
     opacity: 1;
 }
 
-/* TABLET */
+/* =========================================
+   CAROUSEL ARROWS
+========================================= */
+
+.carousel-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 43%;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(115,197,206,0.7);
+    border-radius: 50%;
+    background: rgba(7,17,30,0.85);
+    color: var(--accent);
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-arrow:hover:not(:disabled) {
+    background: var(--accent);
+    color: #07111e;
+    transform: scale(1.08);
+}
+
+.carousel-arrow:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+.carousel-prev {
+    left: -22px;
+}
+
+.carousel-next {
+    right: -22px;
+}
+
+/* =========================================
+   CAROUSEL INDICATORS
+========================================= */
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: var(--accent);
+}
+
+/* =========================================
+   TABLET
+========================================= */
 
 @media (max-width: 1050px) {
 
@@ -331,23 +458,30 @@ a {
     }
 
     .hero-content {
-        margin-left: 7%;
+        margin-left: 6%;
         width: 38%;
     }
 
-    .destinations {
+    .hero-content h1 {
+        font-size: clamp(40px, 5vw, 60px);
+    }
+
+    .destinations-wrapper {
         right: 4%;
-        gap: 12px;
+        width: 49%;
     }
 
     .destination-card {
-        width: 165px;
+        flex-basis: 190px;
+        width: 190px;
         height: 390px;
     }
 
 }
 
-/* MOBILE */
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 760px) {
 
@@ -383,7 +517,7 @@ a {
         display: flex;
         flex-direction: column;
         align-items: stretch;
-        gap: 38px;
+        gap: 30px;
     }
 
     .hero-content {
@@ -406,50 +540,689 @@ a {
         letter-spacing: 3px;
     }
 
-    .destinations {
+    /* MOBILE CAROUSEL */
+
+    .destinations-wrapper {
         position: relative;
         top: auto;
         right: auto;
         transform: none;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 13px;
         width: 100%;
+        padding: 0 0 48px;
+    }
+
+    .destinations {
+        gap: 14px;
+        padding: 10px 2px 15px;
     }
 
     .destination-card {
-        width: 100%;
-        height: 320px;
+        flex: 0 0 min(78vw, 270px);
+        width: min(78vw, 270px);
+        height: 350px;
         min-height: 0;
     }
 
     .destination-info {
-        left: 12px;
-        bottom: 20px;
+        left: 15px;
+        bottom: 22px;
     }
 
     .destination-info h2 {
-        font-size: 18px;
+        font-size: 20px;
     }
 
     .destination-top {
-        left: 12px;
-        right: 12px;
-        font-size: 8px;
+        left: 14px;
+        right: 14px;
+        font-size: 9px;
+    }
+
+    .carousel-arrow {
+        top: 42%;
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .carousel-prev {
+        left: -12px;
+    }
+
+    .carousel-next {
+        right: -12px;
+    }
+
+    .carousel-indicators {
+        bottom: 7px;
     }
 
 }
 
-/* SMALL MOBILE */
+/* =========================================
+   SMALL MOBILE
+========================================= */
 
 @media (max-width: 380px) {
 
-    .destinations {
-        grid-template-columns: 1fr;
+    .destination-card {
+        flex-basis: 82vw;
+        width: 82vw;
+        height: 340px;
+    }
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #07111e;
+    --white: #ffffff;
+    --text: #e9f1f8;
+    --muted: #aab9c8;
+    --accent: #73c5ce;
+    --border: rgba(255,255,255,0.17);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Exo 2', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 95px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo strong {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.logo-symbol {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    font-size: 21px;
+}
+
+/* =========================================
+   HEADER TAGLINE
+========================================= */
+
+.header-tagline {
+    color: rgba(143,203,216,0.9);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    position: relative;
+    min-height: 760px;
+    height: 100vh;
+    max-height: 1100px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #101e2b;
+}
+
+.hero-background {
+    position: absolute;
+    z-index: -2;
+    inset: -2px;
+    background-image: url('assets/images/europe-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+}
+
+.hero-overlay {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4,12,23,0.94) 0%,
+            rgba(4,12,23,0.75) 35%,
+            rgba(4,12,23,0.40) 65%,
+            rgba(4,12,23,0.65) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(4,12,23,0.65) 0%,
+            rgba(4,12,23,0.15) 55%,
+            rgba(4,12,23,0.25) 100%
+        );
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 43%;
+    margin-left: 10%;
+    padding-top: 50px;
+}
+
+.hero-eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 27px;
+}
+
+.hero-content h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(42px, 5.2vw, 78px);
+    line-height: 1.13;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+.hero-description {
+    max-width: 430px;
+    margin-top: 27px;
+    color: rgba(255,255,255,0.77);
+    font-size: 16px;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 36px;
+    padding: 16px 23px;
+    border: none;
+    cursor: pointer;
+    background: var(--accent);
+    color: #07111e;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.hero-button span {
+    font-size: 19px;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   DESTINATION CAROUSEL
+========================================= */
+
+.destinations-wrapper {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    right: 5%;
+    width: 48%;
+    transform: translateY(-43%);
+    padding-bottom: 55px;
+}
+
+/* SCROLLABLE AREA */
+
+.destinations {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 12px 3px 15px;
+}
+
+.destinations::-webkit-scrollbar {
+    display: none;
+}
+
+/* =========================================
+   DESTINATION CARDS
+========================================= */
+
+.destination-card {
+    position: relative;
+    display: block;
+    flex: 0 0 clamp(190px, 18vw, 235px);
+    width: clamp(190px, 18vw, 235px);
+    height: clamp(330px, 48vh, 455px);
+    min-height: 330px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.27);
+    border-radius: 5px;
+    background: rgba(12,28,43,0.8);
+    scroll-snap-align: start;
+    transition: transform 0.4s, border-color 0.4s;
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent);
+}
+
+/* COUNTRY IMAGES */
+
+.destination-image {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.7s;
+}
+
+.destination-card:hover .destination-image {
+    transform: scale(1.07);
+}
+
+.destination-albania .destination-image {
+    background-image: url('assets/images/albania-card.jpg');
+}
+
+.destination-italy .destination-image {
+    background-image: url('assets/images/italy-card.jpg');
+}
+
+.destination-norway .destination-image {
+    background-image: url('assets/images/norway-card.jpg');
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(3,10,19,0.35) 0%,
+        transparent 30%,
+        rgba(3,10,19,0.15) 48%,
+        rgba(3,10,19,0.94) 100%
+    );
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.destination-top {
+    position: absolute;
+    z-index: 2;
+    top: 19px;
+    left: 17px;
+    right: 17px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+/* =========================================
+   CARD INFORMATION
+========================================= */
+
+.destination-info {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 19px;
+    right: 12px;
+}
+
+.destination-info p {
+    color: var(--accent);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.destination-info h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 23px;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.destination-info span {
+    color: rgba(255,255,255,0.76);
+    font-size: 12px;
+}
+
+/* CARD ARROW */
+
+.destination-arrow {
+    position: absolute;
+    z-index: 2;
+    top: 16px;
+    right: 15px;
+    font-size: 19px;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.destination-card:hover .destination-arrow {
+    opacity: 1;
+}
+
+/* =========================================
+   CAROUSEL ARROWS
+========================================= */
+
+.carousel-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 43%;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(115,197,206,0.7);
+    border-radius: 50%;
+    background: rgba(7,17,30,0.85);
+    color: var(--accent);
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-arrow:hover:not(:disabled) {
+    background: var(--accent);
+    color: #07111e;
+    transform: scale(1.08);
+}
+
+.carousel-arrow:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+.carousel-prev {
+    left: -22px;
+}
+
+.carousel-next {
+    right: -22px;
+}
+
+/* =========================================
+   CAROUSEL INDICATORS
+========================================= */
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: var(--accent);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .site-header {
+        padding: 0 4%;
+    }
+
+    .hero-content {
+        margin-left: 6%;
+        width: 38%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(40px, 5vw, 60px);
+    }
+
+    .destinations-wrapper {
+        right: 4%;
+        width: 49%;
     }
 
     .destination-card {
+        flex-basis: 190px;
+        width: 190px;
+        height: 390px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+
+    .site-header {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .logo-symbol {
+        width: 32px;
+        height: 32px;
+    }
+
+    .header-tagline {
+        max-width: 125px;
+        font-size: 8px;
+        line-height: 1.7;
+        letter-spacing: 1.3px;
+        text-align: right;
+        white-space: normal;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        max-height: none;
+        padding: 125px 6% 45px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(42px, 11vw, 65px);
+    }
+
+    .hero-description {
+        max-width: 390px;
+        font-size: 14px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    /* MOBILE CAROUSEL */
+
+    .destinations-wrapper {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        width: 100%;
+        padding: 0 0 48px;
+    }
+
+    .destinations {
+        gap: 14px;
+        padding: 10px 2px 15px;
+    }
+
+    .destination-card {
+        flex: 0 0 min(78vw, 270px);
+        width: min(78vw, 270px);
         height: 350px;
+        min-height: 0;
+    }
+
+    .destination-info {
+        left: 15px;
+        bottom: 22px;
+    }
+
+    .destination-info h2 {
+        font-size: 20px;
+    }
+
+    .destination-top {
+        left: 14px;
+        right: 14px;
+        font-size: 9px;
+    }
+
+    .carousel-arrow {
+        top: 42%;
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .carousel-prev {
+        left: -12px;
+    }
+
+    .carousel-next {
+        right: -12px;
+    }
+
+    .carousel-indicators {
+        bottom: 7px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .destination-card {
+        flex-basis: 82vw;
+        width: 82vw;
+        height: 340px;
     }
 
 }
