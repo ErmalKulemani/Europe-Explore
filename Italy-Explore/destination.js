@@ -1,1087 +1,585 @@
 
-/* =========================================
-   ITALY EXPLORE
-   DESTINATION SYSTEM
-========================================= */
-
-const bilingual = (en, it) => ({ en, it });
-
 const destinationData = {
-
-    /* =====================================
-       ROME
-    ===================================== */
-
     rome: {
-        image: "../assets/images/italy/Rome.jpg",
-        name: bilingual("Rome", "Roma"),
-        subtitle: bilingual(
-            "Discover the Eternal City and its extraordinary history.",
-            "Scopri la Città Eterna e la sua straordinaria storia."
-        ),
-        region: bilingual("Central Italy", "Italia Centrale"),
-        type: bilingual("Capital City", "Capitale"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Rome is the capital of Italy and one of the most historically important cities in the world. Known as the Eternal City, it preserves extraordinary monuments from the Roman Empire, Renaissance and Baroque periods. Its streets combine ancient architecture, impressive squares, fountains, churches and modern urban life. Visitors can discover world-famous landmarks, museums, traditional neighbourhoods and Italian cuisine.",
-            "Roma è la capitale d'Italia e una delle città storicamente più importanti al mondo. Conosciuta come la Città Eterna, conserva straordinari monumenti dell'Impero Romano e delle epoche rinascimentale e barocca. Le sue strade uniscono architettura antica, piazze suggestive, fontane, chiese e vita urbana moderna. I visitatori possono scoprire monumenti famosi in tutto il mondo, musei, quartieri tradizionali e la cucina italiana."
-        ),
-
+        image: "../assets/images/italy/Romepanorama.jpg",
+        name: { en: "Rome", it: "Roma" },
+        subtitle: { en: "The Eternal City", it: "La Città Eterna" },
+        region: { en: "Lazio", it: "Lazio" },
+        type: { en: "History & Culture", it: "Storia e cultura" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Rome is one of the world's most fascinating cities, where ancient history, extraordinary architecture and modern Italian life come together. From the Colosseum to the Vatican, every street tells a story.",
+            it: "Roma è una delle città più affascinanti del mondo, dove la storia antica, l'architettura straordinaria e la vita italiana moderna si incontrano. Dal Colosseo al Vaticano, ogni strada racconta una storia."
+        },
         attractions: [
             {
-                name: bilingual("Colosseum", "Colosseo"),
-                description: bilingual(
-                    "One of the most iconic monuments of ancient Rome. This enormous amphitheatre was built during the Roman Empire and hosted public spectacles. Today, it is one of Italy's most visited historical landmarks.",
-                    "Uno dei monumenti più iconici dell'antica Roma. Questo enorme anfiteatro fu costruito durante l'Impero Romano e ospitava spettacoli pubblici. Oggi è uno dei luoghi storici più visitati d'Italia."
-                )
+                name: { en: "Colosseum", it: "Colosseo" },
+                description: { en: "The iconic ancient amphitheatre and one of the most famous monuments in the world.", it: "L'iconico anfiteatro antico e uno dei monumenti più famosi al mondo." }
             },
             {
-                name: bilingual("Trevi Fountain", "Fontana di Trevi"),
-                description: bilingual(
-                    "One of the world's most famous fountains, known for its impressive Baroque architecture and detailed sculptures. It is one of the most recognisable symbols of Rome.",
-                    "Una delle fontane più famose al mondo, conosciuta per la sua imponente architettura barocca e le sue sculture dettagliate. È uno dei simboli più riconoscibili di Roma."
-                )
+                name: { en: "Trevi Fountain", it: "Fontana di Trevi" },
+                description: { en: "A magnificent Baroque fountain famous for its sculptures and traditional coin-tossing custom.", it: "Una magnifica fontana barocca, famosa per le sue sculture e la tradizione del lancio della moneta." }
             },
             {
-                name: bilingual("Pantheon", "Pantheon"),
-                description: bilingual(
-                    "An extraordinary ancient Roman building famous for its enormous dome and central opening. Originally constructed as a temple, it is one of the best-preserved monuments of ancient Rome.",
-                    "Uno straordinario edificio dell'antica Roma, famoso per la sua enorme cupola e l'apertura centrale. Originariamente costruito come tempio, è uno dei monumenti romani meglio conservati."
-                )
+                name: { en: "Pantheon", it: "Pantheon" },
+                description: { en: "An extraordinary ancient Roman temple, renowned for its enormous dome.", it: "Uno straordinario tempio dell'antica Roma, celebre per la sua enorme cupola." }
             },
             {
-                name: bilingual("Vatican City", "Città del Vaticano"),
-                description: bilingual(
-                    "An independent city-state surrounded by Rome. It is home to St. Peter's Basilica, the Vatican Museums and the Sistine Chapel, making it one of the world's most important cultural destinations.",
-                    "Una città-stato indipendente circondata da Roma. Ospita la Basilica di San Pietro, i Musei Vaticani e la Cappella Sistina, diventando una delle destinazioni culturali più importanti al mondo."
-                )
+                name: { en: "Vatican Museums", it: "Musei Vaticani" },
+                description: { en: "A remarkable collection of art and historical treasures, including the Sistine Chapel.", it: "Una straordinaria collezione di opere d'arte e tesori storici, tra cui la Cappella Sistina." }
             },
             {
-                name: bilingual("Piazza Navona", "Piazza Navona"),
-                description: bilingual(
-                    "One of Rome's most beautiful historic squares, famous for its Baroque fountains, elegant architecture and lively atmosphere. It is surrounded by cafés, restaurants and historic buildings.",
-                    "Una delle piazze storiche più belle di Roma, famosa per le sue fontane barocche, l'architettura elegante e l'atmosfera vivace. È circondata da caffè, ristoranti ed edifici storici."
-                )
+                name: { en: "St. Peter's Basilica", it: "Basilica di San Pietro" },
+                description: { en: "One of the most important churches in the world, located in Vatican City.", it: "Una delle chiese più importanti del mondo, situata nella Città del Vaticano." }
             },
             {
-                name: bilingual("Roman Forum", "Foro Romano"),
-                description: bilingual(
-                    "The archaeological heart of ancient Rome. It was once the centre of political, religious and commercial life. Today, its ruins reveal important aspects of Roman civilisation.",
-                    "Il cuore archeologico dell'antica Roma. Un tempo era il centro della vita politica, religiosa e commerciale. Oggi le sue rovine raccontano aspetti importanti della civiltà romana."
-                )
+                name: { en: "Piazza Navona", it: "Piazza Navona" },
+                description: { en: "A beautiful square surrounded by Baroque architecture, fountains and cafés.", it: "Una splendida piazza circondata da architettura barocca, fontane e caffè." }
             }
         ]
     },
-
-
-    /* =====================================
-       VENICE
-    ===================================== */
 
     venice: {
-        image: "../assets/images/italy/Venice.jpg",
-        name: bilingual("Venice", "Venezia"),
-        subtitle: bilingual(
-            "Discover the magical city built on water.",
-            "Scopri la magica città costruita sull'acqua."
-        ),
-        region: bilingual("Northeastern Italy", "Italia Nord-Orientale"),
-        type: bilingual("Historic Lagoon City", "Città Storica Lagunare"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Venice is one of the most unique cities in the world, built across a lagoon of islands connected by bridges and canals. Famous for its historic palaces, gondolas and artistic heritage, the city has played an important role in European trade and culture. Its architecture, squares and waterways create an extraordinary atmosphere. Venice is also home to important museums, historic churches and traditional Venetian cuisine.",
-            "Venezia è una delle città più particolari al mondo, costruita su una laguna composta da isole collegate da ponti e canali. Famosa per i suoi palazzi storici, le gondole e il patrimonio artistico, la città ha avuto un ruolo importante nel commercio e nella cultura europea. La sua architettura, le piazze e i canali creano un'atmosfera straordinaria. Venezia ospita anche importanti musei, chiese storiche e la tradizionale cucina veneziana."
-        ),
-
+        image: "../assets/images/italy/Venicepanorama.jpg",
+        name: { en: "Venice", it: "Venezia" },
+        subtitle: { en: "The Floating City", it: "La Città sull'Acqua" },
+        region: { en: "Veneto", it: "Veneto" },
+        type: { en: "Canals & History", it: "Canali e storia" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Venice is a unique city built across a lagoon, famous for its canals, bridges and historic palaces. Its romantic atmosphere and extraordinary architecture make it one of Italy's most unforgettable destinations.",
+            it: "Venezia è una città unica costruita su una laguna, famosa per i suoi canali, ponti e palazzi storici. La sua atmosfera suggestiva e l'architettura straordinaria la rendono una delle destinazioni più indimenticabili d'Italia."
+        },
         attractions: [
             {
-                name: bilingual("St. Mark's Square", "Piazza San Marco"),
-                description: bilingual(
-                    "The main square of Venice and one of its most famous landmarks. It is surrounded by historic buildings, cafés, the Basilica and the Doge's Palace.",
-                    "La piazza principale di Venezia e uno dei suoi luoghi più famosi. È circondata da edifici storici, caffè, dalla Basilica e dal Palazzo Ducale."
-                )
+                name: { en: "St. Mark's Square", it: "Piazza San Marco" },
+                description: { en: "The heart of Venice, surrounded by historic buildings and elegant cafés.", it: "Il cuore di Venezia, circondato da edifici storici ed eleganti caffè." }
             },
             {
-                name: bilingual("St. Mark's Basilica", "Basilica di San Marco"),
-                description: bilingual(
-                    "A magnificent church famous for its Byzantine architecture, golden mosaics and impressive domes. It is one of the most important religious monuments in Venice.",
-                    "Una magnifica chiesa famosa per l'architettura bizantina, i mosaici dorati e le imponenti cupole. È uno dei monumenti religiosi più importanti di Venezia."
-                )
+                name: { en: "St. Mark's Basilica", it: "Basilica di San Marco" },
+                description: { en: "A magnificent church famous for its golden mosaics and Byzantine architecture.", it: "Una magnifica basilica famosa per i suoi mosaici dorati e l'architettura bizantina." }
             },
             {
-                name: bilingual("Rialto Bridge", "Ponte di Rialto"),
-                description: bilingual(
-                    "The oldest and one of the most famous bridges crossing the Grand Canal. Its elegant stone structure is a symbol of Venetian architecture and history.",
-                    "Il più antico e uno dei ponti più famosi che attraversano il Canal Grande. La sua elegante struttura in pietra è un simbolo dell'architettura e della storia veneziana."
-                )
+                name: { en: "Rialto Bridge", it: "Ponte di Rialto" },
+                description: { en: "The most famous bridge across the Grand Canal and a symbol of Venice.", it: "Il ponte più famoso sul Canal Grande e uno dei simboli di Venezia." }
             },
             {
-                name: bilingual("Grand Canal", "Canal Grande"),
-                description: bilingual(
-                    "The main waterway crossing Venice, lined with magnificent palaces and historic buildings. Travelling along the canal offers a unique view of the city.",
-                    "La principale via d'acqua che attraversa Venezia, costeggiata da magnifici palazzi ed edifici storici. Percorrerlo offre una prospettiva unica sulla città."
-                )
+                name: { en: "Grand Canal", it: "Canal Grande" },
+                description: { en: "The city's main waterway, lined with beautiful historic palaces.", it: "La principale via d'acqua della città, costeggiata da splendidi palazzi storici." }
             },
             {
-                name: bilingual("Doge's Palace", "Palazzo Ducale"),
-                description: bilingual(
-                    "A historic palace that was once the residence of the Doge and the centre of Venetian government. Its Gothic architecture and richly decorated rooms reflect the power of the former Venetian Republic.",
-                    "Un palazzo storico che fu la residenza del Doge e il centro del governo veneziano. La sua architettura gotica e le sale riccamente decorate riflettono la potenza dell'antica Repubblica di Venezia."
-                )
+                name: { en: "Doge's Palace", it: "Palazzo Ducale" },
+                description: { en: "A remarkable Gothic palace that once served as the residence of Venice's rulers.", it: "Uno straordinario palazzo gotico che fu la residenza dei governanti veneziani." }
             },
             {
-                name: bilingual("Burano Island", "Isola di Burano"),
-                description: bilingual(
-                    "A colourful island in the Venetian Lagoon, famous for its brightly painted houses and traditional lace-making. Its canals and small streets create a distinctive atmosphere.",
-                    "Un'isola della Laguna di Venezia famosa per le sue case dai colori vivaci e la tradizionale lavorazione del merletto. I suoi canali e le piccole strade creano un'atmosfera caratteristica."
-                )
+                name: { en: "Bridge of Sighs", it: "Ponte dei Sospiri" },
+                description: { en: "A famous enclosed bridge connecting the Doge's Palace to the historic prisons.", it: "Un famoso ponte chiuso che collega Palazzo Ducale alle antiche prigioni." }
             }
         ]
     },
-
-
-    /* =====================================
-       FLORENCE
-    ===================================== */
 
     florence: {
-        image: "../assets/images/italy/Florence.jpg",
-        name: bilingual("Florence", "Firenze"),
-        subtitle: bilingual(
-            "Explore the birthplace of the Renaissance.",
-            "Esplora la culla del Rinascimento."
-        ),
-        region: bilingual("Central Italy", "Italia Centrale"),
-        type: bilingual("Art and Historic City", "Città d'Arte e Storica"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Florence is one of Italy's most important artistic and cultural cities. Located in Tuscany along the Arno River, it is internationally recognised as the birthplace of the Renaissance. Its historic centre contains magnificent palaces, churches, museums and architectural masterpieces. Florence is closely connected to artists such as Michelangelo, Leonardo da Vinci and Botticelli. The city is also famous for Tuscan cuisine and traditional craftsmanship.",
-            "Firenze è una delle città artistiche e culturali più importanti d'Italia. Situata in Toscana lungo il fiume Arno, è riconosciuta a livello internazionale come la culla del Rinascimento. Il suo centro storico comprende magnifici palazzi, chiese, musei e capolavori architettonici. Firenze è strettamente legata ad artisti come Michelangelo, Leonardo da Vinci e Botticelli. La città è famosa anche per la cucina toscana e l'artigianato tradizionale."
-        ),
-
+        image: "../assets/images/italy/Florencepanorama.jpg",
+        name: { en: "Florence", it: "Firenze" },
+        subtitle: { en: "The Cradle of the Renaissance", it: "La Culla del Rinascimento" },
+        region: { en: "Tuscany", it: "Toscana" },
+        type: { en: "Art & Renaissance", it: "Arte e Rinascimento" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Florence is the birthplace of the Renaissance and one of Europe's greatest artistic cities. Its museums, historic streets and magnificent architecture preserve the legacy of some of history's greatest artists.",
+            it: "Firenze è la culla del Rinascimento e una delle più importanti città artistiche d'Europa. I suoi musei, le strade storiche e la magnifica architettura custodiscono l'eredità di alcuni dei più grandi artisti della storia."
+        },
         attractions: [
             {
-                name: bilingual("Florence Cathedral", "Cattedrale di Santa Maria del Fiore"),
-                description: bilingual(
-                    "The city's most recognisable monument, famous for Brunelleschi's enormous dome and its impressive Gothic architecture. It dominates the historic centre of Florence.",
-                    "Il monumento più riconoscibile della città, famoso per l'enorme cupola del Brunelleschi e la sua imponente architettura gotica. Domina il centro storico di Firenze."
-                )
+                name: { en: "Florence Cathedral", it: "Duomo di Firenze" },
+                description: { en: "The city's iconic cathedral, famous for Brunelleschi's enormous dome.", it: "L'iconica cattedrale della città, famosa per l'enorme cupola del Brunelleschi." }
             },
             {
-                name: bilingual("Ponte Vecchio", "Ponte Vecchio"),
-                description: bilingual(
-                    "A medieval bridge crossing the Arno River, famous for the historic shops built along its sides. It is one of the most photographed landmarks in Florence.",
-                    "Un ponte medievale che attraversa il fiume Arno, famoso per le botteghe storiche costruite lungo i suoi lati. È uno dei luoghi più fotografati di Firenze."
-                )
+                name: { en: "Ponte Vecchio", it: "Ponte Vecchio" },
+                description: { en: "A historic bridge lined with jewellery shops, crossing the Arno River.", it: "Uno storico ponte sul fiume Arno, caratterizzato da numerose gioiellerie." }
             },
             {
-                name: bilingual("Uffizi Gallery", "Galleria degli Uffizi"),
-                description: bilingual(
-                    "One of the world's most important art museums. Its collections include masterpieces by Botticelli, Leonardo da Vinci, Michelangelo and other Renaissance artists.",
-                    "Uno dei musei d'arte più importanti al mondo. Le sue collezioni comprendono capolavori di Botticelli, Leonardo da Vinci, Michelangelo e altri artisti del Rinascimento."
-                )
+                name: { en: "Uffizi Gallery", it: "Galleria degli Uffizi" },
+                description: { en: "One of the world's most important art museums, with masterpieces from the Renaissance.", it: "Uno dei musei d'arte più importanti al mondo, con capolavori del Rinascimento." }
             },
             {
-                name: bilingual("Piazzale Michelangelo", "Piazzale Michelangelo"),
-                description: bilingual(
-                    "A panoramic square overlooking Florence. It offers spectacular views of the cathedral, the Arno River, Ponte Vecchio and the surrounding hills.",
-                    "Una piazza panoramica che domina Firenze. Offre una vista spettacolare sulla cattedrale, sul fiume Arno, sul Ponte Vecchio e sulle colline circostanti."
-                )
+                name: { en: "Piazza della Signoria", it: "Piazza della Signoria" },
+                description: { en: "A historic square surrounded by important buildings and sculptures.", it: "Una piazza storica circondata da edifici importanti e sculture." }
             },
             {
-                name: bilingual("Palazzo Vecchio", "Palazzo Vecchio"),
-                description: bilingual(
-                    "A historic palace overlooking Piazza della Signoria. It has served as the city's government building for centuries and contains richly decorated rooms and artworks.",
-                    "Un palazzo storico affacciato su Piazza della Signoria. Per secoli è stato la sede del governo cittadino e conserva sale riccamente decorate e opere d'arte."
-                )
+                name: { en: "Palazzo Pitti", it: "Palazzo Pitti" },
+                description: { en: "A grand Renaissance palace that houses museums and historic collections.", it: "Un grande palazzo rinascimentale che ospita musei e collezioni storiche." }
             },
             {
-                name: bilingual("Basilica of Santa Croce", "Basilica di Santa Croce"),
-                description: bilingual(
-                    "An important Franciscan church known for its Gothic architecture and the tombs of famous Italians, including Michelangelo and Galileo Galilei.",
-                    "Un'importante chiesa francescana conosciuta per la sua architettura gotica e per le tombe di illustri italiani, tra cui Michelangelo e Galileo Galilei."
-                )
+                name: { en: "Piazzale Michelangelo", it: "Piazzale Michelangelo" },
+                description: { en: "A panoramic viewpoint offering spectacular views over Florence.", it: "Un punto panoramico da cui ammirare una vista spettacolare su Firenze." }
             }
         ]
     },
-
-
-    /* =====================================
-       MILAN
-    ===================================== */
 
     milan: {
-        image: "../assets/images/italy/Milan.jpg",
-        name: bilingual("Milan", "Milano"),
-        subtitle: bilingual(
-            "Discover Italy's capital of fashion, design and innovation.",
-            "Scopri la capitale italiana della moda, del design e dell'innovazione."
-        ),
-        region: bilingual("Northern Italy", "Italia Settentrionale"),
-        type: bilingual("Modern Metropolitan City", "Grande Città Metropolitana"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Milan is one of Italy's leading economic and cultural centres. Known internationally for fashion, design and business, the city combines modern skyscrapers with historic architecture. Its landmarks include the magnificent Duomo, the Galleria Vittorio Emanuele II and the famous Teatro alla Scala. Milan also has an important artistic heritage and is home to Leonardo da Vinci's Last Supper.",
-            "Milano è uno dei principali centri economici e culturali d'Italia. Conosciuta a livello internazionale per la moda, il design e il mondo degli affari, la città combina moderni grattacieli e architettura storica. Tra i suoi luoghi simbolo si trovano il magnifico Duomo, la Galleria Vittorio Emanuele II e il celebre Teatro alla Scala. Milano possiede inoltre un importante patrimonio artistico e ospita l'Ultima Cena di Leonardo da Vinci."
-        ),
-
+        image: "../assets/images/italy/Milanpanorama.jpg",
+        name: { en: "Milan", it: "Milano" },
+        subtitle: { en: "Italy's Capital of Fashion", it: "La Capitale Italiana della Moda" },
+        region: { en: "Lombardy", it: "Lombardia" },
+        type: { en: "Fashion & Design", it: "Moda e design" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Milan is a dynamic city known for fashion, design, business and culture. Alongside its modern skyline, it preserves extraordinary historic monuments and some of Italy's most important artistic treasures.",
+            it: "Milano è una città dinamica, conosciuta per la moda, il design, gli affari e la cultura. Accanto al suo moderno skyline conserva straordinari monumenti storici e alcuni dei più importanti tesori artistici d'Italia."
+        },
         attractions: [
             {
-                name: bilingual("Milan Cathedral", "Duomo di Milano"),
-                description: bilingual(
-                    "An extraordinary Gothic cathedral and the symbol of Milan. Its elaborate façade, impressive interior and rooftop terraces make it one of Italy's most famous monuments.",
-                    "Una straordinaria cattedrale gotica e il simbolo di Milano. La facciata elaborata, gli interni imponenti e le terrazze panoramiche la rendono uno dei monumenti più famosi d'Italia."
-                )
+                name: { en: "Milan Cathedral", it: "Duomo di Milano" },
+                description: { en: "A spectacular Gothic cathedral and one of the largest churches in the world.", it: "Una spettacolare cattedrale gotica e una delle chiese più grandi del mondo." }
             },
             {
-                name: bilingual("Galleria Vittorio Emanuele II", "Galleria Vittorio Emanuele II"),
-                description: bilingual(
-                    "An elegant nineteenth-century shopping gallery featuring a glass dome, decorated floors and historic shops. It connects Piazza del Duomo with Piazza della Scala.",
-                    "Un'elegante galleria commerciale ottocentesca caratterizzata da una cupola in vetro, pavimenti decorati e negozi storici. Collega Piazza del Duomo con Piazza della Scala."
-                )
+                name: { en: "Galleria Vittorio Emanuele II", it: "Galleria Vittorio Emanuele II" },
+                description: { en: "An elegant 19th-century shopping arcade with a magnificent glass roof.", it: "Un'elegante galleria commerciale dell'Ottocento con una magnifica copertura in vetro." }
             },
             {
-                name: bilingual("Sforza Castle", "Castello Sforzesco"),
-                description: bilingual(
-                    "A historic fortress that once served as a residence for the rulers of Milan. Today, it houses museums and important art collections.",
-                    "Una fortezza storica che fu residenza dei governanti di Milano. Oggi ospita musei e importanti collezioni artistiche."
-                )
+                name: { en: "Sforza Castle", it: "Castello Sforzesco" },
+                description: { en: "A historic fortress housing museums and important art collections.", it: "Una fortezza storica che ospita musei e importanti collezioni d'arte." }
             },
             {
-                name: bilingual("The Last Supper", "Il Cenacolo"),
-                description: bilingual(
-                    "Leonardo da Vinci's famous mural depicting the Last Supper of Jesus. It is preserved in the refectory of the Convent of Santa Maria delle Grazie.",
-                    "Il celebre dipinto murale di Leonardo da Vinci che raffigura l'Ultima Cena di Gesù. È conservato nel refettorio del convento di Santa Maria delle Grazie."
-                )
+                name: { en: "The Last Supper", it: "Il Cenacolo" },
+                description: { en: "Leonardo da Vinci's world-famous mural, located in Santa Maria delle Grazie.", it: "Il celebre dipinto murale di Leonardo da Vinci, conservato in Santa Maria delle Grazie." }
             },
             {
-                name: bilingual("Teatro alla Scala", "Teatro alla Scala"),
-                description: bilingual(
-                    "One of the world's most prestigious opera houses. It has hosted internationally renowned composers, musicians and performers for generations.",
-                    "Uno dei teatri d'opera più prestigiosi al mondo. Da generazioni ospita compositori, musicisti e interpreti di fama internazionale."
-                )
+                name: { en: "Brera District", it: "Quartiere Brera" },
+                description: { en: "A charming neighbourhood known for art galleries, cafés and picturesque streets.", it: "Un quartiere affascinante, famoso per le gallerie d'arte, i caffè e le strade caratteristiche." }
             },
             {
-                name: bilingual("Navigli", "Navigli"),
-                description: bilingual(
-                    "A historic canal district known for its waterways, bridges, restaurants and lively atmosphere. It is one of Milan's most characteristic neighbourhoods.",
-                    "Uno storico quartiere dei canali conosciuto per i suoi corsi d'acqua, ponti, ristoranti e atmosfera vivace. È uno dei quartieri più caratteristici di Milano."
-                )
+                name: { en: "Navigli", it: "Navigli" },
+                description: { en: "A lively canal district filled with restaurants, bars and atmospheric streets.", it: "Una vivace zona dei canali ricca di ristoranti, locali e strade suggestive." }
             }
         ]
     },
-
-
-    /* =====================================
-       NAPLES
-    ===================================== */
 
     naples: {
-        image: "../assets/images/italy/Naples.jpg",
-        name: bilingual("Naples", "Napoli"),
-        subtitle: bilingual(
-            "Experience the history, culture and flavours of southern Italy.",
-            "Vivi la storia, la cultura e i sapori dell'Italia meridionale."
-        ),
-        region: bilingual("Southern Italy", "Italia Meridionale"),
-        type: bilingual("Historic Coastal City", "Città Storica Costiera"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Naples is one of southern Italy's most important and vibrant cities. Located along the Gulf of Naples, it offers spectacular views of Mount Vesuvius and the surrounding coastline. Its historic centre is recognised as a UNESCO World Heritage Site and preserves centuries of architecture, traditions and culture. Naples is internationally famous for its pizza, lively streets, archaeological heritage and strong local identity.",
-            "Napoli è una delle città più importanti e vivaci dell'Italia meridionale. Situata lungo il Golfo di Napoli, offre panorami spettacolari sul Vesuvio e sulla costa circostante. Il suo centro storico è riconosciuto come Patrimonio Mondiale UNESCO e conserva secoli di architettura, tradizioni e cultura. Napoli è famosa a livello internazionale per la pizza, le strade animate, il patrimonio archeologico e la forte identità locale."
-        ),
-
+        image: "../assets/images/italy/Naplespanorama.jpg",
+        name: { en: "Naples", it: "Napoli" },
+        subtitle: { en: "The Soul of Southern Italy", it: "L'Anima del Sud Italia" },
+        region: { en: "Campania", it: "Campania" },
+        type: { en: "History & Tradition", it: "Storia e tradizione" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Naples is a vibrant city overlooking the Mediterranean Sea, famous for its history, traditions, food and spectacular surroundings. Its historic centre is a UNESCO World Heritage Site.",
+            it: "Napoli è una città vivace affacciata sul Mar Mediterraneo, famosa per la sua storia, le tradizioni, la cucina e i paesaggi spettacolari. Il suo centro storico è Patrimonio Mondiale UNESCO."
+        },
         attractions: [
             {
-                name: bilingual("Mount Vesuvius", "Vesuvio"),
-                description: bilingual(
-                    "The famous volcano overlooking the Gulf of Naples. Its eruption in AD 79 buried the ancient cities of Pompeii and Herculaneum. Today, it is part of a protected national park.",
-                    "Il celebre vulcano che domina il Golfo di Napoli. La sua eruzione del 79 d.C. seppellì le antiche città di Pompei ed Ercolano. Oggi fa parte di un parco nazionale protetto."
-                )
+                name: { en: "Mount Vesuvius", it: "Vesuvio" },
+                description: { en: "The famous volcano overlooking the Bay of Naples and the surrounding landscape.", it: "Il famoso vulcano che domina il Golfo di Napoli e il paesaggio circostante." }
             },
             {
-                name: bilingual("Naples Historic Centre", "Centro Storico di Napoli"),
-                description: bilingual(
-                    "A UNESCO World Heritage area filled with narrow streets, historic churches, traditional shops and ancient buildings. It represents the cultural heart of the city.",
-                    "Un'area Patrimonio Mondiale UNESCO ricca di vicoli, chiese storiche, botteghe tradizionali ed edifici antichi. Rappresenta il cuore culturale della città."
-                )
+                name: { en: "Pompeii", it: "Pompei" },
+                description: { en: "The extraordinary archaeological city preserved by the eruption of Mount Vesuvius.", it: "La straordinaria città archeologica conservata dall'eruzione del Vesuvio." }
             },
             {
-                name: bilingual("Castel dell'Ovo", "Castel dell'Ovo"),
-                description: bilingual(
-                    "A historic seaside fortress located on the small island of Megaride. It offers beautiful views of the Gulf of Naples and the surrounding waterfront.",
-                    "Una fortezza storica sul mare situata sul piccolo isolotto di Megaride. Offre splendide vedute sul Golfo di Napoli e sul lungomare circostante."
-                )
+                name: { en: "Naples Cathedral", it: "Duomo di Napoli" },
+                description: { en: "An important cathedral dedicated to the city's patron saint, San Gennaro.", it: "Un'importante cattedrale dedicata al patrono della città, San Gennaro." }
             },
             {
-                name: bilingual("Royal Palace of Naples", "Palazzo Reale di Napoli"),
-                description: bilingual(
-                    "An impressive historic palace overlooking Piazza del Plebiscito. It was once a residence of the Bourbon royal family and contains richly decorated rooms.",
-                    "Un imponente palazzo storico affacciato su Piazza del Plebiscito. Fu una delle residenze della famiglia reale borbonica e conserva sale riccamente decorate."
-                )
+                name: { en: "Castel dell'Ovo", it: "Castel dell'Ovo" },
+                description: { en: "A historic seaside castle offering beautiful views over the bay.", it: "Un antico castello sul mare che offre splendide viste sul golfo." }
             },
             {
-                name: bilingual("Piazza del Plebiscito", "Piazza del Plebiscito"),
-                description: bilingual(
-                    "One of Naples' largest and most impressive squares. It is surrounded by the Royal Palace and the Basilica of San Francesco di Paola.",
-                    "Una delle piazze più grandi e suggestive di Napoli. È circondata dal Palazzo Reale e dalla Basilica di San Francesco di Paola."
-                )
+                name: { en: "Spaccanapoli", it: "Spaccanapoli" },
+                description: { en: "A famous street running through the heart of Naples' historic centre.", it: "Una famosa strada che attraversa il cuore del centro storico di Napoli." }
             },
             {
-                name: bilingual("National Archaeological Museum", "Museo Archeologico Nazionale"),
-                description: bilingual(
-                    "One of the most important archaeological museums in the world. Its collections include remarkable objects and artworks from Pompeii, Herculaneum and the ancient Roman world.",
-                    "Uno dei musei archeologici più importanti al mondo. Le sue collezioni comprendono straordinari reperti e opere provenienti da Pompei, Ercolano e dal mondo romano antico."
-                )
+                name: { en: "National Archaeological Museum", it: "Museo Archeologico Nazionale" },
+                description: { en: "One of the most important archaeological museums in the world.", it: "Uno dei musei archeologici più importanti al mondo." }
             }
         ]
     },
-
-
-    /* =====================================
-       PISA
-    ===================================== */
 
     pisa: {
-        image: "../assets/images/italy/Pisa.jpg",
-        name: bilingual("Pisa", "Pisa"),
-        subtitle: bilingual(
-            "Discover the world-famous Leaning Tower and its historic surroundings.",
-            "Scopri la celebre Torre Pendente e il suo straordinario contesto storico."
-        ),
-        region: bilingual("Tuscany", "Toscana"),
-        type: bilingual("Historic University City", "Città Storica Universitaria"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Pisa is a historic city in Tuscany, internationally famous for its Leaning Tower. Located along the Arno River, it was once an important maritime republic. Its historic centre contains remarkable medieval buildings, churches and squares. The city is also home to one of Italy's oldest universities and has a lively cultural atmosphere.",
-            "Pisa è una città storica della Toscana, famosa a livello internazionale per la sua Torre Pendente. Situata lungo il fiume Arno, fu un'importante repubblica marinara. Il suo centro storico conserva straordinari edifici medievali, chiese e piazze. La città ospita inoltre una delle università più antiche d'Italia e possiede una vivace atmosfera culturale."
-        ),
-
+        image: "../assets/images/italy/Pisapanorama.jpg",
+        name: { en: "Pisa", it: "Pisa" },
+        subtitle: { en: "The City of the Leaning Tower", it: "La Città della Torre Pendente" },
+        region: { en: "Tuscany", it: "Toscana" },
+        type: { en: "History & Architecture", it: "Storia e architettura" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Pisa is a historic Tuscan city famous around the world for its Leaning Tower. Its medieval architecture, university atmosphere and beautiful squares make it a fascinating destination.",
+            it: "Pisa è una città storica della Toscana, famosa in tutto il mondo per la sua Torre Pendente. L'architettura medievale, l'atmosfera universitaria e le splendide piazze la rendono una destinazione affascinante."
+        },
         attractions: [
             {
-                name: bilingual("Leaning Tower of Pisa", "Torre Pendente di Pisa"),
-                description: bilingual(
-                    "The city's most famous landmark, known worldwide for its characteristic inclination. It is part of the monumental complex in Piazza dei Miracoli.",
-                    "Il monumento più famoso della città, conosciuto in tutto il mondo per la sua caratteristica inclinazione. Fa parte del complesso monumentale di Piazza dei Miracoli."
-                )
+                name: { en: "Leaning Tower", it: "Torre Pendente" },
+                description: { en: "The world-famous bell tower known for its distinctive tilt.", it: "Il campanile famoso in tutto il mondo per la sua caratteristica inclinazione." }
             },
             {
-                name: bilingual("Piazza dei Miracoli", "Piazza dei Miracoli"),
-                description: bilingual(
-                    "A magnificent UNESCO World Heritage square containing the Leaning Tower, Cathedral, Baptistery and Monumental Cemetery.",
-                    "Una magnifica piazza Patrimonio Mondiale UNESCO che comprende la Torre Pendente, il Duomo, il Battistero e il Camposanto Monumentale."
-                )
+                name: { en: "Piazza dei Miracoli", it: "Piazza dei Miracoli" },
+                description: { en: "A monumental square containing some of Pisa's most important buildings.", it: "Una piazza monumentale che ospita alcuni degli edifici più importanti di Pisa." }
             },
             {
-                name: bilingual("Pisa Cathedral", "Duomo di Pisa"),
-                description: bilingual(
-                    "A remarkable medieval cathedral dedicated to the Assumption of the Virgin Mary. Its architecture combines Romanesque elements with artistic decorations.",
-                    "Una straordinaria cattedrale medievale dedicata a Santa Maria Assunta. La sua architettura combina elementi romanici e decorazioni artistiche."
-                )
+                name: { en: "Pisa Cathedral", it: "Duomo di Pisa" },
+                description: { en: "A remarkable medieval cathedral showcasing Romanesque architecture.", it: "Una straordinaria cattedrale medievale, esempio di architettura romanica." }
             },
             {
-                name: bilingual("Baptistery of Pisa", "Battistero di Pisa"),
-                description: bilingual(
-                    "A monumental circular building located beside the cathedral. It is famous for its impressive size and combination of Romanesque and Gothic architecture.",
-                    "Un monumentale edificio circolare situato accanto al Duomo. È famoso per le sue dimensioni imponenti e per la combinazione di architettura romanica e gotica."
-                )
+                name: { en: "Baptistery", it: "Battistero" },
+                description: { en: "A magnificent circular building located beside the cathedral.", it: "Un magnifico edificio circolare situato accanto alla cattedrale." }
             },
             {
-                name: bilingual("Piazza dei Cavalieri", "Piazza dei Cavalieri"),
-                description: bilingual(
-                    "A beautiful historic square that was once an important political centre of the city. It is surrounded by elegant palaces and historic institutions.",
-                    "Una splendida piazza storica che fu un importante centro politico della città. È circondata da eleganti palazzi e istituzioni storiche."
-                )
+                name: { en: "Piazza dei Cavalieri", it: "Piazza dei Cavalieri" },
+                description: { en: "A historic square surrounded by elegant palaces and important monuments.", it: "Una piazza storica circondata da eleganti palazzi e importanti monumenti." }
             },
             {
-                name: bilingual("Arno River", "Fiume Arno"),
-                description: bilingual(
-                    "The river crossing Pisa, lined with colourful historic buildings and bridges. Its banks offer beautiful views of the city and its architecture.",
-                    "Il fiume che attraversa Pisa, costeggiato da edifici storici colorati e ponti. Le sue sponde offrono splendide vedute della città e della sua architettura."
-                )
+                name: { en: "Arno River", it: "Fiume Arno" },
+                description: { en: "A picturesque riverside area with historic bridges and colourful buildings.", it: "Una suggestiva zona lungo il fiume, con ponti storici ed edifici colorati." }
             }
         ]
     },
-
-
-    /* =====================================
-       VERONA
-    ===================================== */
 
     verona: {
-        image: "../assets/images/italy/Verona.jpg",
-        name: bilingual("Verona", "Verona"),
-        subtitle: bilingual(
-            "Discover the romantic city of history and architecture.",
-            "Scopri la romantica città della storia e dell'architettura."
-        ),
-        region: bilingual("Northeastern Italy", "Italia Nord-Orientale"),
-        type: bilingual("Historic City", "Città Storica"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Verona is a historic city in the Veneto region, famous for its Roman monuments, medieval architecture and literary traditions. Located along the Adige River, its historic centre is recognised as a UNESCO World Heritage Site. Verona is internationally associated with Shakespeare's Romeo and Juliet and is also known for its lively squares, elegant streets and cultural events.",
-            "Verona è una città storica del Veneto, famosa per i suoi monumenti romani, l'architettura medievale e le tradizioni letterarie. Situato lungo il fiume Adige, il suo centro storico è riconosciuto come Patrimonio Mondiale UNESCO. Verona è associata a livello internazionale alla storia di Romeo e Giulietta di Shakespeare ed è conosciuta anche per le sue piazze animate, le strade eleganti e gli eventi culturali."
-        ),
-
+        image: "../assets/images/italy/Veronapanorama.jpg",
+        name: { en: "Verona", it: "Verona" },
+        subtitle: { en: "The City of Love", it: "La Città dell'Amore" },
+        region: { en: "Veneto", it: "Veneto" },
+        type: { en: "Romance & History", it: "Romanticismo e storia" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Verona is a beautiful historic city known for its Roman monuments, medieval streets and connection to Shakespeare's Romeo and Juliet. Its elegant atmosphere makes it one of northern Italy's most charming destinations.",
+            it: "Verona è una splendida città storica, conosciuta per i suoi monumenti romani, le strade medievali e il legame con Romeo e Giulietta di Shakespeare. La sua atmosfera elegante la rende una delle destinazioni più affascinanti del Nord Italia."
+        },
         attractions: [
             {
-                name: bilingual("Verona Arena", "Arena di Verona"),
-                description: bilingual(
-                    "A remarkably preserved Roman amphitheatre located in Piazza Bra. Today, it is internationally famous for its opera performances and concerts.",
-                    "Un anfiteatro romano straordinariamente conservato situato in Piazza Bra. Oggi è famoso a livello internazionale per le rappresentazioni liriche e i concerti."
-                )
+                name: { en: "Verona Arena", it: "Arena di Verona" },
+                description: { en: "A remarkably preserved Roman amphitheatre still used for concerts and performances.", it: "Un anfiteatro romano straordinariamente conservato, ancora utilizzato per concerti e spettacoli." }
             },
             {
-                name: bilingual("Juliet's House", "Casa di Giulietta"),
-                description: bilingual(
-                    "A historic building associated with Shakespeare's Romeo and Juliet. Its courtyard and famous balcony attract visitors interested in the city's literary tradition.",
-                    "Un edificio storico associato alla storia di Romeo e Giulietta di Shakespeare. Il cortile e il celebre balcone attirano visitatori interessati alla tradizione letteraria della città."
-                )
+                name: { en: "Juliet's House", it: "Casa di Giulietta" },
+                description: { en: "A historic building associated with the famous Shakespearean love story.", it: "Un edificio storico legato alla celebre storia d'amore di Shakespeare." }
             },
             {
-                name: bilingual("Piazza delle Erbe", "Piazza delle Erbe"),
-                description: bilingual(
-                    "One of Verona's oldest and most beautiful squares. It is surrounded by historic palaces, colourful buildings and lively market stalls.",
-                    "Una delle piazze più antiche e belle di Verona. È circondata da palazzi storici, edifici colorati e vivaci bancarelle."
-                )
+                name: { en: "Piazza delle Erbe", it: "Piazza delle Erbe" },
+                description: { en: "A lively historic square surrounded by beautiful buildings and cafés.", it: "Una vivace piazza storica circondata da splendidi edifici e caffè." }
             },
             {
-                name: bilingual("Castelvecchio", "Castelvecchio"),
-                description: bilingual(
-                    "A medieval fortress built by the Scaliger family. Today, it houses an important museum and is connected to the impressive Ponte Scaligero.",
-                    "Una fortezza medievale costruita dalla famiglia degli Scaligeri. Oggi ospita un importante museo ed è collegata all'imponente Ponte Scaligero."
-                )
+                name: { en: "Piazza Bra", it: "Piazza Bra" },
+                description: { en: "One of Verona's largest squares, located beside the Roman Arena.", it: "Una delle piazze più grandi di Verona, situata accanto all'Arena romana." }
             },
             {
-                name: bilingual("Ponte Pietra", "Ponte Pietra"),
-                description: bilingual(
-                    "An ancient Roman bridge crossing the Adige River. It is one of the city's most recognisable historic landmarks and offers beautiful river views.",
-                    "Un antico ponte romano che attraversa il fiume Adige. È uno dei monumenti storici più riconoscibili della città e offre splendide vedute sul fiume."
-                )
+                name: { en: "Castelvecchio", it: "Castelvecchio" },
+                description: { en: "A medieval castle housing an important art museum.", it: "Un castello medievale che ospita un importante museo d'arte." }
             },
             {
-                name: bilingual("Piazza dei Signori", "Piazza dei Signori"),
-                description: bilingual(
-                    "An elegant square surrounded by historic palaces that once hosted the political and administrative life of Verona.",
-                    "Un'elegante piazza circondata da palazzi storici che un tempo ospitavano la vita politica e amministrativa di Verona."
-                )
+                name: { en: "Ponte Pietra", it: "Ponte Pietra" },
+                description: { en: "An ancient Roman bridge crossing the Adige River.", it: "Un antico ponte romano che attraversa il fiume Adige." }
             }
         ]
     },
-
-
-    /* =====================================
-       BOLOGNA
-    ===================================== */
 
     bologna: {
-        image: "../assets/images/italy/Bologna.jpg",
-        name: bilingual("Bologna", "Bologna"),
-        subtitle: bilingual(
-            "Explore the city of porticoes, culture and Italian gastronomy.",
-            "Esplora la città dei portici, della cultura e della gastronomia italiana."
-        ),
-        region: bilingual("Northern Italy", "Italia Settentrionale"),
-        type: bilingual("Historic University City", "Città Storica Universitaria"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Bologna is the capital of Emilia-Romagna and one of Italy's most important cultural and university cities. It is famous for its extensive medieval porticoes, historic towers, red buildings and traditional cuisine. The city is home to the University of Bologna, one of the oldest universities in the world. Its historic centre offers lively squares, museums, churches and a strong gastronomic tradition.",
-            "Bologna è il capoluogo dell'Emilia-Romagna e una delle città culturali e universitarie più importanti d'Italia. È famosa per i suoi lunghi portici medievali, le torri storiche, gli edifici rossi e la cucina tradizionale. La città ospita l'Università di Bologna, una delle più antiche al mondo. Il centro storico offre piazze animate, musei, chiese e una forte tradizione gastronomica."
-        ),
-
+        image: "../assets/images/italy/Bolognapanorama.jpg",
+        name: { en: "Bologna", it: "Bologna" },
+        subtitle: { en: "The Learned City", it: "La Dotta" },
+        region: { en: "Emilia-Romagna", it: "Emilia-Romagna" },
+        type: { en: "Food & Culture", it: "Cucina e cultura" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Bologna is famous for its medieval towers, extensive porticoes, historic university and outstanding cuisine. It combines a lively atmosphere with centuries of history and tradition.",
+            it: "Bologna è famosa per le sue torri medievali, i lunghi portici, la storica università e la straordinaria cucina. Unisce un'atmosfera vivace a secoli di storia e tradizione."
+        },
         attractions: [
             {
-                name: bilingual("Piazza Maggiore", "Piazza Maggiore"),
-                description: bilingual(
-                    "The main square of Bologna and the heart of its historic centre. It is surrounded by important medieval buildings, including the Basilica of San Petronio and Palazzo d'Accursio.",
-                    "La piazza principale di Bologna e il cuore del centro storico. È circondata da importanti edifici medievali, tra cui la Basilica di San Petronio e Palazzo d'Accursio."
-                )
+                name: { en: "Piazza Maggiore", it: "Piazza Maggiore" },
+                description: { en: "The main square and historic heart of Bologna.", it: "La piazza principale e il cuore storico di Bologna." }
             },
             {
-                name: bilingual("Two Towers", "Le Due Torri"),
-                description: bilingual(
-                    "The Asinelli and Garisenda towers are among Bologna's most recognisable symbols. They are remarkable examples of the medieval towers that once dominated the city skyline.",
-                    "Le torri degli Asinelli e della Garisenda sono tra i simboli più riconoscibili di Bologna. Rappresentano importanti esempi delle torri medievali che un tempo caratterizzavano il panorama cittadino."
-                )
+                name: { en: "Two Towers", it: "Due Torri" },
+                description: { en: "The city's famous medieval towers, symbols of Bologna.", it: "Le famose torri medievali, simbolo della città di Bologna." }
             },
             {
-                name: bilingual("Basilica of San Petronio", "Basilica di San Petronio"),
-                description: bilingual(
-                    "An enormous Gothic church overlooking Piazza Maggiore. It is one of the largest churches in Europe and contains important artworks and historical features.",
-                    "Un'enorme chiesa gotica affacciata su Piazza Maggiore. È una delle chiese più grandi d'Europa e conserva importanti opere d'arte ed elementi storici."
-                )
+                name: { en: "Basilica of San Petronio", it: "Basilica di San Petronio" },
+                description: { en: "An impressive church overlooking Piazza Maggiore.", it: "Un'imponente basilica che si affaccia su Piazza Maggiore." }
             },
             {
-                name: bilingual("Archiginnasio", "Archiginnasio"),
-                description: bilingual(
-                    "A historic university building that once housed the University of Bologna. Its decorated corridors and famous Anatomical Theatre reflect the city's academic history.",
-                    "Uno storico edificio universitario che ospitò l'Università di Bologna. I suoi corridoi decorati e il celebre Teatro Anatomico testimoniano la storia accademica della città."
-                )
+                name: { en: "Archiginnasio", it: "Archiginnasio" },
+                description: { en: "A historic university building with a remarkable anatomical theatre.", it: "Uno storico edificio universitario con un suggestivo teatro anatomico." }
             },
             {
-                name: bilingual("Sanctuary of San Luca", "Santuario di San Luca"),
-                description: bilingual(
-                    "A beautiful sanctuary located on a hill overlooking Bologna. It is connected to the city centre by a long covered portico, one of the most distinctive features of Bologna.",
-                    "Un bellissimo santuario situato su una collina che domina Bologna. È collegato al centro cittadino da un lungo portico coperto, una delle caratteristiche più particolari della città."
-                )
+                name: { en: "San Luca Sanctuary", it: "Santuario di San Luca" },
+                description: { en: "A hilltop sanctuary overlooking the city, reached by a famous portico.", it: "Un santuario sulla collina che domina la città, raggiungibile attraverso un famoso portico." }
             },
             {
-                name: bilingual("Quadrilatero Market", "Mercato del Quadrilatero"),
-                description: bilingual(
-                    "A historic market district filled with traditional food shops, local products, cafés and restaurants. It is one of the best places to discover Bologna's gastronomic traditions.",
-                    "Uno storico quartiere del mercato ricco di botteghe alimentari, prodotti locali, caffè e ristoranti. È uno dei luoghi migliori per scoprire le tradizioni gastronomiche bolognesi."
-                )
+                name: { en: "Santo Stefano Complex", it: "Complesso di Santo Stefano" },
+                description: { en: "A group of historic religious buildings known as the Seven Churches.", it: "Un insieme di edifici religiosi storici conosciuto come le Sette Chiese." }
             }
         ]
     },
-
-
-    /* =====================================
-       TURIN
-    ===================================== */
 
     turin: {
-        image: "../assets/images/italy/Turin.jpg",
-        name: bilingual("Turin", "Torino"),
-        subtitle: bilingual(
-            "Discover the elegant city of royal palaces and innovation.",
-            "Scopri l'elegante città dei palazzi reali e dell'innovazione."
-        ),
-        region: bilingual("Northwestern Italy", "Italia Nord-Occidentale"),
-        type: bilingual("Historic Metropolitan City", "Città Metropolitana Storica"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Turin is a historic city in northwestern Italy, surrounded by the Alps and located along the Po River. It was the first capital of unified Italy and preserves an important royal heritage. Its elegant squares, historic cafés, museums and wide boulevards reflect its distinctive character. Turin is also famous for the automotive industry, chocolate, cinema and the Egyptian Museum.",
-            "Torino è una città storica dell'Italia nord-occidentale, circondata dalle Alpi e situata lungo il fiume Po. Fu la prima capitale dell'Italia unita e conserva un importante patrimonio reale. Le sue piazze eleganti, i caffè storici, i musei e gli ampi viali riflettono il suo carattere distintivo. Torino è famosa anche per l'industria automobilistica, il cioccolato, il cinema e il Museo Egizio."
-        ),
-
+        image: "../assets/images/italy/Turinpanorama.jpg",
+        name: { en: "Turin", it: "Torino" },
+        subtitle: { en: "The Elegant City", it: "La Città Elegante" },
+        region: { en: "Piedmont", it: "Piemonte" },
+        type: { en: "Culture & Architecture", it: "Cultura e architettura" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Turin is an elegant city surrounded by the Alps, famous for its royal palaces, historic cafés, museums and grand squares. It is also an important centre of Italian industry and culture.",
+            it: "Torino è un'elegante città circondata dalle Alpi, famosa per i suoi palazzi reali, i caffè storici, i musei e le grandi piazze. È anche un importante centro dell'industria e della cultura italiana."
+        },
         attractions: [
             {
-                name: bilingual("Mole Antonelliana", "Mole Antonelliana"),
-                description: bilingual(
-                    "The most recognisable symbol of Turin. Its distinctive architecture dominates the city skyline and houses the National Museum of Cinema.",
-                    "Il simbolo più riconoscibile di Torino. La sua architettura caratteristica domina il panorama cittadino e ospita il Museo Nazionale del Cinema."
-                )
+                name: { en: "Mole Antonelliana", it: "Mole Antonelliana" },
+                description: { en: "The city's iconic landmark, home to the National Museum of Cinema.", it: "L'iconico monumento della città, sede del Museo Nazionale del Cinema." }
             },
             {
-                name: bilingual("Egyptian Museum", "Museo Egizio"),
-                description: bilingual(
-                    "One of the world's most important museums dedicated to ancient Egyptian civilisation. Its collections include statues, sarcophagi, papyri and archaeological objects.",
-                    "Uno dei musei più importanti al mondo dedicati alla civiltà dell'antico Egitto. Le sue collezioni comprendono statue, sarcofagi, papiri e reperti archeologici."
-                )
+                name: { en: "Egyptian Museum", it: "Museo Egizio" },
+                description: { en: "One of the world's most important museums dedicated to ancient Egypt.", it: "Uno dei musei più importanti al mondo dedicati all'antico Egitto." }
             },
             {
-                name: bilingual("Royal Palace of Turin", "Palazzo Reale di Torino"),
-                description: bilingual(
-                    "A magnificent historic palace that served as the residence of the House of Savoy. Its decorated rooms and gardens reflect the city's royal history.",
-                    "Un magnifico palazzo storico che fu residenza della Casa Savoia. Le sue sale decorate e i giardini raccontano la storia reale della città."
-                )
+                name: { en: "Piazza Castello", it: "Piazza Castello" },
+                description: { en: "A central square surrounded by historic palaces and important monuments.", it: "Una piazza centrale circondata da palazzi storici e importanti monumenti." }
             },
             {
-                name: bilingual("Piazza Castello", "Piazza Castello"),
-                description: bilingual(
-                    "The historic heart of Turin, surrounded by important palaces and monuments. It is one of the city's main meeting points.",
-                    "Il cuore storico di Torino, circondato da importanti palazzi e monumenti. È uno dei principali punti d'incontro della città."
-                )
+                name: { en: "Royal Palace", it: "Palazzo Reale" },
+                description: { en: "The former residence of the House of Savoy, featuring elegant rooms and gardens.", it: "L'antica residenza dei Savoia, con sale eleganti e giardini." }
             },
             {
-                name: bilingual("Basilica of Superga", "Basilica di Superga"),
-                description: bilingual(
-                    "A magnificent basilica located on a hill overlooking Turin. It offers panoramic views of the city and the surrounding Alpine landscape.",
-                    "Una magnifica basilica situata su una collina che domina Torino. Offre panorami sulla città e sul paesaggio alpino circostante."
-                )
+                name: { en: "Valentino Park", it: "Parco del Valentino" },
+                description: { en: "A beautiful riverside park along the Po, ideal for relaxing and walking.", it: "Un bellissimo parco lungo il Po, ideale per passeggiare e rilassarsi." }
             },
             {
-                name: bilingual("Valentino Park", "Parco del Valentino"),
-                description: bilingual(
-                    "A large historic park along the Po River. It is known for its gardens, walking paths and the reconstructed medieval village.",
-                    "Un grande parco storico lungo il fiume Po. È conosciuto per i suoi giardini, i percorsi pedonali e il Borgo Medievale."
-                )
+                name: { en: "Basilica of Superga", it: "Basilica di Superga" },
+                description: { en: "A hilltop basilica offering panoramic views over Turin and the Alps.", it: "Una basilica sulla collina che offre una vista panoramica su Torino e sulle Alpi." }
             }
         ]
     },
-
-
-    /* =====================================
-       GENOA
-    ===================================== */
 
     genoa: {
-        image: "../assets/images/italy/Genoa.jpg",
-        name: bilingual("Genoa", "Genova"),
-        subtitle: bilingual(
-            "Discover the historic maritime city of the Italian Riviera.",
-            "Scopri la storica città marinara della Riviera italiana."
-        ),
-        region: bilingual("Northwestern Italy", "Italia Nord-Occidentale"),
-        type: bilingual("Historic Port City", "Città Portuale Storica"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Genoa is a historic port city in Liguria, located along the Ligurian Sea. Once one of the most powerful maritime republics in the Mediterranean, it preserves an extraordinary architectural and cultural heritage. Its historic centre features narrow medieval streets, grand palaces, churches and traditional neighbourhoods. Genoa is also famous for its harbour, maritime history and local cuisine, including pesto.",
-            "Genova è una città portuale storica della Liguria, situata lungo il Mar Ligure. Un tempo fu una delle più potenti repubbliche marinare del Mediterraneo e conserva uno straordinario patrimonio architettonico e culturale. Il suo centro storico presenta stretti vicoli medievali, grandi palazzi, chiese e quartieri tradizionali. Genova è famosa anche per il porto, la storia marittima e la cucina locale, tra cui il pesto."
-        ),
-
+        image: "../assets/images/italy/Genoapanorama.jpg",
+        name: { en: "Genoa", it: "Genova" },
+        subtitle: { en: "The Historic Maritime City", it: "La Storica Città Marinara" },
+        region: { en: "Liguria", it: "Liguria" },
+        type: { en: "Sea & History", it: "Mare e storia" },
+        season: { en: "Spring / Summer", it: "Primavera / Estate" },
+        description: {
+            en: "Genoa is a historic port city on the Ligurian coast, known for its maritime heritage, narrow old-town streets and impressive palaces. Its harbour and seaside atmosphere make it a distinctive Italian destination.",
+            it: "Genova è una storica città portuale della costa ligure, conosciuta per il suo passato marittimo, i vicoli del centro storico e gli splendidi palazzi. Il porto e l'atmosfera di mare la rendono una destinazione italiana particolare."
+        },
         attractions: [
             {
-                name: bilingual("Old Port", "Porto Antico"),
-                description: bilingual(
-                    "The historic harbour area transformed into a lively cultural and recreational district. It features museums, attractions, restaurants and views of the waterfront.",
-                    "L'antica area portuale trasformata in un vivace quartiere culturale e ricreativo. Comprende musei, attrazioni, ristoranti e panorami sul mare."
-                )
+                name: { en: "Old Port", it: "Porto Antico" },
+                description: { en: "A lively waterfront area with museums, attractions and places to relax.", it: "Una vivace zona sul mare con musei, attrazioni e luoghi dove rilassarsi." }
             },
             {
-                name: bilingual("Aquarium of Genoa", "Acquario di Genova"),
-                description: bilingual(
-                    "One of Europe's largest aquariums, featuring marine environments and a wide variety of aquatic species. It is one of the city's most popular attractions.",
-                    "Uno dei più grandi acquari d'Europa, con ambienti marini e una grande varietà di specie acquatiche. È una delle attrazioni più visitate della città."
-                )
+                name: { en: "Aquarium of Genoa", it: "Acquario di Genova" },
+                description: { en: "One of Europe's largest aquariums, featuring marine life from around the world.", it: "Uno dei più grandi acquari d'Europa, con specie marine provenienti da tutto il mondo." }
             },
             {
-                name: bilingual("Via Garibaldi", "Via Garibaldi"),
-                description: bilingual(
-                    "A historic street famous for its magnificent Renaissance and Baroque palaces. It forms part of the UNESCO-listed Palazzi dei Rolli.",
-                    "Una strada storica famosa per i suoi magnifici palazzi rinascimentali e barocchi. Fa parte dei Palazzi dei Rolli riconosciuti dall'UNESCO."
-                )
+                name: { en: "Via Garibaldi", it: "Via Garibaldi" },
+                description: { en: "A historic street famous for its magnificent Renaissance and Baroque palaces.", it: "Una strada storica famosa per i suoi magnifici palazzi rinascimentali e barocchi." }
             },
             {
-                name: bilingual("San Lorenzo Cathedral", "Cattedrale di San Lorenzo"),
-                description: bilingual(
-                    "The main cathedral of Genoa, famous for its striped marble façade and impressive interior. It is an important symbol of the city's religious and architectural heritage.",
-                    "La principale cattedrale di Genova, famosa per la facciata a fasce marmoree e gli interni suggestivi. È un importante simbolo del patrimonio religioso e architettonico della città."
-                )
+                name: { en: "San Lorenzo Cathedral", it: "Cattedrale di San Lorenzo" },
+                description: { en: "The city's impressive cathedral, recognisable by its striped marble façade.", it: "L'imponente cattedrale della città, riconoscibile dalla facciata in marmo a fasce." }
             },
             {
-                name: bilingual("Piazza De Ferrari", "Piazza De Ferrari"),
-                description: bilingual(
-                    "The main square of Genoa, recognisable by its large central fountain. It is surrounded by historic and cultural buildings.",
-                    "La piazza principale di Genova, riconoscibile per la grande fontana centrale. È circondata da edifici storici e culturali."
-                )
+                name: { en: "Spianata Castelletto", it: "Spianata Castelletto" },
+                description: { en: "A panoramic terrace offering beautiful views over the rooftops and harbour.", it: "Una terrazza panoramica che offre splendide viste sui tetti e sul porto." }
             },
             {
-                name: bilingual("Boccadasse", "Boccadasse"),
-                description: bilingual(
-                    "A picturesque old fishing village within the city, famous for its colourful houses, small beach and seaside atmosphere.",
-                    "Un pittoresco antico borgo di pescatori all'interno della città, famoso per le case colorate, la piccola spiaggia e l'atmosfera marinara."
-                )
+                name: { en: "Boccadasse", it: "Boccadasse" },
+                description: { en: "A picturesque fishing village with colourful houses overlooking the sea.", it: "Un pittoresco borgo di pescatori con case colorate affacciate sul mare." }
             }
         ]
     },
-
-
-    /* =====================================
-       PALERMO
-    ===================================== */
 
     palermo: {
-        image: "../assets/images/italy/Palermo.jpg",
-        name: bilingual("Palermo", "Palermo"),
-        subtitle: bilingual(
-            "Discover the cultural crossroads of the Mediterranean.",
-            "Scopri l'incontro di culture nel cuore del Mediterraneo."
-        ),
-        region: bilingual("Sicily", "Sicilia"),
-        type: bilingual("Historic Coastal City", "Città Storica Costiera"),
-        season: bilingual("Spring – Autumn", "Primavera – Autunno"),
-
-        description: bilingual(
-            "Palermo is the capital of Sicily and one of the Mediterranean's most fascinating historic cities. Its architecture reflects centuries of different cultures, including Arab, Norman, Byzantine and Baroque influences. The city is famous for its historic markets, churches, palaces and lively streets. Palermo also has a rich culinary tradition, with local specialities that reflect the island's diverse history.",
-            "Palermo è il capoluogo della Sicilia e una delle città storiche più affascinanti del Mediterraneo. La sua architettura riflette secoli di culture diverse, tra cui influenze arabe, normanne, bizantine e barocche. La città è famosa per i mercati storici, le chiese, i palazzi e le strade animate. Palermo possiede anche una ricca tradizione culinaria, con specialità locali che riflettono la storia variegata dell'isola."
-        ),
-
+        image: "../assets/images/italy/Palermopanorama.jpg",
+        name: { en: "Palermo", it: "Palermo" },
+        subtitle: { en: "The Heart of Sicily", it: "Il Cuore della Sicilia" },
+        region: { en: "Sicily", it: "Sicilia" },
+        type: { en: "Culture & Tradition", it: "Cultura e tradizione" },
+        season: { en: "Spring / Autumn", it: "Primavera / Autunno" },
+        description: {
+            en: "Palermo is a vibrant Mediterranean city where Arab, Norman and Baroque influences meet. Its historic markets, colourful streets, architecture and food create a unique atmosphere.",
+            it: "Palermo è una vivace città mediterranea dove si incontrano influenze arabe, normanne e barocche. I mercati storici, le strade colorate, l'architettura e la cucina creano un'atmosfera unica."
+        },
         attractions: [
             {
-                name: bilingual("Palermo Cathedral", "Cattedrale di Palermo"),
-                description: bilingual(
-                    "An extraordinary architectural monument combining several styles, including Norman, Gothic and Baroque elements. It is one of the city's most important landmarks.",
-                    "Uno straordinario monumento architettonico che combina diversi stili, tra cui elementi normanni, gotici e barocchi. È uno dei luoghi simbolo più importanti della città."
-                )
+                name: { en: "Palermo Cathedral", it: "Cattedrale di Palermo" },
+                description: { en: "A remarkable cathedral reflecting several centuries of architectural influences.", it: "Una straordinaria cattedrale che riflette diversi secoli di influenze architettoniche." }
             },
             {
-                name: bilingual("Palazzo dei Normanni", "Palazzo dei Normanni"),
-                description: bilingual(
-                    "A historic royal palace that was once the centre of Norman power in Sicily. It contains the magnificent Palatine Chapel, famous for its golden mosaics.",
-                    "Uno storico palazzo reale che fu il centro del potere normanno in Sicilia. Ospita la magnifica Cappella Palatina, famosa per i suoi mosaici dorati."
-                )
+                name: { en: "Palace of the Normans", it: "Palazzo dei Normanni" },
+                description: { en: "A historic royal palace containing the beautiful Palatine Chapel.", it: "Uno storico palazzo reale che ospita la splendida Cappella Palatina." }
             },
             {
-                name: bilingual("Quattro Canti", "Quattro Canti"),
-                description: bilingual(
-                    "An elegant Baroque square at the intersection of two major historic streets. Its decorated façades represent the city's historic districts and patron saints.",
-                    "Un'elegante piazza barocca all'incrocio di due importanti strade storiche. Le sue facciate decorate rappresentano i quartieri storici e le sante patrone della città."
-                )
+                name: { en: "Quattro Canti", it: "Quattro Canti" },
+                description: { en: "An elegant Baroque crossroads in the heart of the historic centre.", it: "Un elegante incrocio barocco nel cuore del centro storico." }
             },
             {
-                name: bilingual("Teatro Massimo", "Teatro Massimo"),
-                description: bilingual(
-                    "One of the largest opera houses in Europe. Its impressive architecture and cultural programme make it one of Palermo's most important landmarks.",
-                    "Uno dei più grandi teatri d'opera d'Europa. La sua architettura imponente e il programma culturale lo rendono uno dei luoghi più importanti di Palermo."
-                )
+                name: { en: "Teatro Massimo", it: "Teatro Massimo" },
+                description: { en: "One of Europe's largest opera houses and a symbol of Palermo.", it: "Uno dei più grandi teatri d'opera d'Europa e simbolo di Palermo." }
             },
             {
-                name: bilingual("Ballarò Market", "Mercato di Ballarò"),
-                description: bilingual(
-                    "A traditional street market famous for its lively atmosphere, local food, fresh produce and Sicilian street-food specialities.",
-                    "Un tradizionale mercato di strada famoso per l'atmosfera vivace, il cibo locale, i prodotti freschi e le specialità dello street food siciliano."
-                )
+                name: { en: "Ballarò Market", it: "Mercato di Ballarò" },
+                description: { en: "A traditional street market full of local flavours and lively atmosphere.", it: "Un tradizionale mercato di strada ricco di sapori locali e atmosfera vivace." }
             },
             {
-                name: bilingual("Mondello Beach", "Spiaggia di Mondello"),
-                description: bilingual(
-                    "A beautiful seaside area near Palermo, known for its sandy beach, clear water and elegant historic seaside buildings.",
-                    "Una splendida località balneare vicino a Palermo, conosciuta per la spiaggia sabbiosa, l'acqua limpida e gli eleganti edifici storici sul mare."
-                )
+                name: { en: "Mondello Beach", it: "Spiaggia di Mondello" },
+                description: { en: "A beautiful seaside area known for its clear water and sandy beach.", it: "Una splendida località balneare conosciuta per l'acqua limpida e la spiaggia sabbiosa." }
             }
         ]
     },
-
-
-    /* =====================================
-       CAGLIARI
-    ===================================== */
 
     cagliari: {
-        image: "../assets/images/italy/Cagliari.jpg",
-        name: bilingual("Cagliari", "Cagliari"),
-        subtitle: bilingual(
-            "Explore the historic capital of the island of Sardinia.",
-            "Esplora la storica capitale dell'isola della Sardegna."
-        ),
-        region: bilingual("Sardinia", "Sardegna"),
-        type: bilingual("Coastal Capital City", "Capoluogo Costiero"),
-        season: bilingual("Spring – Early Autumn", "Primavera – Inizio Autunno"),
-
-        description: bilingual(
-            "Cagliari is the capital of Sardinia, located on the southern coast of the island. Its history has been shaped by different Mediterranean civilisations, leaving behind ancient ruins, historic fortifications and distinctive architecture. The city combines a beautiful waterfront, traditional neighbourhoods, panoramic viewpoints and nearby beaches. Cagliari is also known for its local cuisine and natural surroundings.",
-            "Cagliari è il capoluogo della Sardegna, situato sulla costa meridionale dell'isola. La sua storia è stata influenzata da diverse civiltà mediterranee, che hanno lasciato rovine antiche, fortificazioni storiche e un'architettura caratteristica. La città combina un bellissimo lungomare, quartieri tradizionali, punti panoramici e spiagge vicine. Cagliari è conosciuta anche per la cucina locale e gli ambienti naturali circostanti."
-        ),
-
+        image: "../assets/images/italy/Cagliaripanorama.jpg",
+        name: { en: "Cagliari", it: "Cagliari" },
+        subtitle: { en: "The Gateway to Sardinia", it: "La Porta della Sardegna" },
+        region: { en: "Sardinia", it: "Sardegna" },
+        type: { en: "Sea & Nature", it: "Mare e natura" },
+        season: { en: "Spring / Summer", it: "Primavera / Estate" },
+        description: {
+            en: "Cagliari is the capital of Sardinia, a Mediterranean city overlooking the sea and surrounded by beautiful beaches and natural landscapes. Its historic districts, viewpoints and relaxed atmosphere make it a wonderful destination.",
+            it: "Cagliari è il capoluogo della Sardegna, una città mediterranea affacciata sul mare e circondata da splendide spiagge e paesaggi naturali. I suoi quartieri storici, i punti panoramici e l'atmosfera rilassata la rendono una splendida destinazione."
+        },
         attractions: [
             {
-                name: bilingual("Castello District", "Quartiere Castello"),
-                description: bilingual(
-                    "The historic heart of Cagliari, located on a hill overlooking the city. Its narrow streets, historic buildings and panoramic viewpoints preserve the atmosphere of the old town.",
-                    "Il cuore storico di Cagliari, situato su una collina che domina la città. I suoi vicoli, gli edifici storici e i punti panoramici conservano l'atmosfera della città antica."
-                )
+                name: { en: "Bastion of Saint Remy", it: "Bastione di Saint Remy" },
+                description: { en: "A monumental terrace offering panoramic views over the city and the sea.", it: "Una terrazza monumentale che offre una vista panoramica sulla città e sul mare." }
             },
             {
-                name: bilingual("Bastion of Saint Remy", "Bastione di Saint Remy"),
-                description: bilingual(
-                    "An impressive monumental terrace connecting different parts of the historic centre. It offers beautiful panoramic views over Cagliari and the surrounding coastline.",
-                    "Un'imponente terrazza monumentale che collega diverse parti del centro storico. Offre splendide vedute panoramiche su Cagliari e sulla costa circostante."
-                )
+                name: { en: "Castello District", it: "Quartiere Castello" },
+                description: { en: "The historic hilltop district, filled with narrow streets and historic buildings.", it: "Lo storico quartiere sulla collina, ricco di vicoli ed edifici storici." }
             },
             {
-                name: bilingual("Cagliari Cathedral", "Cattedrale di Cagliari"),
-                description: bilingual(
-                    "A historic cathedral dedicated to Saint Mary, located in the Castello district. Its architecture reflects different historical periods and artistic influences.",
-                    "Una cattedrale storica dedicata a Santa Maria, situata nel quartiere Castello. La sua architettura riflette diversi periodi storici e influenze artistiche."
-                )
+                name: { en: "Poetto Beach", it: "Spiaggia del Poetto" },
+                description: { en: "A long sandy beach popular for swimming, walking and seaside activities.", it: "Una lunga spiaggia sabbiosa, ideale per nuotare, passeggiare e vivere il mare." }
             },
             {
-                name: bilingual("Poetto Beach", "Spiaggia del Poetto"),
-                description: bilingual(
-                    "A long sandy beach stretching along the coast east of the city. It is a popular destination for swimming, walking and enjoying the Mediterranean landscape.",
-                    "Una lunga spiaggia sabbiosa che si estende lungo la costa a est della città. È una destinazione molto frequentata per nuotare, passeggiare e godersi il paesaggio mediterraneo."
-                )
+                name: { en: "Cagliari Cathedral", it: "Cattedrale di Cagliari" },
+                description: { en: "A historic cathedral located in the heart of the Castello district.", it: "Una cattedrale storica situata nel cuore del quartiere Castello." }
             },
             {
-                name: bilingual("Roman Amphitheatre", "Anfiteatro Romano"),
-                description: bilingual(
-                    "An archaeological monument carved into the rock, dating back to Roman times. It provides an important insight into the ancient history of Cagliari.",
-                    "Un monumento archeologico scavato nella roccia e risalente all'epoca romana. Offre un'importante testimonianza della storia antica di Cagliari."
-                )
+                name: { en: "Molentargius Park", it: "Parco di Molentargius" },
+                description: { en: "A protected natural area famous for its wetlands and flamingos.", it: "Un'area naturale protetta famosa per le sue zone umide e i fenicotteri." }
             },
             {
-                name: bilingual("Molentargius Park", "Parco di Molentargius"),
-                description: bilingual(
-                    "A protected natural area famous for its wetlands and flamingos. It is an important destination for birdwatching and nature lovers.",
-                    "Un'area naturale protetta famosa per le sue zone umide e i fenicotteri. È una destinazione importante per il birdwatching e per gli amanti della natura."
-                )
+                name: { en: "Roman Amphitheatre", it: "Anfiteatro Romano" },
+                description: { en: "An ancient Roman monument partly carved into the rock.", it: "Un antico monumento romano in parte scavato nella roccia." }
             }
         ]
     }
-
 };
-
-
-/* =========================================
-   LANGUAGE AND INTERFACE TRANSLATIONS
-========================================= */
-
-let destinationLanguage =
-    localStorage.getItem("italyLanguage") || "en";
-
-if (!["en", "it"].includes(destinationLanguage)) {
-    destinationLanguage = "en";
-}
 
 const destinationInterface = {
-
     en: {
-        discover: "EXPLORE ITALY",
-        overview: "DISCOVER THE DESTINATION",
-        overviewTitle: "Overview",
-        attractions: "PLACES TO EXPLORE",
-        attractionsTitle: "Main Attractions",
-        back: "← BACK TO THE CITY",
+        back: "BACK TO THE CITY",
+        overview: "DESTINATION OVERVIEW",
+        about: "Discover the city",
+        attractions: "TOP ATTRACTIONS",
+        explore: "Explore the best places in this destination",
         region: "REGION",
-        type: "TYPE",
-        season: "BEST TIME TO VISIT",
-        noDestination: "Destination not found."
+        type: "CATEGORY",
+        season: "BEST SEASON"
     },
-
     it: {
-        discover: "ESPLORA L'ITALIA",
-        overview: "SCOPRI LA DESTINAZIONE",
-        overviewTitle: "Panoramica",
-        attractions: "LUOGHI DA ESPLORARE",
-        attractionsTitle: "Attrazioni Principali",
-        back: "← TORNA ALLA CITTÀ",
+        back: "TORNA ALLA CITTÀ",
+        overview: "PANORAMICA DELLA DESTINAZIONE",
+        about: "Scopri la città",
+        attractions: "LUOGHI DA VISITARE",
+        explore: "Scopri i luoghi più belli di questa destinazione",
         region: "REGIONE",
-        type: "TIPOLOGIA",
-        season: "PERIODO MIGLIORE PER VISITARLA",
-        noDestination: "Destinazione non trovata."
+        type: "CATEGORIA",
+        season: "PERIODO MIGLIORE"
     }
-
 };
 
-
-/* =========================================
-   SAFE ELEMENT UPDATE
-========================================= */
-
-function setText(selector, value) {
-
-    const element = document.querySelector(selector);
-
-    if (element) {
-        element.textContent = value;
-    }
-
+function getItalyLanguage() {
+    return localStorage.getItem("italyLanguage") || "en";
 }
 
-
-/* =========================================
-   GET DESTINATION FROM URL
-========================================= */
-
-function getDestinationKey() {
-
-    const params = new URLSearchParams(window.location.search);
-
-    return (params.get("place") || "rome")
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/[^a-z0-9]/g, "");
-
+function setItalyLanguage(language) {
+    localStorage.setItem("italyLanguage", language);
+    renderDestination();
 }
-
-
-/* =========================================
-   DISPLAY DESTINATION
-========================================= */
 
 function renderDestination() {
+    const params = new URLSearchParams(window.location.search);
+    const cityKey = (params.get("place") || "rome").toLowerCase();
+    const city = destinationData[cityKey];
 
-    const key = getDestinationKey();
-    const destination = destinationData[key];
-    const ui = destinationInterface[destinationLanguage];
-
-    document.documentElement.lang = destinationLanguage;
-
-    if (!destination) {
-
-        const nameElement = document.getElementById("destinationName");
-
-        if (nameElement) {
-            nameElement.textContent = ui.noDestination;
-        }
-
-        document.title = "Destination not found | Italy Explore";
+    if (!city) {
+        console.error("Destination not found:", cityKey);
         return;
-
     }
 
+    const language = getItalyLanguage();
+    const t = destinationInterface[language];
 
-    /* HERO IMAGE */
+    document.title = `${city.name[language]} | Italy Explore`;
+
+    const nameElement = document.getElementById("destinationName");
+    const subtitleElement = document.getElementById("destinationSubtitle");
+    const descriptionElement = document.getElementById("destinationDescription");
+    const regionElement = document.getElementById("destinationRegion");
+    const typeElement = document.getElementById("destinationType");
+    const seasonElement = document.getElementById("destinationSeason");
+    const attractionsElement = document.getElementById("attractionsContainer");
+
+    if (nameElement) nameElement.textContent = city.name[language];
+    if (subtitleElement) subtitleElement.textContent = city.subtitle[language];
+    if (descriptionElement) descriptionElement.textContent = city.description[language];
+    if (regionElement) regionElement.textContent = city.region[language];
+    if (typeElement) typeElement.textContent = city.type[language];
+    if (seasonElement) seasonElement.textContent = city.season[language];
 
     const hero = document.querySelector(".destination-hero");
-
-    if (hero && destination.image) {
-
-        hero.style.backgroundImage = `
-            linear-gradient(90deg, rgba(4, 8, 16, 0.95), rgba(4, 8, 16, 0.35)),
-            linear-gradient(0deg, #070b13 0%, transparent 45%),
-            url("${destination.image}")
-        `;
-
+    if (hero) {
+        hero.style.backgroundImage = `linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)), url("${city.image}")`;
     }
 
+    const labels = document.querySelectorAll(".destination-label");
+    if (labels.length > 0) labels[0].textContent = t.overview;
 
-    /* MAIN INFORMATION */
+    const overviewHeading = document.querySelector(".destination-overview .destination-section-heading span");
+    if (overviewHeading) overviewHeading.textContent = t.about;
 
-    const fields = {
+    const attractionsHeading = document.querySelector(".destination-attractions .destination-section-heading span");
+    if (attractionsHeading) attractionsHeading.textContent = t.attractions;
 
-        destinationName: destination.name[destinationLanguage],
-        destinationSubtitle: destination.subtitle[destinationLanguage],
-        destinationDescription: destination.description[destinationLanguage],
-        destinationRegion: destination.region[destinationLanguage],
-        destinationType: destination.type[destinationLanguage],
-        destinationSeason: destination.season[destinationLanguage]
+    const attractionsTitle = document.querySelector(".destination-attractions h2");
+    if (attractionsTitle) attractionsTitle.textContent = t.explore;
 
-    };
-
-    Object.entries(fields).forEach(([id, value]) => {
-
-        const element = document.getElementById(id);
-
-        if (element) {
-            element.textContent = value;
-        }
-
-    });
-
-
-    /* SECTION TITLES */
-
-    setText(".destination-label", ui.discover);
-
-    setText(
-        ".destination-overview .destination-section-heading span",
-        ui.overview
-    );
-
-    setText(".destination-overview h2", ui.overviewTitle);
-
-    setText(
-        ".destination-attractions .destination-section-heading span",
-        ui.attractions
-    );
-
-    setText(".destination-attractions h2", ui.attractionsTitle);
-
-
-    /* BACK BUTTON */
-
-    const backButton = document.querySelector(
-        ".destination-back-button"
-    );
-
+    const backButton = document.querySelector(".destination-back-button");
     if (backButton) {
-
-        backButton.textContent = ui.back;
+        backButton.textContent = t.back;
         backButton.href = "map.html";
-
     }
 
-
-    /* FACT LABELS */
-
-    const factLabels = document.querySelectorAll(
-        ".destination-fact span"
-    );
-
-    if (factLabels[0]) factLabels[0].textContent = ui.region;
-    if (factLabels[1]) factLabels[1].textContent = ui.type;
-    if (factLabels[2]) factLabels[2].textContent = ui.season;
-
-
-    /* ATTRACTIONS */
-
-    const attractionsContainer = document.getElementById(
-        "attractionsContainer"
-    );
-
-    if (attractionsContainer) {
-
-        attractionsContainer.innerHTML = "";
-
-        destination.attractions.forEach(attraction => {
-
-            const card = document.createElement("article");
-            card.className = "attraction-card";
-
-            const content = document.createElement("div");
-            content.className = "attraction-card-content";
-
-            const heading = document.createElement("h3");
-
-            heading.textContent =
-                attraction.name[destinationLanguage];
-
-            const paragraph = document.createElement("p");
-
-            paragraph.textContent =
-                attraction.description[destinationLanguage];
-
-            content.appendChild(heading);
-            content.appendChild(paragraph);
-
-            card.appendChild(content);
-
-            attractionsContainer.appendChild(card);
-
-        });
-
+    const factLabels = document.querySelectorAll(".destination-fact span");
+    if (factLabels.length >= 3) {
+        factLabels[0].textContent = t.region;
+        factLabels[1].textContent = t.type;
+        factLabels[2].textContent = t.season;
     }
 
+    if (attractionsElement) {
+        attractionsElement.innerHTML = city.attractions.map((attraction, index) => `
+            <div class="attraction-card">
+                <div class="attraction-number">${String(index + 1).padStart(2, "0")}</div>
+                <div class="attraction-content">
+                    <h3>${attraction.name[language]}</h3>
+                    <p>${attraction.description[language]}</p>
+                </div>
+            </div>
+        `).join("");
+    }
 
-    /* PAGE TITLE */
-
-    document.title =
-        destination.name[destinationLanguage] + " | Italy Explore";
-
+    const languageSwitcher = document.getElementById("languageSwitcher");
+    if (languageSwitcher) {
+        languageSwitcher.value = language;
+        languageSwitcher.onchange = function () {
+            setItalyLanguage(this.value);
+        };
+    }
 }
 
-
-/* =========================================
-   LANGUAGE SWITCHER
-========================================= */
-
-function initializeDestinationLanguage() {
-
-    const switcher = document.getElementById("languageSwitcher");
-
-    if (!switcher) return;
-
-    switcher.value = destinationLanguage;
-
-    switcher.addEventListener("change", function () {
-
-        if (!["en", "it"].includes(this.value)) return;
-
-        destinationLanguage = this.value;
-
-        localStorage.setItem(
-            "italyLanguage",
-            destinationLanguage
-        );
-
-        renderDestination();
-
-    });
-
-}
-
-
-/* =========================================
-   INITIALIZATION
-========================================= */
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    initializeDestinationLanguage();
-    renderDestination();
-
-});
+document.addEventListener("DOMContentLoaded", renderDestination);
