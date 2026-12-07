@@ -1,7 +1,7 @@
 
 const destinationData = {
     rome: {
-        image: "../assets/images/italy/Romepanorama.jpg",
+        image: "../assets/images/Italy/Romepanorama.jpg",
         name: { en: "Rome", it: "Roma" },
         subtitle: { en: "The Eternal City", it: "La Città Eterna" },
         region: { en: "Lazio", it: "Lazio" },
