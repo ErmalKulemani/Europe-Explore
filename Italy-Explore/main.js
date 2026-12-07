@@ -11,11 +11,20 @@
 
 const supportedLanguages = ["en", "it"];
 
-let currentLanguage = localStorage.getItem("italyLanguage") || "en";
+function getSavedLanguage() {
+    try {
+        const savedLanguage = localStorage.getItem("italyLanguage");
 
-if (!supportedLanguages.includes(currentLanguage)) {
-    currentLanguage = "en";
+        return supportedLanguages.includes(savedLanguage)
+            ? savedLanguage
+            : "en";
+
+    } catch (error) {
+        return "en";
+    }
 }
+
+let currentLanguage = getSavedLanguage();
 
 
 /* =========================================
@@ -30,21 +39,17 @@ function translateCitiesPage(language) {
 
     currentLanguage = language;
 
-    // Update document language
-    document.documentElement.lang = currentLanguage;
+    document.documentElement.lang = language;
 
-    // Translate all elements with data-en and data-it
-    const translatableElements = document.querySelectorAll("[data-en][data-it]");
+    document.querySelectorAll("[data-en][data-it]").forEach(element => {
 
-    translatableElements.forEach(element => {
+        const translation = element.getAttribute(`data-${language}`);
 
-        const translation = element.dataset[currentLanguage];
-
-        if (translation === undefined) {
+        if (translation === null) {
             return;
         }
 
-        // Preserve the arrow inside Discover buttons
+        // Preserve the arrow inside Discover links
         if (element.classList.contains("discover-button")) {
 
             const textNode = Array.from(element.childNodes).find(
@@ -61,54 +66,46 @@ function translateCitiesPage(language) {
         element.textContent = translation;
     });
 
-    // Update active language button
     document.querySelectorAll(".language-btn").forEach(button => {
 
-        const isActive = button.dataset.lang === currentLanguage;
+        const active = button.dataset.lang === language;
 
-        button.classList.toggle("active", isActive);
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
 
-        button.setAttribute("aria-pressed", String(isActive));
     });
 
-    // Save selected language
-    localStorage.setItem("italyLanguage", currentLanguage);
+    try {
+        localStorage.setItem("italyLanguage", language);
+    } catch (error) {
+        console.warn("Language preference could not be saved.");
+    }
 }
 
 
 /* =========================================
-   LANGUAGE SWITCHER
+   LANGUAGE BUTTONS
 ========================================= */
 
-function initializeLanguageSwitcher() {
+document.addEventListener("click", event => {
 
-    const languageButtons = document.querySelectorAll(".language-btn");
+    const button = event.target.closest(".language-btn[data-lang]");
 
-    languageButtons.forEach(button => {
+    if (!button) {
+        return;
+    }
 
-        button.addEventListener("click", () => {
+    translateCitiesPage(button.dataset.lang);
 
-            const selectedLanguage = button.dataset.lang;
-
-            translateCitiesPage(selectedLanguage);
-
-        });
-
-    });
-
-}
+});
 
 
 /* =========================================
-   INITIALIZE CITIES PAGE
+   INITIALIZE
 ========================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    initializeLanguageSwitcher();
-
-    // Apply saved language when opening the page
     translateCitiesPage(currentLanguage);
 
 });
-```
