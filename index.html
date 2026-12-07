@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -54,61 +56,181 @@
                     the beauty of an entire continent.
                 </p>
 
-                <a href="Albania-Explore/albania.html" class="hero-button">
+                <button type="button" class="hero-button" id="exploreCountries">
                     Explore Countries
                     <span>→</span>
-                </a>
+                </button>
 
             </div>
 
-            <!-- RIGHT DESTINATION CARDS -->
+            <!-- COUNTRY CAROUSEL -->
             <div class="destinations">
 
-                <!-- ALBANIA -->
-                <a href="Albania-Explore/albania.html"
-                   class="destination-card destination-albania">
+                <button
+                    type="button"
+                    class="carousel-arrow carousel-prev"
+                    id="carouselPrev"
+                    aria-label="Previous country">
+                    &#10094;
+                </button>
 
-                    <div class="destination-image"></div>
+                <div class="destinations-viewport" id="destinationsViewport" tabindex="0">
 
-                    <div class="destination-top">
-                        <span>ALBANIA</span>
+                    <div class="destinations-track" id="destinationsTrack">
+
+                        <!-- ALBANIA -->
+                        <a href="Albania-Explore/albania.html"
+                           class="destination-card destination-albania">
+
+                            <div class="destination-image"></div>
+
+                            <div class="destination-top">
+                                <span>ALBANIA</span>
+                            </div>
+
+                            <div class="destination-info">
+                                <p>BALKANS</p>
+                                <h2>ALBANIA</h2>
+                                <span>Land of Eagles</span>
+                            </div>
+
+                            <span class="destination-arrow">↗</span>
+
+                        </a>
+
+                        <!-- ITALY -->
+                        <a href="Italy-Explore/italy.html"
+                           class="destination-card destination-italy">
+
+                            <div class="destination-image"></div>
+
+                            <div class="destination-top">
+                                <span>ITALY</span>
+                            </div>
+
+                            <div class="destination-info">
+                                <p>SOUTHERN EUROPE</p>
+                                <h2>ITALY</h2>
+                                <span>Art, History &amp; Beauty</span>
+                            </div>
+
+                            <span class="destination-arrow">↗</span>
+
+                        </a>
+
+                        <!-- NORWAY -->
+                        <a href="Norway-Explore/norway.html"
+                           class="destination-card destination-norway">
+
+                            <div class="destination-image"></div>
+
+                            <div class="destination-top">
+                                <span>NORWAY</span>
+                            </div>
+
+                            <div class="destination-info">
+                                <p>NORTHERN EUROPE</p>
+                                <h2>NORWAY</h2>
+                                <span>Land of Fjords</span>
+                            </div>
+
+                            <span class="destination-arrow">↗</span>
+
+                        </a>
+
                     </div>
 
-                    <div class="destination-info">
-                        <p>BALKANS</p>
-                        <h2>ALBANIA</h2>
-                        <span>Land of Eagles</span>
-                    </div>
+                </div>
 
-                    <span class="destination-arrow">↗</span>
-
-                </a>
-
-                <!-- ITALY -->
-                <a href="Italy-Explore/italy.html"
-                   class="destination-card destination-italy">
-
-                    <div class="destination-image"></div>
-
-                    <div class="destination-top">
-                        <span>ITALY</span>
-                    </div>
-
-                    <div class="destination-info">
-                        <p>SOUTHERN EUROPE</p>
-                        <h2>ITALY</h2>
-                        <span>Art, History & Beauty</span>
-                    </div>
-
-                    <span class="destination-arrow">↗</span>
-
-                </a>
+                <button
+                    type="button"
+                    class="carousel-arrow carousel-next"
+                    id="carouselNext"
+                    aria-label="Next country">
+                    &#10095;
+                </button>
 
             </div>
 
         </section>
 
     </main>
+
+    <!-- CAROUSEL SCRIPT -->
+    <script>
+
+        const track = document.getElementById("destinationsTrack");
+        const viewport = document.getElementById("destinationsViewport");
+
+        const nextButton = document.getElementById("carouselNext");
+        const prevButton = document.getElementById("carouselPrev");
+        const exploreButton = document.getElementById("exploreCountries");
+
+        let isAnimating = false;
+
+        function getStep() {
+            const firstCard = track.querySelector(".destination-card");
+            const trackStyle = window.getComputedStyle(track);
+            const gap = parseFloat(trackStyle.columnGap) || 18;
+
+            return firstCard.getBoundingClientRect().width + gap;
+        }
+
+        function nextCountry() {
+            if (isAnimating) return;
+
+            isAnimating = true;
+
+            track.style.transition = "transform 0.55s cubic-bezier(0.22, 1, 0.36, 1)";
+            track.style.transform = `translateX(-${getStep()}px)`;
+
+            track.addEventListener("transitionend", function moveNext() {
+                track.removeEventListener("transitionend", moveNext);
+
+                track.style.transition = "none";
+                track.appendChild(track.firstElementChild);
+                track.style.transform = "translateX(0)";
+
+                track.offsetHeight;
+
+                track.style.transition = "";
+                isAnimating = false;
+            });
+        }
+
+        function previousCountry() {
+            if (isAnimating) return;
+
+            isAnimating = true;
+
+            track.style.transition = "none";
+            track.prepend(track.lastElementChild);
+            track.style.transform = `translateX(-${getStep()}px)`;
+
+            track.offsetHeight;
+
+            track.style.transition = "transform 0.55s cubic-bezier(0.22, 1, 0.36, 1)";
+            track.style.transform = "translateX(0)";
+
+            track.addEventListener("transitionend", function movePrevious() {
+                track.removeEventListener("transitionend", movePrevious);
+
+                track.style.transition = "";
+                isAnimating = false;
+            });
+        }
+
+        nextButton.addEventListener("click", nextCountry);
+        prevButton.addEventListener("click", previousCountry);
+
+        exploreButton.addEventListener("click", () => {
+            viewport.focus({ preventScroll: true });
+            viewport.classList.remove("destinations-attention");
+            void viewport.offsetWidth;
+            viewport.classList.add("destinations-attention");
+        });
+
+    </script>
 
 </body>
 </html>
