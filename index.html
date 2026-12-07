@@ -1,11 +1,13 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Discover Europe. Explore extraordinary destinations, cultures and landscapes.">
+    <meta name="theme-color" content="#07111e">
 
     <title>Europe Explore | Discover Europe</title>
 
@@ -55,61 +57,205 @@
                     the beauty of an entire continent.
                 </p>
 
-                <a href="Albania-Explore/albania.html" class="hero-button">
+                <button type="button" class="hero-button" id="exploreCountriesBtn">
                     Explore Countries
                     <span>→</span>
-                </a>
+                </button>
 
             </div>
 
-            <!-- RIGHT DESTINATION CARDS -->
-            <div class="destinations">
+            <!-- COUNTRY CAROUSEL -->
+            <div class="destinations-wrapper">
 
-                <!-- ALBANIA -->
-                <a href="Albania-Explore/albania.html"
-                   class="destination-card destination-albania">
+                <button
+                    class="carousel-arrow carousel-prev"
+                    type="button"
+                    aria-label="Previous countries"
+                    id="carouselPrev">
+                    &#10094;
+                </button>
 
-                    <div class="destination-image"></div>
+                <div class="destinations" id="destinationsCarousel">
 
-                    <div class="destination-top">
-                        <span>ALBANIA</span>
-                    </div>
+                    <!-- ALBANIA -->
+                    <a href="Albania-Explore/albania.html"
+                       class="destination-card destination-albania">
 
-                    <div class="destination-info">
-                        <p>BALKANS</p>
-                        <h2>ALBANIA</h2>
-                        <span>Land of Eagles</span>
-                    </div>
+                        <div class="destination-image"></div>
 
-                    <span class="destination-arrow">↗</span>
+                        <div class="destination-top">
+                            <span>ALBANIA</span>
+                        </div>
 
-                </a>
+                        <div class="destination-info">
+                            <p>BALKANS</p>
+                            <h2>ALBANIA</h2>
+                            <span>Land of Eagles</span>
+                        </div>
 
-                <!-- ITALY -->
-                <a href="Italy-Explore/italy.html"
-                   class="destination-card destination-italy">
+                        <span class="destination-arrow">↗</span>
 
-                    <div class="destination-image"></div>
+                    </a>
 
-                    <div class="destination-top">
-                        <span>ITALY</span>
-                    </div>
+                    <!-- ITALY -->
+                    <a href="Italy-Explore/italy.html"
+                       class="destination-card destination-italy">
 
-                    <div class="destination-info">
-                        <p>SOUTHERN EUROPE</p>
-                        <h2>ITALY</h2>
-                        <span>Art, History & Beauty</span>
-                    </div>
+                        <div class="destination-image"></div>
 
-                    <span class="destination-arrow">↗</span>
+                        <div class="destination-top">
+                            <span>ITALY</span>
+                        </div>
 
-                </a>
+                        <div class="destination-info">
+                            <p>SOUTHERN EUROPE</p>
+                            <h2>ITALY</h2>
+                            <span>Art, History &amp; Beauty</span>
+                        </div>
+
+                        <span class="destination-arrow">↗</span>
+
+                    </a>
+
+                    <!-- NORWAY -->
+                    <a href="Norway-Explore/norway.html"
+                       class="destination-card destination-norway">
+
+                        <div class="destination-image"></div>
+
+                        <div class="destination-top">
+                            <span>NORWAY</span>
+                        </div>
+
+                        <div class="destination-info">
+                            <p>NORTHERN EUROPE</p>
+                            <h2>NORWAY</h2>
+                            <span>Land of Fjords</span>
+                        </div>
+
+                        <span class="destination-arrow">↗</span>
+
+                    </a>
+
+                </div>
+
+                <button
+                    class="carousel-arrow carousel-next"
+                    type="button"
+                    aria-label="Next countries"
+                    id="carouselNext">
+                    &#10095;
+                </button>
+
+                <!-- CAROUSEL INDICATORS -->
+                <div class="carousel-indicators" id="carouselIndicators">
+
+                    <button class="carousel-dot active"
+                            type="button"
+                            aria-label="Show Albania"
+                            data-slide="0"></button>
+
+                    <button class="carousel-dot"
+                            type="button"
+                            aria-label="Show Italy"
+                            data-slide="1"></button>
+
+                    <button class="carousel-dot"
+                            type="button"
+                            aria-label="Show Norway"
+                            data-slide="2"></button>
+
+                </div>
 
             </div>
 
         </section>
 
     </main>
+
+    <!-- CAROUSEL SCRIPT -->
+    <script>
+
+        const carousel = document.getElementById("destinationsCarousel");
+        const cards = Array.from(carousel.querySelectorAll(".destination-card"));
+        const dots = Array.from(document.querySelectorAll(".carousel-dot"));
+
+        const prevButton = document.getElementById("carouselPrev");
+        const nextButton = document.getElementById("carouselNext");
+        const exploreButton = document.getElementById("exploreCountriesBtn");
+
+        function getCardPosition(index) {
+            return cards[index].offsetLeft - cards[0].offsetLeft;
+        }
+
+        function goToCard(index) {
+            const safeIndex = Math.max(0, Math.min(index, cards.length - 1));
+
+            carousel.scrollTo({
+                left: getCardPosition(safeIndex),
+                behavior: "smooth"
+            });
+        }
+
+        function updateIndicators() {
+            let activeIndex = 0;
+            let smallestDistance = Infinity;
+
+            cards.forEach((card, index) => {
+                const distance = Math.abs(
+                    carousel.scrollLeft - getCardPosition(index)
+                );
+
+                if (distance < smallestDistance) {
+                    smallestDistance = distance;
+                    activeIndex = index;
+                }
+            });
+
+            dots.forEach((dot, index) => {
+                dot.classList.toggle("active", index === activeIndex);
+            });
+
+            prevButton.disabled = carousel.scrollLeft <= 5;
+
+            nextButton.disabled =
+                carousel.scrollLeft >=
+                carousel.scrollWidth - carousel.clientWidth - 5;
+        }
+
+        prevButton.addEventListener("click", () => {
+            const currentIndex = dots.findIndex(dot =>
+                dot.classList.contains("active")
+            );
+
+            goToCard(Math.max(0, currentIndex - 1));
+        });
+
+        nextButton.addEventListener("click", () => {
+            const currentIndex = dots.findIndex(dot =>
+                dot.classList.contains("active")
+            );
+
+            goToCard(Math.min(cards.length - 1, currentIndex + 1));
+        });
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener("click", () => {
+                goToCard(index);
+            });
+        });
+
+        carousel.addEventListener("scroll", updateIndicators);
+
+        exploreButton.addEventListener("click", () => {
+            goToCard(0);
+        });
+
+        window.addEventListener("resize", updateIndicators);
+
+        updateIndicators();
+
+    </script>
 
 </body>
 </html>
