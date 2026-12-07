@@ -40,7 +40,7 @@ const destinationData = {
     },
 
     venice: {
-        image: "../assets/images/italy/Venicepanorama.jpg",
+        image: "../assets/images/Italy/Venicepanorama.jpg",
         name: { en: "Venice", it: "Venezia" },
         subtitle: { en: "The Floating City", it: "La Città sull'Acqua" },
         region: { en: "Veneto", it: "Veneto" },
@@ -79,7 +79,7 @@ const destinationData = {
     },
 
     florence: {
-        image: "../assets/images/italy/Florencepanorama.jpg",
+        image: "../assets/images/Italy/Florencepanorama.jpg",
         name: { en: "Florence", it: "Firenze" },
         subtitle: { en: "The Cradle of the Renaissance", it: "La Culla del Rinascimento" },
         region: { en: "Tuscany", it: "Toscana" },
@@ -118,7 +118,7 @@ const destinationData = {
     },
 
     milan: {
-        image: "../assets/images/italy/Milanpanorama.jpg",
+        image: "../assets/images/Italy/Milanpanorama.jpg",
         name: { en: "Milan", it: "Milano" },
         subtitle: { en: "Italy's Capital of Fashion", it: "La Capitale Italiana della Moda" },
         region: { en: "Lombardy", it: "Lombardia" },
@@ -157,7 +157,7 @@ const destinationData = {
     },
 
     naples: {
-        image: "../assets/images/italy/Naplespanorama.jpg",
+        image: "../assets/images/Italy/Naplespanorama.jpg",
         name: { en: "Naples", it: "Napoli" },
         subtitle: { en: "The Soul of Southern Italy", it: "L'Anima del Sud Italia" },
         region: { en: "Campania", it: "Campania" },
@@ -196,7 +196,7 @@ const destinationData = {
     },
 
     pisa: {
-        image: "../assets/images/italy/Pisapanorama.jpg",
+        image: "../assets/images/Italy/Pisapanorama.jpg",
         name: { en: "Pisa", it: "Pisa" },
         subtitle: { en: "The City of the Leaning Tower", it: "La Città della Torre Pendente" },
         region: { en: "Tuscany", it: "Toscana" },
@@ -235,7 +235,7 @@ const destinationData = {
     },
 
     verona: {
-        image: "../assets/images/italy/Veronapanorama.jpg",
+        image: "../assets/images/Italy/Veronapanorama.jpg",
         name: { en: "Verona", it: "Verona" },
         subtitle: { en: "The City of Love", it: "La Città dell'Amore" },
         region: { en: "Veneto", it: "Veneto" },
@@ -274,7 +274,7 @@ const destinationData = {
     },
 
     bologna: {
-        image: "../assets/images/italy/Bolognapanorama.jpg",
+        image: "../assets/images/Italy/Bolognapanorama.jpg",
         name: { en: "Bologna", it: "Bologna" },
         subtitle: { en: "The Learned City", it: "La Dotta" },
         region: { en: "Emilia-Romagna", it: "Emilia-Romagna" },
@@ -313,7 +313,7 @@ const destinationData = {
     },
 
     turin: {
-        image: "../assets/images/italy/Turinpanorama.jpg",
+        image: "../assets/images/Italy/Turinpanorama.jpg",
         name: { en: "Turin", it: "Torino" },
         subtitle: { en: "The Elegant City", it: "La Città Elegante" },
         region: { en: "Piedmont", it: "Piemonte" },
@@ -352,7 +352,7 @@ const destinationData = {
     },
 
     genoa: {
-        image: "../assets/images/italy/Genoapanorama.jpg",
+        image: "../assets/images/Italy/Genoapanorama.jpg",
         name: { en: "Genoa", it: "Genova" },
         subtitle: { en: "The Historic Maritime City", it: "La Storica Città Marinara" },
         region: { en: "Liguria", it: "Liguria" },
@@ -391,7 +391,7 @@ const destinationData = {
     },
 
     palermo: {
-        image: "../assets/images/italy/Palermopanorama.jpg",
+        image: "../assets/images/Italy/Palermopanorama.jpg",
         name: { en: "Palermo", it: "Palermo" },
         subtitle: { en: "The Heart of Sicily", it: "Il Cuore della Sicilia" },
         region: { en: "Sicily", it: "Sicilia" },
@@ -430,7 +430,7 @@ const destinationData = {
     },
 
     cagliari: {
-        image: "../assets/images/italy/Cagliaripanorama.jpg",
+        image: "../assets/images/Italy/Cagliaripanorama.jpg",
         name: { en: "Cagliari", it: "Cagliari" },
         subtitle: { en: "The Gateway to Sardinia", it: "La Porta della Sardegna" },
         region: { en: "Sardinia", it: "Sardegna" },
@@ -469,37 +469,59 @@ const destinationData = {
     }
 };
 
+/* =========================================
+   PAGE INTERFACE / TRANSLATIONS
+========================================= */
+
 const destinationInterface = {
     en: {
-        back: "BACK TO THE CITY",
-        overview: "DESTINATION OVERVIEW",
+        home: "Home",
+        destinations: "Destinations",
+        discover: "Discover",
+        heroLabel: "ITALY · TRAVEL GUIDE",
+        overview: "THE DESTINATION",
         about: "Discover the city",
-        attractions: "TOP ATTRACTIONS",
+        attractions: "PLACES & EXPERIENCES",
         explore: "Explore the best places in this destination",
+        back: "BACK TO DESTINATIONS",
         region: "REGION",
-        type: "CATEGORY",
-        season: "BEST SEASON"
+        type: "EXPERIENCE",
+        season: "BEST TIME TO VISIT"
     },
     it: {
-        back: "TORNA ALLA CITTÀ",
-        overview: "PANORAMICA DELLA DESTINAZIONE",
+        home: "Home",
+        destinations: "Destinazioni",
+        discover: "Scopri",
+        heroLabel: "ITALIA · GUIDA DI VIAGGIO",
+        overview: "LA DESTINAZIONE",
         about: "Scopri la città",
-        attractions: "LUOGHI DA VISITARE",
+        attractions: "LUOGHI ED ESPERIENZE",
         explore: "Scopri i luoghi più belli di questa destinazione",
+        back: "TORNA ALLE DESTINAZIONI",
         region: "REGIONE",
-        type: "CATEGORIA",
+        type: "ESPERIENZA",
         season: "PERIODO MIGLIORE"
     }
 };
 
+/* =========================================
+   LANGUAGE
+========================================= */
+
 function getItalyLanguage() {
-    return localStorage.getItem("italyLanguage") || "en";
+    const savedLanguage = localStorage.getItem("italyLanguage");
+
+    return savedLanguage === "it" ? "it" : "en";
 }
 
 function setItalyLanguage(language) {
     localStorage.setItem("italyLanguage", language);
     renderDestination();
 }
+
+/* =========================================
+   RENDER DESTINATION
+========================================= */
 
 function renderDestination() {
     const params = new URLSearchParams(window.location.search);
@@ -514,6 +536,7 @@ function renderDestination() {
     const language = getItalyLanguage();
     const t = destinationInterface[language];
 
+    document.documentElement.lang = language;
     document.title = `${city.name[language]} | Italy Explore`;
 
     const nameElement = document.getElementById("destinationName");
@@ -524,62 +547,153 @@ function renderDestination() {
     const seasonElement = document.getElementById("destinationSeason");
     const attractionsElement = document.getElementById("attractionsContainer");
 
-    if (nameElement) nameElement.textContent = city.name[language];
-    if (subtitleElement) subtitleElement.textContent = city.subtitle[language];
-    if (descriptionElement) descriptionElement.textContent = city.description[language];
-    if (regionElement) regionElement.textContent = city.region[language];
-    if (typeElement) typeElement.textContent = city.type[language];
-    if (seasonElement) seasonElement.textContent = city.season[language];
+    if (nameElement) {
+        nameElement.textContent = city.name[language];
+    }
+
+    if (subtitleElement) {
+        subtitleElement.textContent = city.subtitle[language];
+    }
+
+    if (descriptionElement) {
+        descriptionElement.textContent = city.description[language];
+    }
+
+    if (regionElement) {
+        regionElement.textContent = city.region[language];
+    }
+
+    if (typeElement) {
+        typeElement.textContent = city.type[language];
+    }
+
+    if (seasonElement) {
+        seasonElement.textContent = city.season[language];
+    }
+
+    /* HERO IMAGE */
 
     const hero = document.querySelector(".destination-hero");
+
     if (hero) {
-        hero.style.backgroundImage = `linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)), url("${city.image}")`;
+        hero.style.backgroundImage = `
+            linear-gradient(
+                90deg,
+                rgba(13, 27, 35, 0.65),
+                rgba(13, 27, 35, 0.2)
+            ),
+            url("${city.image}")
+        `;
     }
 
-    const labels = document.querySelectorAll(".destination-label");
-    if (labels.length > 0) labels[0].textContent = t.overview;
+    /* HERO LABEL */
 
-    const overviewHeading = document.querySelector(".destination-overview .destination-section-heading span");
-    if (overviewHeading) overviewHeading.textContent = t.about;
+    const heroLabel = document.querySelector(".destination-hero .destination-label");
 
-    const attractionsHeading = document.querySelector(".destination-attractions .destination-section-heading span");
-    if (attractionsHeading) attractionsHeading.textContent = t.attractions;
+    if (heroLabel) {
+        heroLabel.textContent = t.heroLabel;
+    }
 
-    const attractionsTitle = document.querySelector(".destination-attractions h2");
-    if (attractionsTitle) attractionsTitle.textContent = t.explore;
+    /* OVERVIEW SECTION */
+
+    const overviewLabel = document.querySelector(
+        ".destination-overview .destination-section-heading > span"
+    );
+
+    const overviewTitle = document.querySelector(
+        ".destination-overview .destination-section-heading h2"
+    );
+
+    if (overviewLabel) {
+        overviewLabel.textContent = t.overview;
+    }
+
+    if (overviewTitle) {
+        overviewTitle.textContent = t.about;
+    }
+
+    /* ATTRACTIONS SECTION */
+
+    const attractionsLabel = document.querySelector(
+        ".destination-attractions .destination-section-heading > span"
+    );
+
+    const attractionsTitle = document.querySelector(
+        ".destination-attractions .destination-section-heading h2"
+    );
+
+    if (attractionsLabel) {
+        attractionsLabel.textContent = t.attractions;
+    }
+
+    if (attractionsTitle) {
+        attractionsTitle.textContent = t.explore;
+    }
+
+    /* BACK BUTTON */
 
     const backButton = document.querySelector(".destination-back-button");
+
     if (backButton) {
-        backButton.textContent = t.back;
-        backButton.href = "map.html";
+        backButton.textContent = `← ${t.back}`;
+        backButton.href = "cities.html";
     }
 
+    /* FACT LABELS */
+
     const factLabels = document.querySelectorAll(".destination-fact span");
+
     if (factLabels.length >= 3) {
         factLabels[0].textContent = t.region;
         factLabels[1].textContent = t.type;
         factLabels[2].textContent = t.season;
     }
 
+    /* NAVIGATION TRANSLATIONS */
+
+    document.querySelectorAll(".site-nav a").forEach(link => {
+        const englishText = link.dataset.en;
+        const italianText = link.dataset.it;
+
+        if (language === "it" && italianText) {
+            link.textContent = italianText;
+        } else if (englishText) {
+            link.textContent = englishText;
+        }
+    });
+
+    /* ATTRACTION CARDS */
+
     if (attractionsElement) {
         attractionsElement.innerHTML = city.attractions.map((attraction, index) => `
-            <div class="attraction-card">
-                <div class="attraction-number">${String(index + 1).padStart(2, "0")}</div>
+            <article class="attraction-card">
+                <div class="attraction-number">
+                    ${String(index + 1).padStart(2, "0")}
+                </div>
+
                 <div class="attraction-content">
                     <h3>${attraction.name[language]}</h3>
                     <p>${attraction.description[language]}</p>
                 </div>
-            </div>
+            </article>
         `).join("");
     }
 
+    /* LANGUAGE SELECTOR */
+
     const languageSwitcher = document.getElementById("languageSwitcher");
+
     if (languageSwitcher) {
         languageSwitcher.value = language;
+
         languageSwitcher.onchange = function () {
             setItalyLanguage(this.value);
         };
     }
 }
+
+/* =========================================
+   INITIALIZE
+========================================= */
 
 document.addEventListener("DOMContentLoaded", renderDestination);
