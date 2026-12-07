@@ -15,8 +15,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-   <link rel="stylesheet" href="cities.css?v=3">
-    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="cities.css?v=4">
+    <script src="main.js?v=4" defer></script>
 </head>
 
 <body>
@@ -42,8 +42,8 @@
             </a>
 
             <div class="language-selector">
-                <button type="button" class="language-btn active" data-lang="en">EN</button>
-                <button type="button" class="language-btn" data-lang="it">IT</button>
+                <button type="button" class="language-btn active" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-btn" data-lang="it" aria-pressed="false">IT</button>
             </div>
 
         </div>
@@ -60,14 +60,10 @@
 
                     <p class="section-eyebrow">
                         <span class="eyebrow-line"></span>
-                        <span data-en="THE ITALIAN COLLECTION" data-it="LA COLLEZIONE ITALIANA">
-                            THE ITALIAN COLLECTION
-                        </span>
+                        <span data-en="THE ITALIAN COLLECTION" data-it="LA COLLEZIONE ITALIANA">THE ITALIAN COLLECTION</span>
                     </p>
 
-                    <h1 data-en="Discover Italian Cities" data-it="Scopri le Città Italiane">
-                        Discover Italian Cities
-                    </h1>
+                    <h1 data-en="Discover Italian Cities" data-it="Scopri le Città Italiane">Discover Italian Cities</h1>
 
                     <p class="section-description"
                        data-en="From timeless historic streets to spectacular coastlines, discover the places that make Italy unforgettable."
@@ -79,21 +75,14 @@
 
                 <div class="destination-counter">
                     <span class="counter-number">12</span>
-                    <span class="counter-label" data-en="DESTINATIONS" data-it="DESTINAZIONI">
-                        DESTINATIONS
-                    </span>
+                    <span class="counter-label" data-en="DESTINATIONS" data-it="DESTINAZIONI">DESTINATIONS</span>
                 </div>
 
             </div>
 
             <div class="slider-heading">
-                <span data-en="01 / DESTINATIONS" data-it="01 / DESTINAZIONI">
-                    01 / DESTINATIONS
-                </span>
-
-                <span class="slider-hint" data-en="SCROLL TO EXPLORE" data-it="SCORRI PER ESPLORARE">
-                    SCROLL TO EXPLORE
-                </span>
+                <span data-en="01 / DESTINATIONS" data-it="01 / DESTINAZIONI">01 / DESTINATIONS</span>
+                <span class="slider-hint" data-en="SCROLL TO EXPLORE" data-it="SCORRI PER ESPLORARE">SCROLL TO EXPLORE</span>
             </div>
 
             <div class="cities-container">
@@ -105,14 +94,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">01</span>
                         <span class="city-category" data-en="CAPITAL CITY" data-it="CAPITALE">CAPITAL CITY</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="CENTRAL ITALY" data-it="ITALIA CENTRALE">CENTRAL ITALY</span>
                             <h2>Rome</h2>
-                            <p data-en="Discover the Eternal City and its extraordinary history."
-                               data-it="Scopri la Città Eterna e la sua straordinaria storia.">
-                                Discover the Eternal City and its extraordinary history.
-                            </p>
+                            <p data-en="Discover the Eternal City and its extraordinary history." data-it="Scopri la Città Eterna e la sua straordinaria storia.">Discover the Eternal City and its extraordinary history.</p>
                             <a href="destination.html?place=rome" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -122,14 +107,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">02</span>
                         <span class="city-category" data-en="CITY OF CANALS" data-it="CITTÀ DEI CANALI">CITY OF CANALS</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="NORTHERN ITALY" data-it="ITALIA SETTENTRIONALE">NORTHERN ITALY</span>
                             <h2>Venice</h2>
-                            <p data-en="Explore a magical city built on water."
-                               data-it="Esplora una città magica costruita sull'acqua.">
-                                Explore a magical city built on water.
-                            </p>
+                            <p data-en="Explore a magical city built on water." data-it="Esplora una città magica costruita sull'acqua.">Explore a magical city built on water.</p>
                             <a href="destination.html?place=venice" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -139,14 +120,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">03</span>
                         <span class="city-category" data-en="ART & CULTURE" data-it="ARTE E CULTURA">ART & CULTURE</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="TUSCANY" data-it="TOSCANA">TUSCANY</span>
                             <h2>Florence</h2>
-                            <p data-en="Experience the birthplace of the Renaissance."
-                               data-it="Vivi la città simbolo del Rinascimento.">
-                                Experience the birthplace of the Renaissance.
-                            </p>
+                            <p data-en="Experience the birthplace of the Renaissance." data-it="Vivi la città simbolo del Rinascimento.">Experience the birthplace of the Renaissance.</p>
                             <a href="destination.html?place=florence" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -156,14 +133,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">04</span>
                         <span class="city-category" data-en="FASHION & DESIGN" data-it="MODA E DESIGN">FASHION & DESIGN</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="LOMBARDY" data-it="LOMBARDIA">LOMBARDY</span>
                             <h2>Milan</h2>
-                            <p data-en="Discover Italian style, architecture and innovation."
-                               data-it="Scopri lo stile italiano, l'architettura e l'innovazione.">
-                                Discover Italian style, architecture and innovation.
-                            </p>
+                            <p data-en="Discover Italian style, architecture and innovation." data-it="Scopri lo stile italiano, l'architettura e l'innovazione.">Discover Italian style, architecture and innovation.</p>
                             <a href="destination.html?place=milan" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -173,14 +146,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">05</span>
                         <span class="city-category" data-en="HISTORY & TRADITION" data-it="STORIA E TRADIZIONE">HISTORY & TRADITION</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="SOUTHERN ITALY" data-it="ITALIA MERIDIONALE">SOUTHERN ITALY</span>
                             <h2>Naples</h2>
-                            <p data-en="Discover a vibrant city full of culture and traditions."
-                               data-it="Scopri una città vivace ricca di cultura e tradizioni.">
-                                Discover a vibrant city full of culture and traditions.
-                            </p>
+                            <p data-en="Discover a vibrant city full of culture and traditions." data-it="Scopri una città vivace ricca di cultura e tradizioni.">Discover a vibrant city full of culture and traditions.</p>
                             <a href="destination.html?place=naples" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -190,14 +159,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">06</span>
                         <span class="city-category" data-en="ICONIC LANDMARKS" data-it="MONUMENTI ICONICI">ICONIC LANDMARKS</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="TUSCANY" data-it="TOSCANA">TUSCANY</span>
                             <h2>Pisa</h2>
-                            <p data-en="Visit one of Italy's most recognizable landmarks."
-                               data-it="Visita uno dei monumenti più riconoscibili d'Italia.">
-                                Visit one of Italy's most recognizable landmarks.
-                            </p>
+                            <p data-en="Visit one of Italy's most recognizable landmarks." data-it="Visita uno dei monumenti più riconoscibili d'Italia.">Visit one of Italy's most recognizable landmarks.</p>
                             <a href="destination.html?place=pisa" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -207,14 +172,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">07</span>
                         <span class="city-category" data-en="ROMANTIC CITY" data-it="CITTÀ ROMANTICA">ROMANTIC CITY</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="VENETO" data-it="VENETO">VENETO</span>
                             <h2>Verona</h2>
-                            <p data-en="Explore a city of romance, history and beautiful architecture."
-                               data-it="Esplora una città di romanticismo, storia e splendida architettura.">
-                                Explore a city of romance, history and beautiful architecture.
-                            </p>
+                            <p data-en="Explore a city of romance, history and beautiful architecture." data-it="Esplora una città di romanticismo, storia e splendida architettura.">Explore a city of romance, history and beautiful architecture.</p>
                             <a href="destination.html?place=verona" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -224,14 +185,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">08</span>
                         <span class="city-category" data-en="FOOD & CULTURE" data-it="GASTRONOMIA E CULTURA">FOOD & CULTURE</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="EMILIA-ROMAGNA" data-it="EMILIA-ROMAGNA">EMILIA-ROMAGNA</span>
                             <h2>Bologna</h2>
-                            <p data-en="Discover historic porticoes and renowned Italian cuisine."
-                               data-it="Scopri i portici storici e la rinomata cucina italiana.">
-                                Discover historic porticoes and renowned Italian cuisine.
-                            </p>
+                            <p data-en="Discover historic porticoes and renowned Italian cuisine." data-it="Scopri i portici storici e la rinomata cucina italiana.">Discover historic porticoes and renowned Italian cuisine.</p>
                             <a href="destination.html?place=bologna" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -241,14 +198,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">09</span>
                         <span class="city-category" data-en="ROYAL HERITAGE" data-it="PATRIMONIO REALE">ROYAL HERITAGE</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="PIEDMONT" data-it="PIEMONTE">PIEDMONT</span>
                             <h2>Turin</h2>
-                            <p data-en="Experience elegant squares, palaces and historic cafés."
-                               data-it="Scopri piazze eleganti, palazzi e caffè storici.">
-                                Experience elegant squares, palaces and historic cafés.
-                            </p>
+                            <p data-en="Experience elegant squares, palaces and historic cafés." data-it="Scopri piazze eleganti, palazzi e caffè storici.">Experience elegant squares, palaces and historic cafés.</p>
                             <a href="destination.html?place=turin" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -258,14 +211,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">10</span>
                         <span class="city-category" data-en="COASTAL CITY" data-it="CITTÀ COSTIERA">COASTAL CITY</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="LIGURIA" data-it="LIGURIA">LIGURIA</span>
                             <h2>Genoa</h2>
-                            <p data-en="Discover maritime history and the charm of the Ligurian coast."
-                               data-it="Scopri la storia marittima e il fascino della costa ligure.">
-                                Discover maritime history and the charm of the Ligurian coast.
-                            </p>
+                            <p data-en="Discover maritime history and the charm of the Ligurian coast." data-it="Scopri la storia marittima e il fascino della costa ligure.">Discover maritime history and the charm of the Ligurian coast.</p>
                             <a href="destination.html?place=genoa" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -275,14 +224,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">11</span>
                         <span class="city-category" data-en="SICILIAN CULTURE" data-it="CULTURA SICILIANA">SICILIAN CULTURE</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="SICILY" data-it="SICILIA">SICILY</span>
                             <h2>Palermo</h2>
-                            <p data-en="Explore the unique heritage and atmosphere of Sicily."
-                               data-it="Esplora il patrimonio e l'atmosfera unica della Sicilia.">
-                                Explore the unique heritage and atmosphere of Sicily.
-                            </p>
+                            <p data-en="Explore the unique heritage and atmosphere of Sicily." data-it="Esplora il patrimonio e l'atmosfera unica della Sicilia.">Explore the unique heritage and atmosphere of Sicily.</p>
                             <a href="destination.html?place=palermo" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -292,14 +237,10 @@
                         <div class="city-overlay"></div>
                         <span class="city-index">12</span>
                         <span class="city-category" data-en="SARDINIAN COAST" data-it="COSTA SARDA">SARDINIAN COAST</span>
-
                         <div class="city-content">
                             <span class="city-region" data-en="SARDINIA" data-it="SARDEGNA">SARDINIA</span>
                             <h2>Cagliari</h2>
-                            <p data-en="Discover the beauty of Sardinia, between sea and history."
-                               data-it="Scopri la bellezza della Sardegna, tra mare e storia.">
-                                Discover the beauty of Sardinia, between sea and history.
-                            </p>
+                            <p data-en="Discover the beauty of Sardinia, between sea and history." data-it="Scopri la bellezza della Sardegna, tra mare e storia.">Discover the beauty of Sardinia, between sea and history.</p>
                             <a href="destination.html?place=cagliari" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
                     </article>
@@ -319,15 +260,8 @@
                 </div>
 
                 <div class="slider-arrows">
-
-                    <button type="button" class="slider-arrow" id="prevCity" aria-label="Previous cities">
-                        ←
-                    </button>
-
-                    <button type="button" class="slider-arrow" id="nextCity" aria-label="Next cities">
-                        →
-                    </button>
-
+                    <button type="button" class="slider-arrow" id="prevCity" aria-label="Previous city">←</button>
+                    <button type="button" class="slider-arrow" id="nextCity" aria-label="Next city">→</button>
                 </div>
 
             </div>
@@ -337,50 +271,95 @@
     </main>
 
     <script>
+    (() => {
         const track = document.getElementById("citiesTrack");
         const progressBar = document.getElementById("progressBar");
         const progressLabel = document.getElementById("progressLabel");
-
         const previousButton = document.getElementById("prevCity");
         const nextButton = document.getElementById("nextCity");
 
-        function updateSlider() {
-            const maxScroll = track.scrollWidth - track.clientWidth;
-            const currentScroll = track.scrollLeft;
+        if (!track || !progressBar || !progressLabel || !previousButton || !nextButton) {
+            return;
+        }
 
+        const cards = Array.from(track.querySelectorAll(".city-card"));
+        const totalCards = cards.length;
+
+        if (totalCards === 0) {
+            return;
+        }
+
+        function getCardLeft(index) {
+            const trackRect = track.getBoundingClientRect();
+            const cardRect = cards[index].getBoundingClientRect();
+
+            return track.scrollLeft + cardRect.left - trackRect.left;
+        }
+
+        function getCurrentIndex() {
+            const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+
+            if (track.scrollLeft >= maxScroll - 3) {
+                return totalCards - 1;
+            }
+
+            let index = 0;
+
+            cards.forEach((card, i) => {
+                if (getCardLeft(i) <= track.scrollLeft + 6) {
+                    index = i;
+                }
+            });
+
+            return index;
+        }
+
+        function updateSlider() {
+            const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
             const progress = maxScroll > 0
-                ? currentScroll / maxScroll
+                ? Math.min(1, Math.max(0, track.scrollLeft / maxScroll))
                 : 0;
 
-            progressBar.style.width = `${Math.max(8, progress * 100)}%`;
+            progressBar.style.width = `${progress * 100}%`;
 
-            const currentCard = Math.min(
-                12,
-                Math.floor(currentScroll / (track.querySelector(".city-card").offsetWidth + 22)) + 1
-            );
+            const currentIndex = getCurrentIndex();
 
             progressLabel.textContent =
-                `${String(currentCard).padStart(2, "0")} / 12`;
+                `${String(currentIndex + 1).padStart(2, "0")} / ${String(totalCards).padStart(2, "0")}`;
+
+            previousButton.disabled = track.scrollLeft <= 3;
+            nextButton.disabled = track.scrollLeft >= maxScroll - 3;
+        }
+
+        function goToCard(index) {
+            const targetIndex = Math.max(0, Math.min(index, totalCards - 1));
+
+            track.scrollTo({
+                left: getCardLeft(targetIndex),
+                behavior: "smooth"
+            });
         }
 
         nextButton.addEventListener("click", () => {
-            track.scrollBy({
-                left: track.clientWidth * 0.75,
-                behavior: "smooth"
-            });
+            goToCard(getCurrentIndex() + 1);
         });
 
         previousButton.addEventListener("click", () => {
-            track.scrollBy({
-                left: -track.clientWidth * 0.75,
-                behavior: "smooth"
-            });
+            goToCard(getCurrentIndex() - 1);
         });
 
-        track.addEventListener("scroll", updateSlider);
+        track.addEventListener("scroll", updateSlider, { passive: true });
         window.addEventListener("resize", updateSlider);
+        window.addEventListener("load", updateSlider);
+
+        if ("ResizeObserver" in window) {
+            const observer = new ResizeObserver(updateSlider);
+            observer.observe(track);
+            cards.forEach(card => observer.observe(card));
+        }
 
         updateSlider();
+    })();
     </script>
 
 </body>
