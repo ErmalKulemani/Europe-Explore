@@ -1,4 +1,4 @@
-```javascript
+
 /* =========================================
    ITALY EXPLORE
    CITIES PAGE SYSTEM
