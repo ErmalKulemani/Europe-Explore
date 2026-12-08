@@ -6,6 +6,99 @@ document.addEventListener("DOMContentLoaded", () => {
     const nextButton = document.querySelector("[data-carousel-next]");
     const languageButtons = document.querySelectorAll(".language-btn");
 
+    // ------------------------------
+    // CAMBIO LINGUA INGLESE / NORVEGESE
+    // ------------------------------
+
+    function changeLanguage(language) {
+
+        if (language !== "en" && language !== "no") return;
+
+        document.querySelectorAll("[data-en][data-no]").forEach(element => {
+
+            const translatedText = element.dataset[language];
+
+            // Mantiene eventuali elementi interni, come le frecce
+            const textNode = Array.from(element.childNodes).find(
+                node => node.nodeType === Node.TEXT_NODE
+            );
+
+            if (textNode) {
+                textNode.textContent = translatedText;
+            } else {
+                element.insertBefore(
+                    document.createTextNode(translatedText),
+                    element.firstChild
+                );
+            }
+
+        });
+
+        languageButtons.forEach(button => {
+
+            const active = button.dataset.lang === language;
+
+            button.classList.toggle("active", active);
+
+            button.setAttribute(
+                "aria-pressed",
+                active ? "true" : "false"
+            );
+
+        });
+
+        document.documentElement.lang = language;
+
+        if (previousButton) {
+            previousButton.setAttribute(
+                "aria-label",
+                language === "no"
+                    ? "Forrige byer"
+                    : "Previous cities"
+            );
+        }
+
+        if (nextButton) {
+            nextButton.setAttribute(
+                "aria-label",
+                language === "no"
+                    ? "Neste byer"
+                    : "Next cities"
+            );
+        }
+
+    }
+
+    // ------------------------------
+    // ATTIVAZIONE PULSANTI LINGUA
+    // ------------------------------
+
+    languageButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+            changeLanguage(button.dataset.lang);
+        });
+
+    });
+
+    // ------------------------------
+    // LINGUA INIZIALE
+    // ------------------------------
+
+    const activeLanguageButton = document.querySelector(
+        ".language-btn.active"
+    );
+
+    const initialLanguage =
+        activeLanguageButton?.dataset.lang || "en";
+
+    changeLanguage(initialLanguage);
+
+
+    // ------------------------------
+    // CAROSELLO CITTÀ
+    // ------------------------------
+
     if (!track) return;
 
     const cards = Array.from(track.querySelectorAll(".city-card"));
@@ -17,9 +110,8 @@ document.addEventListener("DOMContentLoaded", () => {
     let activeIndex = 0;
     let scrollTimer = null;
 
-    // ------------------------------
+
     // CALCOLO POSIZIONE CITTÀ
-    // ------------------------------
 
     function getCardPosition(index) {
 
@@ -33,9 +125,8 @@ document.addEventListener("DOMContentLoaded", () => {
         return track.scrollLeft + cardLeft - trackLeft;
     }
 
-    // ------------------------------
+
     // SCORRIMENTO VERSO UNA CITTÀ
-    // ------------------------------
 
     function scrollToCard(index) {
 
@@ -63,9 +154,8 @@ document.addEventListener("DOMContentLoaded", () => {
         updateArrows();
     }
 
-    // ------------------------------
+
     // AGGIORNAMENTO CITTÀ ATTIVA
-    // ------------------------------
 
     function updateActiveIndex() {
 
@@ -97,9 +187,8 @@ document.addEventListener("DOMContentLoaded", () => {
         updateArrows();
     }
 
-    // ------------------------------
+
     // AGGIORNAMENTO FRECCE
-    // ------------------------------
 
     function updateArrows() {
 
@@ -124,9 +213,8 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // ------------------------------
+
     // FRECCIA PRECEDENTE
-    // ------------------------------
 
     if (previousButton) {
 
@@ -142,9 +230,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // ------------------------------
+
     // FRECCIA SUCCESSIVA
-    // ------------------------------
 
     if (nextButton) {
 
@@ -163,9 +250,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // ------------------------------
+
     // AGGIORNAMENTO DURANTE LO SCORRIMENTO
-    // ------------------------------
 
     track.addEventListener("scroll", () => {
 
@@ -177,9 +263,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ------------------------------
+
     // RIDIMENSIONAMENTO
-    // ------------------------------
 
     window.addEventListener("resize", () => {
 
@@ -188,83 +273,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ------------------------------
-    // CAMBIO LINGUA INGLESE / NORVEGESE
-    // ------------------------------
 
-    function changeLanguage(language) {
-
-        if (language !== "en" && language !== "no") return;
-
-        document.querySelectorAll("[data-en][data-no]").forEach(element => {
-
-            element.textContent = element.dataset[language];
-
-        });
-
-        languageButtons.forEach(button => {
-
-            const active = button.dataset.lang === language;
-
-            button.classList.toggle("active", active);
-
-            button.setAttribute(
-                "aria-pressed",
-                active ? "true" : "false"
-            );
-
-        });
-
-        document.documentElement.lang = language;
-
-        if (previousButton) {
-
-            previousButton.setAttribute(
-                "aria-label",
-                language === "no"
-                    ? "Forrige byer"
-                    : "Previous cities"
-            );
-
-        }
-
-        if (nextButton) {
-
-            nextButton.setAttribute(
-                "aria-label",
-                language === "no"
-                    ? "Neste byer"
-                    : "Next cities"
-            );
-
-        }
-
-    }
-
-    // ------------------------------
-    // ATTIVAZIONE PULSANTI LINGUA
-    // ------------------------------
-
-    languageButtons.forEach(button => {
-
-        button.addEventListener("click", () => {
-            changeLanguage(button.dataset.lang);
-        });
-
-    });
-
-    // ------------------------------
-    // STATO INIZIALE
-    // ------------------------------
-
-    const activeLanguageButton = document.querySelector(
-        ".language-btn.active"
-    );
-
-    const initialLanguage =
-        activeLanguageButton?.dataset.lang || "en";
-
-    changeLanguage(initialLanguage);
+    // STATO INIZIALE DEL CAROSELLO
 
     updateActiveIndex();
     updateArrows();
