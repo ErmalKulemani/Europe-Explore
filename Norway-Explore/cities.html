@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -60,11 +61,9 @@
 
         button:focus-visible,
         a:focus-visible {
-            outline: 2px solid #ffffff;
+            outline: 2px solid var(--red);
             outline-offset: 4px;
         }
-
-        /* PAGE BACKGROUND */
 
         .page-background {
             position: relative;
@@ -73,16 +72,6 @@
             overflow: hidden;
 
             background:
-                radial-gradient(
-                    ellipse at 15% 12%,
-                    rgba(31, 77, 111, 0.30),
-                    transparent 42%
-                ),
-                radial-gradient(
-                    ellipse at 88% 35%,
-                    rgba(20, 57, 86, 0.25),
-                    transparent 43%
-                ),
                 linear-gradient(
                     135deg,
                     #0b1c30 0%,
@@ -96,23 +85,22 @@
         .site-header {
             position: relative;
             z-index: 10;
-
-            min-height: 72px;
-            padding: 0 5%;
+            min-height: 76px;
+            padding: 0 4.3%;
 
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 25px;
 
-            background: rgba(5, 17, 31, 0.88);
+            background: rgba(5, 17, 31, 0.96);
             border-bottom: 1px solid rgba(255,255,255,0.10);
         }
 
         .logo {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 9px;
 
             font-family: "Orbitron", sans-serif;
             font-size: 19px;
@@ -124,15 +112,69 @@
         .logo-symbol {
             color: var(--red);
             font-size: 27px;
+            margin-right: 2px;
         }
 
         .logo strong {
             color: var(--red);
         }
 
-        .main-nav {
-            height: 72px;
+        /* FLAG BETWEEN NORWAY AND EXPLORE */
 
+        .logo-flag {
+            position: relative;
+            display: inline-block;
+            width: 27px;
+            height: 18px;
+            flex-shrink: 0;
+            margin: 0 1px;
+
+            background: #ba0c2f;
+            box-shadow: 0 2px 7px rgba(0,0,0,0.3);
+        }
+
+        .logo-flag::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 7px;
+            width: 6px;
+            height: 100%;
+            background: white;
+        }
+
+        .logo-flag::after {
+            content: "";
+            position: absolute;
+            top: 6px;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: white;
+        }
+
+        .logo-flag-blue-vertical {
+            position: absolute;
+            z-index: 2;
+            top: 0;
+            left: 9px;
+            width: 3px;
+            height: 100%;
+            background: #00205b;
+        }
+
+        .logo-flag-blue-horizontal {
+            position: absolute;
+            z-index: 2;
+            top: 8px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: #00205b;
+        }
+
+        .main-nav {
+            height: 76px;
             display: flex;
             align-items: center;
             gap: 34px;
@@ -163,10 +205,8 @@
             position: absolute;
             bottom: 0;
             left: 0;
-
             width: 100%;
             height: 3px;
-
             background: var(--red);
         }
 
@@ -204,7 +244,6 @@
 
             border: 1px solid rgba(255,255,255,0.20);
             border-radius: 30px;
-
             background: rgba(255,255,255,0.04);
         }
 
@@ -220,8 +259,8 @@
 
             font-size: 10px;
             font-weight: 800;
-
             cursor: pointer;
+
             transition: 0.25s ease;
         }
 
@@ -234,30 +273,54 @@
             color: white;
         }
 
-        /* INTRODUCTION */
+        /* FULL-WIDTH HERO IMAGE */
 
         .intro {
-            width: 90%;
-            max-width: 1450px;
-            min-height: 260px;
-            margin: 0 auto;
+            position: relative;
+            width: 100%;
+            min-height: 375px;
+            padding: 48px 4.3%;
 
             display: flex;
             align-items: center;
 
-            padding: 38px 0 42px;
+            isolation: isolate;
+            overflow: hidden;
+
+            background-image:
+                linear-gradient(
+                    90deg,
+                    rgba(4, 17, 32, 0.91) 0%,
+                    rgba(4, 17, 32, 0.76) 38%,
+                    rgba(4, 17, 32, 0.28) 100%
+                ),
+                linear-gradient(
+                    0deg,
+                    rgba(4, 17, 32, 0.38),
+                    transparent 55%
+                ),
+                url("assets/images/norway-cities-hero.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            border-bottom: 1px solid rgba(255,255,255,0.10);
         }
 
         .intro-content {
-            max-width: 820px;
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 1450px;
+            margin: 0 auto;
         }
 
         .eyebrow {
             display: flex;
             align-items: center;
             gap: 14px;
-
-            margin-bottom: 16px;
+            margin-bottom: 17px;
 
             color: #e4edf7;
             font-size: 11px;
@@ -270,34 +333,30 @@
             width: 43px;
             height: 2px;
             flex-shrink: 0;
-
             background: var(--red);
         }
 
         .intro h1 {
             font-family: "Orbitron", sans-serif;
-            font-size: clamp(39px, 4.3vw, 55px);
+            font-size: clamp(42px, 4.3vw, 58px);
             font-weight: 800;
-            line-height: 1.16;
+            line-height: 1.17;
             letter-spacing: 1px;
             color: var(--white);
         }
 
-        .intro h1 span {
-            color: var(--white);
-        }
-
-        .intro h1 span:last-child {
-            color: #c9dced;
+        .intro h1 .title-red {
+            color: var(--red);
         }
 
         .intro-description {
             max-width: 650px;
-            margin-top: 16px;
+            margin-top: 19px;
 
-            color: #c5d3e2;
+            color: #e0eaf5;
             font-size: 15px;
             line-height: 1.7;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.45);
         }
 
         /* CITIES AREA */
@@ -312,7 +371,6 @@
                 rgba(7, 23, 41, 0.35)
             );
 
-            border-top: 1px solid rgba(255,255,255,0.09);
             border-bottom: 1px solid rgba(255,255,255,0.08);
         }
 
@@ -343,7 +401,6 @@
             width: 5px;
             height: 28px;
             flex-shrink: 0;
-
             background: var(--red);
         }
 
@@ -362,7 +419,6 @@
             width: 100%;
             max-width: 1600px;
             margin: 0 auto;
-
             padding: 0 5.5%;
         }
 
@@ -374,13 +430,11 @@
 
             overflow-x: auto;
             overflow-y: hidden;
-
             padding: var(--carousel-top) 2px 12px;
 
             scroll-behavior: smooth;
             scroll-snap-type: x mandatory;
             scrollbar-width: none;
-
             overscroll-behavior-x: contain;
         }
 
@@ -395,7 +449,6 @@
             height: var(--card-height);
             min-width: 0;
             overflow: hidden;
-
             display: block;
 
             border: 1px solid rgba(205, 222, 241, 0.34);
@@ -421,29 +474,25 @@
             content: "";
             position: absolute;
             z-index: 2;
-
             top: 0;
             left: 0;
             right: 0;
-
             height: 3px;
 
             background: linear-gradient(
                 90deg,
-                #ffffff,
-                var(--red)
+                var(--red),
+                #ffffff 75%
             );
 
-            opacity: 0.9;
+            opacity: 1;
         }
 
         .city-card:hover {
             transform: translateY(-4px);
             border-color: var(--red);
-            box-shadow: 0 12px 28px rgba(0,0,0,0.28);
+            box-shadow: 0 12px 28px rgba(237, 28, 59, 0.13);
         }
-
-        /* TEMPORARY GRAPHIC BACKGROUND */
 
         .city-image {
             position: absolute;
@@ -465,25 +514,28 @@
                 );
         }
 
+        /* CITY NUMBERS */
+
         .city-number {
             position: absolute;
             z-index: 1;
-
             top: 14px;
             right: 14px;
 
-            color: white;
+            color: #ffffff;
             font-family: "Orbitron", sans-serif;
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 800;
 
-            text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+            text-shadow:
+                1px 1px 0 var(--red),
+                -1px -1px 0 rgba(237, 28, 59, 0.65),
+                0 2px 7px rgba(0,0,0,0.65);
         }
 
         .city-content {
             position: absolute;
             z-index: 1;
-
             left: 15px;
             right: 15px;
             bottom: 16px;
@@ -492,7 +544,7 @@
         .city-region {
             margin-bottom: 7px;
 
-            color: #f04a61;
+            color: #ff5269;
             font-size: 9px;
             font-weight: 800;
             letter-spacing: 1.6px;
@@ -527,7 +579,7 @@
             align-items: center;
             justify-content: center;
 
-            border: 1px solid rgba(255,255,255,0.65);
+            border: 1px solid var(--red);
             border-radius: 50%;
 
             background: rgba(5, 20, 38, 0.75);
@@ -563,7 +615,7 @@
             align-items: center;
             justify-content: center;
 
-            border: 1px solid rgba(255,255,255,0.62);
+            border: 1px solid var(--red);
             border-radius: 50%;
 
             background: rgba(5, 20, 38, 0.96);
@@ -579,19 +631,21 @@
 
         .carousel-arrow span {
             display: block;
-
             font-family: Arial, sans-serif;
             font-size: 29px;
             font-weight: 400;
             line-height: 1;
-
             transform: translateY(-1px);
         }
 
-        .carousel-arrow:hover {
+        .carousel-arrow:hover:not(:disabled) {
             background: var(--red);
             border-color: var(--red);
             transform: translateY(-50%) scale(1.06);
+        }
+
+        .carousel-arrow:disabled {
+            border-color: rgba(255,255,255,0.25);
         }
 
         .carousel-arrow.prev {
@@ -605,20 +659,27 @@
         /* FOOTER */
 
         .site-footer {
-            min-height: 76px;
+            min-height: 82px;
             padding: 17px 5%;
 
-            display: flex;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
             align-items: center;
-            justify-content: center;
-            gap: 20px;
+            gap: 25px;
 
             background: rgba(4, 16, 31, 0.75);
             border-top: 1px solid rgba(255,255,255,0.10);
         }
 
+        .footer-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            min-width: 0;
+        }
+
         .footer-line {
-            width: 17%;
+            width: 100%;
             max-width: 230px;
             height: 1px;
 
@@ -629,7 +690,8 @@
             );
         }
 
-        .footer-line:last-child {
+        .footer-line-right {
+            justify-self: end;
             background: linear-gradient(
                 90deg,
                 var(--red),
@@ -640,73 +702,63 @@
         .footer-text {
             color: #dce7f3;
             font-family: "Orbitron", sans-serif;
-            font-size: 9px;
+            font-size: 10px;
             font-weight: 700;
             letter-spacing: 2.5px;
             white-space: nowrap;
         }
 
-        /* NORWEGIAN FLAG */
+        /* FOOTER FLAG */
 
         .norway-flag {
             position: relative;
+            justify-self: center;
 
-            width: 36px;
-            height: 24px;
+            width: 42px;
+            height: 28px;
             flex-shrink: 0;
 
             background: #ba0c2f;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.25);
         }
 
         .norway-flag::before {
             content: "";
             position: absolute;
-
             top: 0;
-            left: 9px;
-
-            width: 8px;
+            left: 11px;
+            width: 9px;
             height: 100%;
-
             background: white;
         }
 
         .norway-flag::after {
             content: "";
             position: absolute;
-
-            top: 8px;
+            top: 9px;
             left: 0;
-
             width: 100%;
-            height: 8px;
-
+            height: 9px;
             background: white;
         }
 
         .flag-blue-vertical {
             position: absolute;
             z-index: 2;
-
             top: 0;
-            left: 11px;
-
+            left: 14px;
             width: 4px;
             height: 100%;
-
             background: #00205b;
         }
 
         .flag-blue-horizontal {
             position: absolute;
             z-index: 2;
-
-            top: 10px;
+            top: 11px;
             left: 0;
-
             width: 100%;
             height: 4px;
-
             background: #00205b;
         }
 
@@ -730,6 +782,10 @@
                 grid-auto-columns: calc((100% - 30px) / 3);
             }
 
+            .intro {
+                min-height: 340px;
+            }
+
             .intro h1 {
                 font-size: 47px;
             }
@@ -747,15 +803,13 @@
             .site-header {
                 min-height: 68px;
                 height: auto;
-
                 padding: 13px 4%;
-
                 flex-wrap: wrap;
                 gap: 15px;
             }
 
             .logo {
-                font-size: 17px;
+                font-size: 16px;
             }
 
             .main-nav {
@@ -777,8 +831,9 @@
             }
 
             .intro {
-                min-height: 260px;
-                padding: 32px 0;
+                min-height: 330px;
+                padding: 38px 5%;
+                background-position: center;
             }
 
             .intro h1 {
@@ -821,7 +876,37 @@
             .logo {
                 width: 100%;
                 justify-content: center;
-                font-size: 16px;
+                font-size: 14px;
+                gap: 7px;
+            }
+
+            .logo-symbol {
+                font-size: 22px;
+            }
+
+            .logo-flag {
+                width: 23px;
+                height: 15px;
+            }
+
+            .logo-flag::before {
+                left: 6px;
+                width: 5px;
+            }
+
+            .logo-flag::after {
+                top: 5px;
+                height: 5px;
+            }
+
+            .logo-flag-blue-vertical {
+                left: 8px;
+                width: 2px;
+            }
+
+            .logo-flag-blue-horizontal {
+                top: 7px;
+                height: 2px;
             }
 
             .main-nav {
@@ -838,8 +923,9 @@
             }
 
             .intro {
-                min-height: 260px;
-                padding: 30px 0;
+                min-height: 300px;
+                padding: 30px 5%;
+                background-position: center;
             }
 
             .eyebrow {
@@ -926,11 +1012,16 @@
 
             .site-footer {
                 min-height: 70px;
+                padding: 15px 4%;
                 gap: 12px;
             }
 
+            .footer-left {
+                gap: 9px;
+            }
+
             .footer-line {
-                width: 9%;
+                display: none;
             }
 
             .footer-text {
@@ -969,7 +1060,7 @@
         @media (max-width: 360px) {
 
             .logo {
-                font-size: 14px;
+                font-size: 12px;
             }
 
             .back-button {
@@ -993,10 +1084,6 @@
             .footer-text {
                 font-size: 7px;
                 letter-spacing: 1px;
-            }
-
-            .footer-line {
-                width: 6%;
             }
         }
 
@@ -1025,7 +1112,14 @@
 
         <a href="norway.html" class="logo">
             <span class="logo-symbol">✦</span>
-            <span>NORWAY <strong>EXPLORE</strong></span>
+            <span>NORWAY</span>
+
+            <span class="logo-flag" role="img" aria-label="Norwegian flag">
+                <span class="logo-flag-blue-vertical"></span>
+                <span class="logo-flag-blue-horizontal"></span>
+            </span>
+
+            <strong>EXPLORE</strong>
         </a>
 
         <nav class="main-nav" aria-label="Main navigation">
@@ -1085,7 +1179,7 @@
 
     <main>
 
-        <!-- INTRODUCTION -->
+        <!-- FULL-WIDTH IMAGE AND TITLE -->
 
         <section class="intro">
 
@@ -1101,7 +1195,8 @@
                     <span data-en="NORWAY'S"
                           data-no="NORGES">NORWAY'S</span><br>
 
-                    <span data-en="CITIES"
+                    <span class="title-red"
+                          data-en="CITIES"
                           data-no="BYER">CITIES</span>
                 </h1>
 
@@ -1157,348 +1252,180 @@
                     <!-- 01 OSLO -->
 
                     <a href="city.html?place=oslo" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">01</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Eastern Norway"
-                                 data-no="Østlandet">
-                                Eastern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Eastern Norway" data-no="Østlandet">Eastern Norway</div>
                             <h3>Oslo</h3>
-
-                            <p data-en="The Norwegian Capital"
-                               data-no="Norges hovedstad">
-                                The Norwegian Capital
-                            </p>
-
+                            <p data-en="The Norwegian Capital" data-no="Norges hovedstad">The Norwegian Capital</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 02 BERGEN -->
 
                     <a href="city.html?place=bergen" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">02</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Western Norway"
-                                 data-no="Vestlandet">
-                                Western Norway
-                            </div>
-
+                            <div class="city-region" data-en="Western Norway" data-no="Vestlandet">Western Norway</div>
                             <h3>Bergen</h3>
-
-                            <p data-en="The City of Seven Mountains"
-                               data-no="Byen mellom de syv fjell">
-                                The City of Seven Mountains
-                            </p>
-
+                            <p data-en="The City of Seven Mountains" data-no="Byen mellom de syv fjell">The City of Seven Mountains</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 03 TROMSØ -->
 
                     <a href="city.html?place=tromso" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">03</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Northern Norway"
-                                 data-no="Nord-Norge">
-                                Northern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Northern Norway" data-no="Nord-Norge">Northern Norway</div>
                             <h3>Tromsø</h3>
-
-                            <p data-en="The Arctic City"
-                               data-no="Den arktiske byen">
-                                The Arctic City
-                            </p>
-
+                            <p data-en="The Arctic City" data-no="Den arktiske byen">The Arctic City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 04 STAVANGER -->
 
                     <a href="city.html?place=stavanger" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">04</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Western Norway"
-                                 data-no="Vestlandet">
-                                Western Norway
-                            </div>
-
+                            <div class="city-region" data-en="Western Norway" data-no="Vestlandet">Western Norway</div>
                             <h3>Stavanger</h3>
-
-                            <p data-en="The Fjord City"
-                               data-no="Fjordbyen">
-                                The Fjord City
-                            </p>
-
+                            <p data-en="The Fjord City" data-no="Fjordbyen">The Fjord City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 05 TRONDHEIM -->
 
                     <a href="city.html?place=trondheim" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">05</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Central Norway"
-                                 data-no="Midt-Norge">
-                                Central Norway
-                            </div>
-
+                            <div class="city-region" data-en="Central Norway" data-no="Midt-Norge">Central Norway</div>
                             <h3>Trondheim</h3>
-
-                            <p data-en="The Historic City"
-                               data-no="Den historiske byen">
-                                The Historic City
-                            </p>
-
+                            <p data-en="The Historic City" data-no="Den historiske byen">The Historic City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 06 ÅLESUND -->
 
                     <a href="city.html?place=alesund" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">06</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Western Norway"
-                                 data-no="Vestlandet">
-                                Western Norway
-                            </div>
-
+                            <div class="city-region" data-en="Western Norway" data-no="Vestlandet">Western Norway</div>
                             <h3>Ålesund</h3>
-
-                            <p data-en="The Art Nouveau City"
-                               data-no="Jugendstilbyen">
-                                The Art Nouveau City
-                            </p>
-
+                            <p data-en="The Art Nouveau City" data-no="Jugendstilbyen">The Art Nouveau City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 07 KRISTIANSAND -->
 
                     <a href="city.html?place=kristiansand" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">07</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Southern Norway"
-                                 data-no="Sørlandet">
-                                Southern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Southern Norway" data-no="Sørlandet">Southern Norway</div>
                             <h3>Kristiansand</h3>
-
-                            <p data-en="The Southern Coast"
-                               data-no="Sørlandskysten">
-                                The Southern Coast
-                            </p>
-
+                            <p data-en="The Southern Coast" data-no="Sørlandskysten">The Southern Coast</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 08 BODØ -->
 
                     <a href="city.html?place=bodo" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">08</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Northern Norway"
-                                 data-no="Nord-Norge">
-                                Northern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Northern Norway" data-no="Nord-Norge">Northern Norway</div>
                             <h3>Bodø</h3>
-
-                            <p data-en="The Northern Gateway"
-                               data-no="Porten til nord">
-                                The Northern Gateway
-                            </p>
-
+                            <p data-en="The Northern Gateway" data-no="Porten til nord">The Northern Gateway</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 09 LILLEHAMMER -->
 
                     <a href="city.html?place=lillehammer" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">09</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Eastern Norway"
-                                 data-no="Østlandet">
-                                Eastern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Eastern Norway" data-no="Østlandet">Eastern Norway</div>
                             <h3>Lillehammer</h3>
-
-                            <p data-en="The Mountain Town"
-                               data-no="Fjellbyen">
-                                The Mountain Town
-                            </p>
-
+                            <p data-en="The Mountain Town" data-no="Fjellbyen">The Mountain Town</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 10 MOLDE -->
 
                     <a href="city.html?place=molde" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">10</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Western Norway"
-                                 data-no="Vestlandet">
-                                Western Norway
-                            </div>
-
+                            <div class="city-region" data-en="Western Norway" data-no="Vestlandet">Western Norway</div>
                             <h3>Molde</h3>
-
-                            <p data-en="The City of Roses"
-                               data-no="Rosenes by">
-                                The City of Roses
-                            </p>
-
+                            <p data-en="The City of Roses" data-no="Rosenes by">The City of Roses</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 11 FREDRIKSTAD -->
 
                     <a href="city.html?place=fredrikstad" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">11</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Eastern Norway"
-                                 data-no="Østlandet">
-                                Eastern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Eastern Norway" data-no="Østlandet">Eastern Norway</div>
                             <h3>Fredrikstad</h3>
-
-                            <p data-en="The Fortress City"
-                               data-no="Festningsbyen">
-                                The Fortress City
-                            </p>
-
+                            <p data-en="The Fortress City" data-no="Festningsbyen">The Fortress City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
 
                     <!-- 12 DRAMMEN -->
 
                     <a href="city.html?place=drammen" class="city-card">
-
                         <div class="city-image"></div>
                         <span class="city-number">12</span>
 
                         <div class="city-content">
-
-                            <div class="city-region"
-                                 data-en="Eastern Norway"
-                                 data-no="Østlandet">
-                                Eastern Norway
-                            </div>
-
+                            <div class="city-region" data-en="Eastern Norway" data-no="Østlandet">Eastern Norway</div>
                             <h3>Drammen</h3>
-
-                            <p data-en="The Riverside City"
-                               data-no="Elvebyen">
-                                The Riverside City
-                            </p>
-
+                            <p data-en="The Riverside City" data-no="Elvebyen">The Riverside City</p>
                             <span class="card-arrow" aria-hidden="true">→</span>
-
                         </div>
-
                     </a>
 
                 </div>
@@ -1525,16 +1452,17 @@
 
     <footer class="site-footer">
 
-        <span class="footer-line"></span>
-
-        <span class="footer-text">NORWAY EXPLORE</span>
+        <div class="footer-left">
+            <span class="footer-line"></span>
+            <span class="footer-text">NORWAY EXPLORE</span>
+        </div>
 
         <span class="norway-flag" role="img" aria-label="Norwegian flag">
             <span class="flag-blue-vertical"></span>
             <span class="flag-blue-horizontal"></span>
         </span>
 
-        <span class="footer-line"></span>
+        <span class="footer-line footer-line-right"></span>
 
     </footer>
 
