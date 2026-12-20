@@ -1,46 +1,23 @@
 
-/* =========================================
-   NORWAY EXPLORE - DESTINATION DATA
-========================================= */
-
 const destinationData = {
-
     oslo: {
         image: "",
         name: { en: "Oslo", no: "Oslo" },
-        subtitle: { en: "The Heart of Norway", no: "Norges hjerte" },
+        subtitle: { en: "The Capital of Norway", no: "Norges hovedstad" },
         region: { en: "Eastern Norway", no: "Østlandet" },
         type: { en: "Culture & Modern Life", no: "Kultur og moderne liv" },
-        season: { en: "Summer", no: "Sommer" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Oslo is Norway's capital, a modern city surrounded by forests and the Oslofjord. It combines contemporary architecture, fascinating museums and a relaxed Scandinavian atmosphere.",
-            no: "Oslo er Norges hovedstad, en moderne by omgitt av skoger og Oslofjorden. Byen kombinerer moderne arkitektur, spennende museer og en avslappet skandinavisk atmosfære."
+            en: "Oslo combines contemporary architecture, fascinating museums and green spaces with a beautiful waterfront. It is a city where modern Scandinavian life meets nature.",
+            no: "Oslo kombinerer moderne arkitektur, spennende museer og grønne områder med en vakker havnefront. Her møter moderne skandinavisk liv naturen."
         },
         attractions: [
-            {
-                name: { en: "Oslo Opera House", no: "Operahuset i Oslo" },
-                description: { en: "An iconic waterfront building known for its striking architecture and accessible rooftop.", no: "En ikonisk bygning ved vannet, kjent for sin karakteristiske arkitektur og tilgjengelige takterrasse." }
-            },
-            {
-                name: { en: "Vigeland Park", no: "Vigelandsparken" },
-                description: { en: "A unique sculpture park featuring works by Gustav Vigeland.", no: "En unik skulpturpark med verk av Gustav Vigeland." }
-            },
-            {
-                name: { en: "Akershus Fortress", no: "Akershus festning" },
-                description: { en: "A medieval fortress overlooking the harbour and the Oslofjord.", no: "En middelalderfestning med utsikt over havnen og Oslofjorden." }
-            },
-            {
-                name: { en: "MUNCH Museum", no: "MUNCH-museet" },
-                description: { en: "A museum dedicated to the life and works of artist Edvard Munch.", no: "Et museum viet livet og verkene til kunstneren Edvard Munch." }
-            },
-            {
-                name: { en: "Holmenkollen", no: "Holmenkollen" },
-                description: { en: "A famous ski jump and viewpoint overlooking the city.", no: "En berømt hoppbakke og et utsiktspunkt over byen." }
-            },
-            {
-                name: { en: "Aker Brygge", no: "Aker Brygge" },
-                description: { en: "A lively waterfront district with restaurants, shops and views of the fjord.", no: "Et livlig område ved vannet med restauranter, butikker og utsikt over fjorden." }
-            }
+            { name: { en: "Oslo Opera House", no: "Operahuset i Oslo" }, description: { en: "An iconic building overlooking the Oslofjord.", no: "En ikonisk bygning med utsikt over Oslofjorden." } },
+            { name: { en: "Vigeland Park", no: "Vigelandsparken" }, description: { en: "A remarkable sculpture park in the heart of the city.", no: "En imponerende skulpturpark midt i byen." } },
+            { name: { en: "Akershus Fortress", no: "Akershus festning" }, description: { en: "A historic fortress overlooking the harbour.", no: "En historisk festning med utsikt over havnen." } },
+            { name: { en: "MUNCH Museum", no: "MUNCH-museet" }, description: { en: "A museum dedicated to the artist Edvard Munch.", no: "Et museum viet kunstneren Edvard Munch." } },
+            { name: { en: "Royal Palace", no: "Det kongelige slott" }, description: { en: "The official residence of the Norwegian monarch.", no: "Den norske monarkens offisielle residens." } },
+            { name: { en: "Aker Brygge", no: "Aker Brygge" }, description: { en: "A lively waterfront district with restaurants and shops.", no: "Et livlig havneområde med restauranter og butikker." } }
         ]
     },
 
@@ -49,154 +26,82 @@ const destinationData = {
         name: { en: "Bergen", no: "Bergen" },
         subtitle: { en: "The Gateway to the Fjords", no: "Porten til fjordene" },
         region: { en: "Western Norway", no: "Vestlandet" },
-        type: { en: "Fjords & History", no: "Fjorder og historie" },
-        season: { en: "Summer", no: "Sommer" },
+        type: { en: "History & Nature", no: "Historie og natur" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Bergen is a historic coastal city surrounded by mountains and fjords. Famous for its colourful wooden houses, maritime heritage and beautiful natural scenery, it is one of Norway's most distinctive destinations.",
-            no: "Bergen er en historisk kystby omgitt av fjell og fjorder. Byen er kjent for sine fargerike trehus, maritime historie og vakre natur."
+            en: "Surrounded by mountains and fjords, Bergen is famous for its colourful waterfront, historic streets and maritime heritage. It is one of Norway's most distinctive destinations.",
+            no: "Bergen er omgitt av fjell og fjorder og er kjent for sin fargerike havnefront, historiske gater og maritime arv."
         },
         attractions: [
-            {
-                name: { en: "Bryggen", no: "Bryggen" },
-                description: { en: "A historic waterfront district with colourful wooden buildings and a UNESCO World Heritage designation.", no: "Et historisk havneområde med fargerike trebygninger og status som verdensarv." }
-            },
-            {
-                name: { en: "Mount Fløyen", no: "Fløyen" },
-                description: { en: "A popular mountain viewpoint offering panoramic views over Bergen.", no: "Et populært utsiktspunkt med panoramautsikt over Bergen." }
-            },
-            {
-                name: { en: "Fish Market", no: "Fisketorget" },
-                description: { en: "A traditional market known for seafood and local specialities.", no: "Et tradisjonelt marked kjent for sjømat og lokale spesialiteter." }
-            },
-            {
-                name: { en: "Mount Ulriken", no: "Ulriken" },
-                description: { en: "The highest of Bergen's seven mountains, with spectacular views.", no: "Det høyeste av Bergens syv fjell, med fantastisk utsikt." }
-            },
-            {
-                name: { en: "Bergenhus Fortress", no: "Bergenhus festning" },
-                description: { en: "One of Norway's oldest and best-preserved fortresses.", no: "En av Norges eldste og best bevarte festninger." }
-            },
-            {
-                name: { en: "KODE Art Museums", no: "KODE kunstmuseer" },
-                description: { en: "A collection of museums featuring Norwegian and international art.", no: "En samling museer med norsk og internasjonal kunst." }
-            }
+            { name: { en: "Bryggen", no: "Bryggen" }, description: { en: "Historic wooden buildings along the harbour.", no: "Historiske trebygninger langs havnen." } },
+            { name: { en: "Mount Fløyen", no: "Fløyen" }, description: { en: "A mountain viewpoint overlooking Bergen.", no: "Et utsiktspunkt over Bergen." } },
+            { name: { en: "Mount Ulriken", no: "Ulriken" }, description: { en: "The highest of Bergen's seven mountains.", no: "Det høyeste av Bergens syv fjell." } },
+            { name: { en: "Bergen Fish Market", no: "Fisketorget i Bergen" }, description: { en: "A traditional market near the waterfront.", no: "Et tradisjonelt marked ved havnefronten." } },
+            { name: { en: "Bergenhus Fortress", no: "Bergenhus festning" }, description: { en: "One of Norway's oldest fortifications.", no: "En av Norges eldste festninger." } },
+            { name: { en: "KODE Museums", no: "KODE-museene" }, description: { en: "A collection of art and cultural museums.", no: "En samling kunst- og kulturmuseer." } }
         ]
     },
 
     tromso: {
         image: "",
         name: { en: "Tromsø", no: "Tromsø" },
-        subtitle: { en: "The Gateway to the Arctic", no: "Porten til Arktis" },
+        subtitle: { en: "The Arctic Capital", no: "Nordens arktiske hovedstad" },
         region: { en: "Northern Norway", no: "Nord-Norge" },
-        type: { en: "Arctic Nature & Culture", no: "Arktisk natur og kultur" },
-        season: { en: "Winter / Summer", no: "Vinter / Sommer" },
+        type: { en: "Arctic Nature & Adventure", no: "Arktisk natur og eventyr" },
+        season: { en: "December – March", no: "Desember – mars" },
         description: {
-            en: "Tromsø is a vibrant city above the Arctic Circle, surrounded by mountains, islands and Arctic landscapes. It is internationally known for its northern lights, midnight sun and rich cultural life.",
-            no: "Tromsø er en livlig by nord for polarsirkelen, omgitt av fjell, øyer og arktisk natur. Byen er kjent for nordlyset, midnattssolen og et rikt kulturliv."
+            en: "Tromsø offers a unique Arctic atmosphere, with dramatic landscapes, northern lights and a lively cultural scene. It is a popular starting point for exploring northern Norway.",
+            no: "Tromsø byr på en unik arktisk atmosfære med dramatiske landskap, nordlys og et levende kulturliv."
         },
         attractions: [
-            {
-                name: { en: "Arctic Cathedral", no: "Ishavskatedralen" },
-                description: { en: "A striking modern church recognised for its distinctive triangular architecture.", no: "En moderne kirke kjent for sin karakteristiske trekantede arkitektur." }
-            },
-            {
-                name: { en: "Fjellheisen Cable Car", no: "Fjellheisen" },
-                description: { en: "A cable car offering spectacular views over Tromsø and the surrounding islands.", no: "En taubane med fantastisk utsikt over Tromsø og øyene rundt." }
-            },
-            {
-                name: { en: "Polaria", no: "Polaria" },
-                description: { en: "An Arctic experience centre dedicated to polar environments and wildlife.", no: "Et arktisk opplevelsessenter viet polare miljøer og dyreliv." }
-            },
-            {
-                name: { en: "Polarmuseet", no: "Polarmuseet" },
-                description: { en: "A museum exploring Arctic expeditions and the history of polar exploration.", no: "Et museum om arktiske ekspedisjoner og polarhistorie." }
-            },
-            {
-                name: { en: "Prestvannet", no: "Prestvannet" },
-                description: { en: "A peaceful lake surrounded by walking paths and nature.", no: "En fredelig innsjø omgitt av turstier og natur." }
-            },
-            {
-                name: { en: "Tromsø Bridge", no: "Tromsøbrua" },
-                description: { en: "An important city landmark connecting Tromsøya with the mainland.", no: "Et viktig landemerke som forbinder Tromsøya med fastlandet." }
-            }
+            { name: { en: "Arctic Cathedral", no: "Ishavskatedralen" }, description: { en: "A striking church with distinctive architecture.", no: "En imponerende kirke med særpreget arkitektur." } },
+            { name: { en: "Fjellheisen", no: "Fjellheisen" }, description: { en: "A cable car with panoramic views of the city.", no: "En taubane med panoramautsikt over byen." } },
+            { name: { en: "Polaria", no: "Polaria" }, description: { en: "An Arctic experience centre and aquarium.", no: "Et arktisk opplevelsessenter og akvarium." } },
+            { name: { en: "Polar Museum", no: "Polarmuseet" }, description: { en: "Discover the history of Arctic exploration.", no: "Oppdag historien om arktiske ekspedisjoner." } },
+            { name: { en: "Prestvannet", no: "Prestvannet" }, description: { en: "A peaceful lake surrounded by nature.", no: "En rolig innsjø omgitt av natur." } },
+            { name: { en: "Tromsø Bridge", no: "Tromsøbrua" }, description: { en: "A landmark connecting the island to the mainland.", no: "Et landemerke som forbinder øya med fastlandet." } }
         ]
     },
 
     stavanger: {
         image: "",
         name: { en: "Stavanger", no: "Stavanger" },
-        subtitle: { en: "The City of Contrasts", no: "Kontras­tenes by" },
+        subtitle: { en: "Where City Meets the Sea", no: "Der byen møter havet" },
         region: { en: "Rogaland", no: "Rogaland" },
-        type: { en: "Coastal Life & Nature", no: "Kystliv og natur" },
-        season: { en: "Summer", no: "Sommer" },
+        type: { en: "Coastal Life & Culture", no: "Kystliv og kultur" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Stavanger is a coastal city known for its historic old town, colourful streets and connection to Norway's energy industry. It is also a gateway to some of the country's most impressive natural landscapes.",
-            no: "Stavanger er en kystby kjent for sin historiske gamleby, fargerike gater og tilknytning til Norges energinæring. Byen er også et utgangspunkt for noen av landets mest imponerende naturområder."
+            en: "Stavanger combines a charming historic centre with a modern coastal atmosphere. The city is also a gateway to some of Norway's most spectacular natural landscapes.",
+            no: "Stavanger kombinerer et sjarmerende historisk sentrum med en moderne kystatmosfære."
         },
         attractions: [
-            {
-                name: { en: "Gamle Stavanger", no: "Gamle Stavanger" },
-                description: { en: "A charming historic district with well-preserved white wooden houses.", no: "Et sjarmerende historisk område med godt bevarte hvite trehus." }
-            },
-            {
-                name: { en: "Øvre Holmegate", no: "Øvre Holmegate" },
-                description: { en: "A colourful street filled with cafés, shops and lively atmosphere.", no: "En fargerik gate full av kafeer, butikker og livlig atmosfære." }
-            },
-            {
-                name: { en: "Norwegian Petroleum Museum", no: "Norsk Oljemuseum" },
-                description: { en: "A museum exploring Norway's oil and gas industry.", no: "Et museum som utforsker Norges olje- og gassindustri." }
-            },
-            {
-                name: { en: "Stavanger Cathedral", no: "Stavanger domkirke" },
-                description: { en: "A medieval cathedral and one of the city's most important landmarks.", no: "En middelalderkatedral og et av byens viktigste landemerker." }
-            },
-            {
-                name: { en: "Sverd i fjell", no: "Sverd i fjell" },
-                description: { en: "A monument commemorating the historic Battle of Hafrsfjord.", no: "Et monument til minne om det historiske slaget i Hafrsfjord." }
-            },
-            {
-                name: { en: "Lysefjord", no: "Lysefjorden" },
-                description: { en: "A spectacular fjord known for its dramatic cliffs and mountain scenery.", no: "En spektakulær fjord kjent for sine dramatiske klipper og fjellandskap." }
-            }
+            { name: { en: "Old Stavanger", no: "Gamle Stavanger" }, description: { en: "A picturesque area with traditional white wooden houses.", no: "Et pittoresk område med tradisjonelle hvite trehus." } },
+            { name: { en: "Norwegian Petroleum Museum", no: "Norsk Oljemuseum" }, description: { en: "Explore Norway's petroleum history.", no: "Utforsk Norges oljehistorie." } },
+            { name: { en: "Stavanger Cathedral", no: "Stavanger domkirke" }, description: { en: "A medieval cathedral in the city centre.", no: "En middelaldersk domkirke i sentrum." } },
+            { name: { en: "Sverd i fjell", no: "Sverd i fjell" }, description: { en: "A monument commemorating a historic battle.", no: "Et monument til minne om et historisk slag." } },
+            { name: { en: "Øvre Holmegate", no: "Øvre Holmegate" }, description: { en: "A colourful street filled with cafés and shops.", no: "En fargerik gate med kafeer og butikker." } },
+            { name: { en: "Flor og Fjære", no: "Flor og Fjære" }, description: { en: "A garden destination on an island near Stavanger.", no: "Et hageanlegg på en øy nær Stavanger." } }
         ]
     },
 
     trondheim: {
         image: "",
         name: { en: "Trondheim", no: "Trondheim" },
-        subtitle: { en: "The Historic Heart of Norway", no: "Norges historiske hjerte" },
+        subtitle: { en: "A City of History and Innovation", no: "En by med historie og innovasjon" },
         region: { en: "Trøndelag", no: "Trøndelag" },
         type: { en: "History & Student Life", no: "Historie og studentliv" },
-        season: { en: "Summer", no: "Sommer" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Trondheim is a historic city known for its impressive cathedral, colourful waterfront warehouses and lively university atmosphere. It combines medieval heritage with modern Norwegian culture.",
-            no: "Trondheim er en historisk by kjent for sin imponerende katedral, fargerike brygger og livlige studentmiljø. Byen kombinerer middelalderhistorie med moderne norsk kultur."
+            en: "Trondheim is a historic city with a lively student atmosphere, colourful riverside buildings and important cultural landmarks. It blends tradition with innovation.",
+            no: "Trondheim er en historisk by med et levende studentmiljø, fargerike bryggehus og viktige kulturminner."
         },
         attractions: [
-            {
-                name: { en: "Nidaros Cathedral", no: "Nidarosdomen" },
-                description: { en: "Norway's national sanctuary and one of the country's most important Gothic buildings.", no: "Norges nasjonalhelligdom og en av landets viktigste gotiske bygninger." }
-            },
-            {
-                name: { en: "Bakklandet", no: "Bakklandet" },
-                description: { en: "A picturesque neighbourhood with colourful wooden houses and cafés.", no: "Et pittoresk område med fargerike trehus og kafeer." }
-            },
-            {
-                name: { en: "Old Town Bridge", no: "Gamle Bybro" },
-                description: { en: "A historic bridge offering beautiful views of the river and old warehouses.", no: "En historisk bro med vakker utsikt over elven og de gamle bryggene." }
-            },
-            {
-                name: { en: "Kristiansten Fortress", no: "Kristiansten festning" },
-                description: { en: "A historic fortress overlooking the city.", no: "En historisk festning med utsikt over byen." }
-            },
-            {
-                name: { en: "Rockheim", no: "Rockheim" },
-                description: { en: "Norway's national museum of popular music.", no: "Norges nasjonale museum for populærmusikk." }
-            },
-            {
-                name: { en: "Munkholmen", no: "Munkholmen" },
-                description: { en: "A small island with a fascinating history in the Trondheim Fjord.", no: "En liten øy med en spennende historie i Trondheimsfjorden." }
-            }
+            { name: { en: "Nidaros Cathedral", no: "Nidarosdomen" }, description: { en: "Norway's national sanctuary and a major Gothic landmark.", no: "Norges nasjonalhelligdom og et viktig gotisk landemerke." } },
+            { name: { en: "Old Town Bridge", no: "Gamle Bybro" }, description: { en: "A historic bridge over the Nidelva river.", no: "En historisk bro over elven Nidelva." } },
+            { name: { en: "Bakklandet", no: "Bakklandet" }, description: { en: "A charming neighbourhood with wooden houses.", no: "Et sjarmerende område med trehus." } },
+            { name: { en: "Kristiansten Fortress", no: "Kristiansten festning" }, description: { en: "A fortress with views across the city.", no: "En festning med utsikt over byen." } },
+            { name: { en: "Rockheim", no: "Rockheim" }, description: { en: "Norway's national museum of popular music.", no: "Norges nasjonale museum for populærmusikk." } },
+            { name: { en: "Sverresborg", no: "Sverresborg" }, description: { en: "An open-air museum exploring Norwegian history.", no: "Et friluftsmuseum om norsk historie." } }
         ]
     },
 
@@ -206,153 +111,81 @@ const destinationData = {
         subtitle: { en: "The Art Nouveau City", no: "Jugendstilbyen" },
         region: { en: "Møre og Romsdal", no: "Møre og Romsdal" },
         type: { en: "Architecture & Fjords", no: "Arkitektur og fjorder" },
-        season: { en: "Summer", no: "Sommer" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Ålesund is a coastal city famous for its Art Nouveau architecture and spectacular location across several islands. Mountains and fjords create an unforgettable backdrop.",
-            no: "Ålesund er en kystby kjent for sin jugendstilarkitektur og spektakulære beliggenhet på flere øyer. Fjell og fjorder skaper en uforglemmelig ramme rundt byen."
+            en: "Ålesund is known for its elegant Art Nouveau architecture and spectacular coastal setting. Its islands, viewpoints and nearby fjords create an unforgettable landscape.",
+            no: "Ålesund er kjent for sin elegante jugendstilarkitektur og spektakulære beliggenhet ved kysten."
         },
         attractions: [
-            {
-                name: { en: "Aksla Viewpoint", no: "Aksla utsiktspunkt" },
-                description: { en: "A famous viewpoint with panoramic views over the city and surrounding islands.", no: "Et berømt utsiktspunkt med panoramautsikt over byen og øyene rundt." }
-            },
-            {
-                name: { en: "Art Nouveau Centre", no: "Jugendstilsenteret" },
-                description: { en: "A museum dedicated to the city's distinctive architectural heritage.", no: "Et museum viet byens særegne arkitektoniske arv." }
-            },
-            {
-                name: { en: "Ålesund Harbour", no: "Ålesund havn" },
-                description: { en: "A picturesque harbour surrounded by colourful buildings and coastal scenery.", no: "En pittoresk havn omgitt av fargerike bygninger og kystlandskap." }
-            },
-            {
-                name: { en: "Atlantic Sea Park", no: "Atlanterhavsparken" },
-                description: { en: "A marine science centre and aquarium showcasing Nordic sea life.", no: "Et vitensenter og akvarium som viser livet i nordiske havområder." }
-            },
-            {
-                name: { en: "Sunnmøre Museum", no: "Sunnmøre Museum" },
-                description: { en: "An open-air museum presenting regional history and traditional buildings.", no: "Et friluftsmuseum som viser regional historie og tradisjonelle bygninger." }
-            },
-            {
-                name: { en: "Brosundet", no: "Brosundet" },
-                description: { en: "A beautiful canal-like harbour area in the centre of Ålesund.", no: "Et vakkert kanallignende havneområde midt i Ålesund." }
-            }
+            { name: { en: "Aksla Viewpoint", no: "Aksla utsiktspunkt" }, description: { en: "A panoramic viewpoint above the town.", no: "Et panoramautsiktspunkt over byen." } },
+            { name: { en: "Art Nouveau Centre", no: "Jugendstilsenteret" }, description: { en: "Discover the town's architectural heritage.", no: "Oppdag byens arkitektoniske arv." } },
+            { name: { en: "Atlanterhavsparken", no: "Atlanterhavsparken" }, description: { en: "An aquarium showcasing Atlantic marine life.", no: "Et akvarium som viser livet i Atlanterhavet." } },
+            { name: { en: "Ålesund Church", no: "Ålesund kirke" }, description: { en: "A historic church in the town centre.", no: "En historisk kirke i sentrum." } },
+            { name: { en: "Sunnmøre Museum", no: "Sunnmøre Museum" }, description: { en: "An open-air museum of coastal history.", no: "Et friluftsmuseum om kysthistorie." } },
+            { name: { en: "Molja Lighthouse", no: "Molja fyr" }, description: { en: "A small lighthouse at the harbour entrance.", no: "Et lite fyr ved innseilingen til havnen." } }
         ]
     },
 
     kristiansand: {
         image: "",
         name: { en: "Kristiansand", no: "Kristiansand" },
-        subtitle: { en: "The Southern Coastal City", no: "Sørlandets kystby" },
+        subtitle: { en: "The Norwegian Summer City", no: "Norges sommerby" },
         region: { en: "Agder", no: "Agder" },
-        type: { en: "Beaches & Coastal Life", no: "Strender og kystliv" },
-        season: { en: "Summer", no: "Sommer" },
+        type: { en: "Coastal Life & Relaxation", no: "Kystliv og avslapning" },
+        season: { en: "June – August", no: "Juni – august" },
         description: {
-            en: "Kristiansand is a popular coastal city in southern Norway, known for its beaches, charming old town and lively summer atmosphere. Its harbour and nearby islands make it an attractive seaside destination.",
-            no: "Kristiansand er en populær kystby på Sørlandet, kjent for strendene, den sjarmerende gamlebyen og den livlige sommerstemningen. Havnen og øyene i nærheten gjør byen til et attraktivt reisemål."
+            en: "Kristiansand is a popular summer destination known for its beaches, relaxed atmosphere and charming waterfront. It offers a different side of Norwegian city life.",
+            no: "Kristiansand er et populært sommerreisemål kjent for strendene, den avslappede atmosfæren og den sjarmerende havnefronten."
         },
         attractions: [
-            {
-                name: { en: "Posebyen", no: "Posebyen" },
-                description: { en: "A historic neighbourhood with traditional white wooden houses.", no: "Et historisk område med tradisjonelle hvite trehus." }
-            },
-            {
-                name: { en: "Bystranda", no: "Bystranda" },
-                description: { en: "A popular city beach close to the centre and harbour.", no: "En populær bystrand nær sentrum og havnen." }
-            },
-            {
-                name: { en: "Fiskebrygga", no: "Fiskebrygga" },
-                description: { en: "A lively waterfront area with restaurants and colourful buildings.", no: "Et livlig havneområde med restauranter og fargerike bygninger." }
-            },
-            {
-                name: { en: "Kristiansand Cathedral", no: "Kristiansand domkirke" },
-                description: { en: "A prominent cathedral located in the heart of the city.", no: "En markant domkirke midt i sentrum." }
-            },
-            {
-                name: { en: "Ravnedalen", no: "Ravnedalen" },
-                description: { en: "A peaceful park surrounded by impressive cliffs and greenery.", no: "En fredelig park omgitt av imponerende klipper og grøntområder." }
-            },
-            {
-                name: { en: "Odderøya", no: "Odderøya" },
-                description: { en: "An island offering walking trails, coastal views and cultural spaces.", no: "En øy med turstier, kystutsikt og kulturarenaer." }
-            }
+            { name: { en: "Bystranda", no: "Bystranda" }, description: { en: "A popular beach close to the city centre.", no: "En populær strand nær sentrum." } },
+            { name: { en: "Posebyen", no: "Posebyen" }, description: { en: "A historic neighbourhood with white wooden houses.", no: "Et historisk område med hvite trehus." } },
+            { name: { en: "Kristiansand Cathedral", no: "Kristiansand domkirke" }, description: { en: "A prominent cathedral in the main square.", no: "En markant domkirke på torget." } },
+            { name: { en: "Fiskebrygga", no: "Fiskebrygga" }, description: { en: "A lively harbour area with restaurants.", no: "Et livlig havneområde med restauranter." } },
+            { name: { en: "Ravnedalen", no: "Ravnedalen" }, description: { en: "A scenic park surrounded by rocky hills.", no: "En vakker park omgitt av klipper." } },
+            { name: { en: "Odderøya", no: "Odderøya" }, description: { en: "An island with coastal paths and viewpoints.", no: "En øy med kyststier og utsiktspunkter." } }
         ]
     },
 
     bodo: {
         image: "",
         name: { en: "Bodø", no: "Bodø" },
-        subtitle: { en: "The Arctic Coastal City", no: "Den arktiske kystbyen" },
+        subtitle: { en: "The Gateway to the Arctic", no: "Porten til Arktis" },
         region: { en: "Nordland", no: "Nordland" },
-        type: { en: "Nature & Arctic Experiences", no: "Natur og arktiske opplevelser" },
-        season: { en: "Summer / Winter", no: "Sommer / Vinter" },
+        type: { en: "Arctic Nature & Culture", no: "Arktisk natur og kultur" },
+        season: { en: "June – August", no: "Juni – august" },
         description: {
-            en: "Bodø is a northern coastal city surrounded by dramatic mountains, islands and open sea. It is an excellent starting point for discovering the natural wonders of the Arctic region.",
-            no: "Bodø er en nordlig kystby omgitt av dramatiske fjell, øyer og åpent hav. Byen er et flott utgangspunkt for å oppdage naturens underverker i Arktis."
+            en: "Bodø is a coastal city surrounded by dramatic Arctic landscapes. It is known for its natural attractions, modern cultural spaces and access to the Salten region.",
+            no: "Bodø er en kystby omgitt av dramatiske arktiske landskap, kjent for naturattraksjoner og moderne kultur."
         },
         attractions: [
-            {
-                name: { en: "Saltstraumen", no: "Saltstraumen" },
-                description: { en: "One of the world's strongest tidal currents, known for its powerful natural movement.", no: "En av verdens sterkeste tidevannsstrømmer, kjent for sine kraftige vannbevegelser." }
-            },
-            {
-                name: { en: "Norwegian Aviation Museum", no: "Norsk Luftfartsmuseum" },
-                description: { en: "A museum exploring the history of aviation in Norway.", no: "Et museum som utforsker luftfartens historie i Norge." }
-            },
-            {
-                name: { en: "Bodø Cathedral", no: "Bodø domkirke" },
-                description: { en: "A modern cathedral and an important landmark in the city centre.", no: "En moderne domkirke og et viktig landemerke i sentrum." }
-            },
-            {
-                name: { en: "Keiservarden", no: "Keiservarden" },
-                description: { en: "A mountain viewpoint offering wide views of Bodø and the surrounding coast.", no: "Et fjellutsiktspunkt med vid utsikt over Bodø og kysten rundt." }
-            },
-            {
-                name: { en: "Mjelle Beach", no: "Mjelle" },
-                description: { en: "A scenic beach known for its striking colours and mountain surroundings.", no: "En naturskjønn strand kjent for sine spesielle farger og fjellene rundt." }
-            },
-            {
-                name: { en: "Stormen Library", no: "Stormen bibliotek" },
-                description: { en: "A modern cultural building with distinctive architecture by the harbour.", no: "En moderne kulturbygning med særpreget arkitektur ved havnen." }
-            }
+            { name: { en: "Saltstraumen", no: "Saltstraumen" }, description: { en: "One of the world's strongest tidal currents.", no: "En av verdens sterkeste tidevannsstrømmer." } },
+            { name: { en: "Norwegian Aviation Museum", no: "Norsk Luftfartsmuseum" }, description: { en: "Explore the history of Norwegian aviation.", no: "Utforsk norsk luftfartshistorie." } },
+            { name: { en: "Bodø Cathedral", no: "Bodø domkirke" }, description: { en: "A modern cathedral in the city centre.", no: "En moderne domkirke i sentrum." } },
+            { name: { en: "Keiservarden", no: "Keiservarden" }, description: { en: "A popular viewpoint above Bodø.", no: "Et populært utsiktspunkt over Bodø." } },
+            { name: { en: "Stormen Library", no: "Stormen bibliotek" }, description: { en: "A striking cultural building by the harbour.", no: "En markant kulturbygning ved havnen." } },
+            { name: { en: "Moloen", no: "Moloen" }, description: { en: "A waterfront promenade with views of the sea.", no: "En havnepromenade med utsikt over havet." } }
         ]
     },
 
     lillehammer: {
         image: "",
         name: { en: "Lillehammer", no: "Lillehammer" },
-        subtitle: { en: "The Olympic Mountain Town", no: "OL-byen ved fjellene" },
+        subtitle: { en: "A Mountain Town with Olympic Spirit", no: "En fjellby med olympisk ånd" },
         region: { en: "Innlandet", no: "Innlandet" },
-        type: { en: "Winter Sports & Culture", no: "Vintersport og kultur" },
-        season: { en: "Winter / Summer", no: "Vinter / Sommer" },
+        type: { en: "Mountain Life & History", no: "Fjelliv og historie" },
+        season: { en: "December – March", no: "Desember – mars" },
         description: {
-            en: "Lillehammer is a charming town surrounded by mountains and lakes, internationally known for hosting the 1994 Winter Olympics. It combines outdoor activities, cultural attractions and traditional Norwegian architecture.",
-            no: "Lillehammer er en sjarmerende by omgitt av fjell og innsjøer, internasjonalt kjent for vinter-OL i 1994. Byen kombinerer friluftsaktiviteter, kulturattraksjoner og tradisjonell norsk arkitektur."
+            en: "Lillehammer is a charming town surrounded by mountains and lakes. Famous for its Olympic history, it offers culture, outdoor activities and a traditional Norwegian atmosphere.",
+            no: "Lillehammer er en sjarmerende by omgitt av fjell og innsjøer, kjent for sin olympiske historie og tradisjonelle norske atmosfære."
         },
         attractions: [
-            {
-                name: { en: "Maihaugen", no: "Maihaugen" },
-                description: { en: "An open-air museum presenting Norwegian history and traditional buildings.", no: "Et friluftsmuseum som viser norsk historie og tradisjonelle bygninger." }
-            },
-            {
-                name: { en: "Lysgårdsbakkene", no: "Lysgårdsbakkene" },
-                description: { en: "The famous Olympic ski jumping arena overlooking Lillehammer.", no: "Den berømte olympiske hoppbakken med utsikt over Lillehammer." }
-            },
-            {
-                name: { en: "Storgata", no: "Storgata" },
-                description: { en: "The town's main street, known for its wooden buildings and small shops.", no: "Byens hovedgate, kjent for trehus og små butikker." }
-            },
-            {
-                name: { en: "Lillehammer Art Museum", no: "Lillehammer Kunstmuseum" },
-                description: { en: "An art museum featuring Norwegian and international works.", no: "Et kunstmuseum med norske og internasjonale verk." }
-            },
-            {
-                name: { en: "Norwegian Olympic Museum", no: "Norges Olympiske Museum" },
-                description: { en: "A museum exploring the history of the Olympic Games in Norway.", no: "Et museum som utforsker historien til de olympiske lekene i Norge." }
-            },
-            {
-                name: { en: "Lake Mjøsa", no: "Mjøsa" },
-                description: { en: "Norway's largest lake, offering beautiful scenery and outdoor experiences.", no: "Norges største innsjø, med vakker natur og friluftsopplevelser." }
-            }
+            { name: { en: "Maihaugen", no: "Maihaugen" }, description: { en: "An open-air museum about Norwegian life and history.", no: "Et friluftsmuseum om norsk liv og historie." } },
+            { name: { en: "Lysgårdsbakkene", no: "Lysgårdsbakkene" }, description: { en: "The famous Olympic ski jumping arena.", no: "Den berømte olympiske hoppbakken." } },
+            { name: { en: "Lillehammer Art Museum", no: "Lillehammer Kunstmuseum" }, description: { en: "A museum featuring Norwegian and international art.", no: "Et museum med norsk og internasjonal kunst." } },
+            { name: { en: "Storgata", no: "Storgata" }, description: { en: "The town's main street with traditional buildings.", no: "Byens hovedgate med tradisjonelle bygninger." } },
+            { name: { en: "Norwegian Olympic Museum", no: "Norges Olympiske Museum" }, description: { en: "Discover the history of the Olympic Games in Norway.", no: "Oppdag historien om de olympiske lekene i Norge." } },
+            { name: { en: "Lake Mjøsa", no: "Mjøsa" }, description: { en: "Norway's largest lake, near the town.", no: "Norges største innsjø, nær byen." } }
         ]
     },
 
@@ -361,160 +194,92 @@ const destinationData = {
         name: { en: "Molde", no: "Molde" },
         subtitle: { en: "The City of Roses", no: "Rosenes by" },
         region: { en: "Møre og Romsdal", no: "Møre og Romsdal" },
-        type: { en: "Mountains & Coastal Views", no: "Fjell og kystutsikt" },
-        season: { en: "Summer", no: "Sommer" },
+        type: { en: "Fjords & Scenic Views", no: "Fjorder og vakker utsikt" },
+        season: { en: "June – August", no: "Juni – august" },
         description: {
-            en: "Molde is a scenic coastal town known for its panoramic mountain views, green spaces and annual jazz festival. Its setting beside the fjord makes it a beautiful destination for nature lovers.",
-            no: "Molde er en naturskjønn kystby kjent for panoramautsikt over fjellene, grønne områder og den årlige jazzfestivalen. Beliggenheten ved fjorden gjør byen til et vakkert reisemål for naturelskere."
+            en: "Molde is a coastal town known for its beautiful panorama of mountain peaks and its relaxed atmosphere. It is a great base for discovering the fjords of western Norway.",
+            no: "Molde er kjent for sitt vakre panorama av fjelltopper og sin avslappede atmosfære."
         },
         attractions: [
-            {
-                name: { en: "Varden Viewpoint", no: "Varden" },
-                description: { en: "A famous viewpoint with views of the Molde panorama and surrounding mountains.", no: "Et berømt utsiktspunkt med utsikt over Moldepanoramaet og fjellene rundt." }
-            },
-            {
-                name: { en: "Romsdal Museum", no: "Romsdalsmuseet" },
-                description: { en: "An open-air museum presenting the cultural history of the region.", no: "Et friluftsmuseum som viser regionens kulturhistorie." }
-            },
-            {
-                name: { en: "Molde Cathedral", no: "Molde domkirke" },
-                description: { en: "A distinctive church known for its modern architecture and tall tower.", no: "En særpreget kirke kjent for moderne arkitektur og høyt tårn." }
-            },
-            {
-                name: { en: "Molde Harbour", no: "Molde havn" },
-                description: { en: "A waterfront area with views across the fjord and surrounding mountains.", no: "Et havneområde med utsikt over fjorden og fjellene rundt." }
-            },
-            {
-                name: { en: "Atlantic Road", no: "Atlanterhavsveien" },
-                description: { en: "A spectacular coastal road connecting islands across the open sea.", no: "En spektakulær kystvei som forbinder øyer over åpent hav." }
-            },
-            {
-                name: { en: "Molde International Jazz Festival", no: "Moldejazz" },
-                description: { en: "One of Europe's longest-running jazz festivals, held every summer.", no: "En av Europas lengstlevende jazzfestivaler, arrangert hver sommer." }
-            }
+            { name: { en: "Varden Viewpoint", no: "Varden" }, description: { en: "A panoramic viewpoint overlooking Molde and its mountains.", no: "Et utsiktspunkt over Molde og fjellene." } },
+            { name: { en: "Romsdal Museum", no: "Romsdalsmuseet" }, description: { en: "A museum presenting regional history and culture.", no: "Et museum om regional historie og kultur." } },
+            { name: { en: "Molde Cathedral", no: "Molde domkirke" }, description: { en: "A distinctive church in the town centre.", no: "En særpreget kirke i sentrum." } },
+            { name: { en: "Molde International Jazz Festival", no: "Moldejazz" }, description: { en: "One of Europe's oldest jazz festivals.", no: "En av Europas eldste jazzfestivaler." } },
+            { name: { en: "Aker Stadium", no: "Aker Stadion" }, description: { en: "A modern football stadium by the fjord.", no: "Et moderne fotballstadion ved fjorden." } },
+            { name: { en: "Molde Harbour", no: "Molde havn" }, description: { en: "A pleasant waterfront area with mountain views.", no: "Et hyggelig havneområde med fjellutsikt." } }
         ]
     },
 
     fredrikstad: {
         image: "",
         name: { en: "Fredrikstad", no: "Fredrikstad" },
-        subtitle: { en: "The Historic Fortress City", no: "Festningsbyen" },
+        subtitle: { en: "A Historic Fortress Town", no: "En historisk festningsby" },
         region: { en: "Østfold", no: "Østfold" },
-        type: { en: "History & Riverside Life", no: "Historie og elveliv" },
-        season: { en: "Spring / Summer", no: "Vår / Sommer" },
+        type: { en: "History & Architecture", no: "Historie og arkitektur" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Fredrikstad is a historic city known for its beautifully preserved fortified old town and its location along the Glomma River. Its cobbled streets, historic buildings and waterfront create a distinctive atmosphere.",
-            no: "Fredrikstad er en historisk by kjent for sin godt bevarte festningsbydel og beliggenhet langs Glomma. Brosteinsgater, historiske bygninger og havneområder skaper en særegen atmosfære."
+            en: "Fredrikstad is famous for its well-preserved fortified old town, riverside setting and charming streets. It offers a journey through Norway's history.",
+            no: "Fredrikstad er kjent for sin godt bevarte festningsby, beliggenhet ved elven og sjarmerende gater."
         },
         attractions: [
-            {
-                name: { en: "Gamlebyen", no: "Gamlebyen" },
-                description: { en: "One of Northern Europe's best-preserved fortified towns.", no: "En av Nord-Europas best bevarte festningsbyer." }
-            },
-            {
-                name: { en: "Kongsten Fortress", no: "Kongsten fort" },
-                description: { en: "A historic fortress built to defend the old town.", no: "En historisk festning bygget for å forsvare Gamlebyen." }
-            },
-            {
-                name: { en: "Isegran", no: "Isegran" },
-                description: { en: "A historic island with maritime heritage and old buildings.", no: "En historisk øy med maritim kulturarv og gamle bygninger." }
-            },
-            {
-                name: { en: "Fredrikstad Cathedral", no: "Fredrikstad domkirke" },
-                description: { en: "A prominent neo-Gothic church in the city centre.", no: "En markant nygotisk kirke i sentrum." }
-            },
-            {
-                name: { en: "The Glomma River", no: "Glomma" },
-                description: { en: "Norway's longest river, an important part of the city's identity.", no: "Norges lengste elv og en viktig del av byens identitet." }
-            },
-            {
-                name: { en: "Hankø Island", no: "Hankø" },
-                description: { en: "A peaceful island known for its coastal scenery and outdoor activities.", no: "En fredelig øy kjent for kystlandskap og friluftsaktiviteter." }
-            }
+            { name: { en: "Gamlebyen", no: "Gamlebyen" }, description: { en: "One of the best-preserved fortified towns in Scandinavia.", no: "En av de best bevarte festningsbyene i Skandinavia." } },
+            { name: { en: "Kongsten Fortress", no: "Kongsten fort" }, description: { en: "A historic fortress near the old town.", no: "En historisk festning nær gamlebyen." } },
+            { name: { en: "Isegran", no: "Isegran" }, description: { en: "An island with maritime history and historic buildings.", no: "En øy med maritim historie og historiske bygninger." } },
+            { name: { en: "Fredrikstad Cathedral", no: "Fredrikstad domkirke" }, description: { en: "A neo-Gothic cathedral in the city centre.", no: "En nygotisk domkirke i sentrum." } },
+            { name: { en: "The City Ferry", no: "Byferga" }, description: { en: "A ferry connecting different parts of the city.", no: "En ferge som forbinder ulike deler av byen." } },
+            { name: { en: "Hankø", no: "Hankø" }, description: { en: "An island known for its coastal scenery.", no: "En øy kjent for sitt vakre kystlandskap." } }
         ]
     },
 
     drammen: {
         image: "",
         name: { en: "Drammen", no: "Drammen" },
-        subtitle: { en: "A City by the River", no: "Byen ved elva" },
+        subtitle: { en: "A City by the River", no: "En by ved elven" },
         region: { en: "Buskerud", no: "Buskerud" },
         type: { en: "Urban Life & Nature", no: "Byliv og natur" },
-        season: { en: "Spring / Summer", no: "Vår / Sommer" },
+        season: { en: "May – September", no: "Mai – september" },
         description: {
-            en: "Drammen is a modern city built along the Drammenselva River, combining an attractive waterfront, cultural spaces and nearby hills. Its renewed city centre offers a pleasant mix of urban life and nature.",
-            no: "Drammen er en moderne by langs Drammenselva, med en attraktiv elvepromenade, kulturtilbud og nærliggende åser. Det fornyede sentrum kombinerer byliv og natur på en fin måte."
+            en: "Drammen has transformed into a modern riverside city with cultural spaces, green areas and scenic viewpoints. Its river is at the heart of urban life.",
+            no: "Drammen har utviklet seg til en moderne elveby med kulturtilbud, grønne områder og flotte utsiktspunkter."
         },
         attractions: [
-            {
-                name: { en: "Ypsilon Bridge", no: "Ypsilon" },
-                description: { en: "A distinctive pedestrian bridge and one of Drammen's modern landmarks.", no: "En karakteristisk gangbro og et av Drammens moderne landemerker." }
-            },
-            {
-                name: { en: "Spiralen", no: "Spiralen" },
-                description: { en: "A unique spiral tunnel leading to a viewpoint above the city.", no: "En unik spiraltunnel som fører til et utsiktspunkt over byen." }
-            },
-            {
-                name: { en: "Drammen Museum", no: "Drammens Museum" },
-                description: { en: "A museum presenting art, cultural history and local heritage.", no: "Et museum som viser kunst, kulturhistorie og lokal arv." }
-            },
-            {
-                name: { en: "Bragernes Square", no: "Bragernes torg" },
-                description: { en: "A central city square surrounded by shops, cafés and historic buildings.", no: "Et sentralt bytorg omgitt av butikker, kafeer og historiske bygninger." }
-            },
-            {
-                name: { en: "Drammen River Promenade", no: "Elvepromenaden" },
-                description: { en: "A pleasant riverside route for walking and enjoying the city.", no: "En hyggelig turvei langs elven hvor man kan oppleve byen." }
-            },
-            {
-                name: { en: "Bragernesåsen", no: "Bragernesåsen" },
-                description: { en: "A green hillside with walking trails and views over Drammen.", no: "En grønn åsside med turstier og utsikt over Drammen." }
-            }
+            { name: { en: "Spiralen", no: "Spiralen" }, description: { en: "A unique road tunnel leading to a viewpoint.", no: "En unik veitunnel som fører til et utsiktspunkt." } },
+            { name: { en: "Ypsilon Bridge", no: "Ypsilonbrua" }, description: { en: "A modern pedestrian bridge across the river.", no: "En moderne gangbro over elven." } },
+            { name: { en: "Drammen Museum", no: "Drammens Museum" }, description: { en: "A museum exploring local art and history.", no: "Et museum om lokal kunst og historie." } },
+            { name: { en: "Bragernes Square", no: "Bragernes torg" }, description: { en: "A central square surrounded by cafés and shops.", no: "Et sentralt torg omgitt av kafeer og butikker." } },
+            { name: { en: "Bragernes Church", no: "Bragernes kirke" }, description: { en: "A landmark church overlooking the square.", no: "En landemerkekirke med utsikt over torget." } },
+            { name: { en: "Drammen River", no: "Drammenselva" }, description: { en: "A scenic river running through the city.", no: "En vakker elv som renner gjennom byen." } }
         ]
     }
-
 };
-
-
-/* =========================================
-   PAGE INTERFACE / TRANSLATIONS
-========================================= */
 
 const destinationInterface = {
     en: {
-        heroLabel: "NORWAY · TRAVEL GUIDE",
-        overview: "THE DESTINATION",
-        about: "Discover the city",
-        attractions: "PLACES & EXPERIENCES",
-        explore: "Explore the best places in this destination",
-        back: "BACK TO DESTINATIONS",
+        back: "BACK TO CITIES",
+        overview: "Discover the city",
+        overviewText: "A closer look at this destination",
         region: "REGION",
         type: "EXPERIENCE",
-        season: "BEST TIME TO VISIT"
+        season: "BEST TIME TO VISIT",
+        attractions: "Places to discover",
+        attractionsText: "Explore the highlights of this destination",
+        label: "NORWAY"
     },
-
     no: {
-        heroLabel: "NORGE · REISEGUIDE",
-        overview: "DESTINASJONEN",
-        about: "Oppdag byen",
-        attractions: "STEDER OG OPPLEVELSER",
-        explore: "Oppdag de beste stedene i denne destinasjonen",
-        back: "TILBAKE TIL DESTINASJONENE",
+        back: "TILBAKE TIL BYENE",
+        overview: "Oppdag byen",
+        overviewText: "Bli bedre kjent med reisemålet",
         region: "REGION",
         type: "OPPLEVELSE",
-        season: "BESTE TID Å BESØKE"
+        season: "BESTE REISETID",
+        attractions: "Steder å oppdage",
+        attractionsText: "Utforsk høydepunktene på reisemålet",
+        label: "NORGE"
     }
 };
 
-
-/* =========================================
-   LANGUAGE
-========================================= */
-
 function getNorwayLanguage() {
-    const savedLanguage = localStorage.getItem("norwayLanguage");
-
-    return savedLanguage === "no" ? "no" : "en";
+    return localStorage.getItem("norwayLanguage") || "en";
 }
 
 function setNorwayLanguage(language) {
@@ -522,217 +287,107 @@ function setNorwayLanguage(language) {
     renderDestination();
 }
 
-
-/* =========================================
-   RENDER DESTINATION
-========================================= */
-
 function renderDestination() {
-
     const params = new URLSearchParams(window.location.search);
-    const cityKey = (params.get("place") || "oslo").toLowerCase();
-    const city = destinationData[cityKey];
+    const place = (params.get("place") || "oslo").toLowerCase();
+    const city = destinationData[place] || destinationData.oslo;
+    const language = getNorwayLanguage();
+    const ui = destinationInterface[language] || destinationInterface.en;
 
-    if (!city) {
-        console.error("Destination not found:", cityKey);
+    const getText = (value) => value?.[language] || value?.en || "";
+
+    document.documentElement.lang = language;
+
+    document.title = `${getText(city.name)} | Norway Explore`;
+
+    const name = document.getElementById("destinationName");
+    const subtitle = document.getElementById("destinationSubtitle");
+    const description = document.getElementById("destinationDescription");
+    const region = document.getElementById("destinationRegion");
+    const type = document.getElementById("destinationType");
+    const season = document.getElementById("destinationSeason");
+    const attractionsContainer = document.getElementById("attractionsContainer");
+
+    if (!name || !attractionsContainer) {
+        console.error("Destination page: required HTML elements were not found.");
         return;
     }
 
-    const language = getNorwayLanguage();
-    const t = destinationInterface[language];
-
-    document.documentElement.lang = language;
-    document.title = `${city.name[language]} | Norway Explore`;
-
-    const nameElement = document.getElementById("destinationName");
-    const subtitleElement = document.getElementById("destinationSubtitle");
-    const descriptionElement = document.getElementById("destinationDescription");
-    const regionElement = document.getElementById("destinationRegion");
-    const typeElement = document.getElementById("destinationType");
-    const seasonElement = document.getElementById("destinationSeason");
-    const attractionsElement = document.getElementById("attractionsContainer");
-
-    if (nameElement) {
-        nameElement.textContent = city.name[language];
-    }
-
-    if (subtitleElement) {
-        subtitleElement.textContent = city.subtitle[language];
-    }
-
-    if (descriptionElement) {
-        descriptionElement.textContent = city.description[language];
-    }
-
-    if (regionElement) {
-        regionElement.textContent = city.region[language];
-    }
-
-    if (typeElement) {
-        typeElement.textContent = city.type[language];
-    }
-
-    if (seasonElement) {
-        seasonElement.textContent = city.season[language];
-    }
-
-
-    /* HERO IMAGE */
+    name.textContent = getText(city.name);
+    if (subtitle) subtitle.textContent = getText(city.subtitle);
+    if (description) description.textContent = getText(city.description);
+    if (region) region.textContent = getText(city.region);
+    if (type) type.textContent = getText(city.type);
+    if (season) season.textContent = getText(city.season);
 
     const hero = document.querySelector(".destination-hero");
 
     if (hero) {
         if (city.image) {
-            hero.style.backgroundImage = `
-                linear-gradient(
-                    90deg,
-                    rgba(10, 25, 39, 0.65),
-                    rgba(10, 25, 39, 0.15)
-                ),
-                url("${city.image}")
-            `;
+            hero.style.backgroundImage = `url("${city.image}")`;
         } else {
             hero.style.backgroundImage = "none";
         }
     }
 
-
-    /* HERO LABEL */
-
-    const heroLabel = document.querySelector(
-        ".destination-hero .destination-label"
-    );
-
-    if (heroLabel) {
-        heroLabel.textContent = t.heroLabel;
-    }
-
-
-    /* OVERVIEW SECTION */
-
-    const overviewLabel = document.querySelector(
-        ".destination-overview .destination-section-heading > span"
-    );
-
-    const overviewTitle = document.querySelector(
-        ".destination-overview .destination-section-heading h2"
-    );
-
-    if (overviewLabel) {
-        overviewLabel.textContent = t.overview;
-    }
-
-    if (overviewTitle) {
-        overviewTitle.textContent = t.about;
-    }
-
-
-    /* ATTRACTIONS SECTION */
-
-    const attractionsLabel = document.querySelector(
-        ".destination-attractions .destination-section-heading > span"
-    );
-
-    const attractionsTitle = document.querySelector(
-        ".destination-attractions .destination-section-heading h2"
-    );
-
-    if (attractionsLabel) {
-        attractionsLabel.textContent = t.attractions;
-    }
-
-    if (attractionsTitle) {
-        attractionsTitle.textContent = t.explore;
-    }
-
-
-    /* BACK BUTTON */
-
-    const backButton = document.querySelector(
-        ".destination-back-button"
-    );
-
+    const backButton = document.querySelector(".destination-back-button");
     if (backButton) {
-        backButton.textContent = `← ${t.back}`;
+        backButton.textContent = ui.back;
         backButton.href = "cities.html";
     }
 
+    const label = document.querySelector(".destination-label");
+    if (label) label.textContent = ui.label;
 
-    /* FACT LABELS */
+    const sectionHeadings = document.querySelectorAll(".destination-section-heading");
 
-    const factLabels = document.querySelectorAll(
-        ".destination-fact span"
-    );
-
-    if (factLabels.length >= 3) {
-        factLabels[0].textContent = t.region;
-        factLabels[1].textContent = t.type;
-        factLabels[2].textContent = t.season;
+    if (sectionHeadings[0]) {
+        const heading = sectionHeadings[0].querySelector("h2");
+        const paragraph = sectionHeadings[0].querySelector("p");
+        if (heading) heading.textContent = ui.overview;
+        if (paragraph) paragraph.textContent = ui.overviewText;
     }
 
-
-    /* NAVIGATION TRANSLATIONS */
-
-    document.querySelectorAll(".site-nav a").forEach(link => {
-
-        const englishText = link.dataset.en;
-        const norwegianText = link.dataset.no;
-
-        if (language === "no" && norwegianText) {
-            link.textContent = norwegianText;
-        } else if (englishText) {
-            link.textContent = englishText;
-        }
-
-    });
-
-
-    /* ATTRACTION CARDS */
-
-    if (attractionsElement) {
-
-        attractionsElement.innerHTML = city.attractions.map((attraction, index) => `
-
-            <article class="attraction-card">
-
-                <div class="attraction-number">
-                    ${String(index + 1).padStart(2, "0")}
-                </div>
-
-                <div class="attraction-content">
-
-                    <h3>${attraction.name[language]}</h3>
-
-                    <p>${attraction.description[language]}</p>
-
-                </div>
-
-            </article>
-
-        `).join("");
-
+    if (sectionHeadings[1]) {
+        const heading = sectionHeadings[1].querySelector("h2");
+        const paragraph = sectionHeadings[1].querySelector("p");
+        if (heading) heading.textContent = ui.attractions;
+        if (paragraph) paragraph.textContent = ui.attractionsText;
     }
 
-
-    /* LANGUAGE SELECTOR */
+    attractionsContainer.innerHTML = city.attractions.map((attraction, index) => `
+        <article class="attraction-card">
+            <span class="attraction-number">${String(index + 1).padStart(2, "0")}</span>
+            <div class="attraction-content">
+                <h3>${getText(attraction.name)}</h3>
+                <p>${getText(attraction.description)}</p>
+            </div>
+        </article>
+    `).join("");
 
     const languageSwitcher = document.getElementById("languageSwitcher");
 
     if (languageSwitcher) {
-
         languageSwitcher.value = language;
 
-        languageSwitcher.onchange = function () {
-            setNorwayLanguage(this.value);
+        languageSwitcher.onchange = (event) => {
+            setNorwayLanguage(event.target.value);
         };
-
     }
 
+    const navLinks = document.querySelectorAll(".site-nav a");
+
+    navLinks.forEach((link) => {
+        const href = link.getAttribute("href") || "";
+
+        if (href.includes("norway.html")) {
+            link.textContent = language === "no" ? "HJEM" : "HOME";
+        }
+
+        if (href.includes("cities.html")) {
+            link.textContent = language === "no" ? "BYER" : "CITIES";
+        }
+    });
 }
-
-
-/* =========================================
-   INITIALIZE
-========================================= */
 
 document.addEventListener("DOMContentLoaded", renderDestination);
