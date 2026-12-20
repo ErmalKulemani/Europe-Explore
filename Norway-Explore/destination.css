@@ -1,19 +1,18 @@
 
 :root {
-    --fjord: #102b3a;
-    --fjord-light: #193b4b;
-    --ice: #f3f0e8;
+    --navy: #142b3a;
+    --navy-light: #203d4d;
+    --red: #b52e3b;
+    --cream: #f5f3ed;
+    --light: #ebeae3;
     --white: #ffffff;
-    --muted: #aebdc2;
-    --red: #b83a46;
-    --dark-text: #18313d;
-    --line: rgba(255, 255, 255, 0.16);
-    --dark-line: rgba(24, 49, 61, 0.18);
+    --text: #263b47;
+    --muted: #68757b;
+    --gold: #a68b60;
+    --border: #deddd5;
 }
 
-/* ------------------------------
-   GENERAL
------------------------------- */
+/* GENERAL */
 
 * {
     margin: 0;
@@ -26,8 +25,8 @@ html {
 }
 
 body.destination-page {
-    background: var(--fjord);
-    color: var(--white);
+    background: var(--cream);
+    color: var(--text);
     font-family: "DM Sans", sans-serif;
     overflow-x: hidden;
 }
@@ -37,81 +36,84 @@ a {
     text-decoration: none;
 }
 
-/* ------------------------------
-   HEADER
------------------------------- */
+/* HEADER */
 
 .destination-header {
+    height: 98px;
     width: 100%;
-    height: 76px;
     padding: 0 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--fjord);
-    border-bottom: 1px solid var(--line);
+    background: var(--cream);
     position: relative;
     z-index: 10;
+    border-bottom: 1px solid rgba(20, 43, 58, 0.08);
 }
 
 .site-logo {
+    color: var(--navy);
     font-family: "Playfair Display", serif;
-    font-size: 21px;
-    letter-spacing: 1.5px;
+    font-size: 27px;
     font-weight: 700;
+    letter-spacing: 0.5px;
     white-space: nowrap;
 }
 
-.site-logo span {
-    color: #d7d9d3;
-    font-weight: 500;
+.site-logo span,
+.footer-brand span {
+    color: var(--red);
 }
 
 .site-nav {
     display: flex;
     align-items: center;
-    gap: 38px;
+    gap: 48px;
 }
 
 .site-nav a {
-    color: #d0d9dc;
-    font-size: 12px;
-    letter-spacing: 1px;
+    color: #48545a;
+    font-size: 14px;
+    font-weight: 600;
     transition: color 0.25s ease;
 }
 
 .site-nav a:hover {
-    color: #ffffff;
+    color: var(--red);
 }
 
 #languageSwitcher {
+    min-width: 120px;
+    padding: 12px 13px;
+    border: 1px solid #d8d6cc;
+    border-radius: 3px;
     background: transparent;
-    color: white;
-    border: 1px solid var(--line);
-    padding: 8px 11px;
+    color: var(--navy);
     font-family: "DM Sans", sans-serif;
-    font-size: 11px;
+    font-size: 12px;
     cursor: pointer;
     outline: none;
 }
 
 #languageSwitcher option {
-    color: #102b3a;
+    color: var(--navy);
 }
 
-/* ------------------------------
-   HERO
------------------------------- */
+/* HERO */
 
 .destination-hero {
-    min-height: 570px;
-    height: 72vh;
-    max-height: 760px;
+    min-height: 650px;
+    height: 76vh;
+    max-height: 820px;
+    width: 100%;
     position: relative;
     display: flex;
-    align-items: flex-end;
-    padding: 0 9% 78px;
-    background-color: #244454;
+    align-items: center;
+    padding: 80px 9%;
+    background-color: var(--navy);
+    background-image:
+        linear-gradient(90deg, rgba(7, 23, 34, 0.82), rgba(7, 23, 34, 0.30)),
+        linear-gradient(0deg, rgba(7, 23, 34, 0.35), transparent 65%);
     background-size: cover;
     background-position: center;
     overflow: hidden;
@@ -120,303 +122,283 @@ a {
 .destination-hero-overlay {
     position: absolute;
     inset: 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(7, 22, 31, 0.82) 0%,
-            rgba(7, 22, 31, 0.42) 48%,
-            rgba(7, 22, 31, 0.08) 100%
-        ),
-        linear-gradient(
-            0deg,
-            rgba(7, 22, 31, 0.72) 0%,
-            transparent 65%
-        );
+    background: linear-gradient(
+        90deg,
+        rgba(8, 25, 36, 0.28),
+        transparent 75%
+    );
+    pointer-events: none;
 }
 
 .destination-hero-content {
     position: relative;
     z-index: 2;
+    width: 100%;
     max-width: 760px;
+    color: var(--white);
 }
 
 .destination-label {
-    display: inline-block;
-    color: #e2c1bd;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    margin-bottom: 22px;
+    display: block;
+    margin-bottom: 27px;
+    color: #d7c39e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
 }
 
 .destination-hero h1 {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(58px, 8vw, 100px);
-    line-height: 1;
-    font-weight: 500;
-    letter-spacing: -2px;
     margin-bottom: 15px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(76px, 8vw, 118px);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -3px;
 }
 
 .destination-hero-content > p {
-    color: #e1e6e5;
+    margin-bottom: 42px;
+    color: #f1eee8;
     font-family: "Playfair Display", serif;
-    font-size: clamp(19px, 2.2vw, 26px);
-    font-style: italic;
-    margin-bottom: 35px;
+    font-size: clamp(20px, 2.2vw, 27px);
 }
 
 .destination-back-button {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    padding: 16px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
     color: white;
-    font-size: 10px;
-    letter-spacing: 1.8px;
-    font-weight: 600;
-    padding-bottom: 9px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
-    transition: color 0.25s ease, border-color 0.25s ease;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .destination-back-button:hover {
-    color: #e6a3a5;
+    background: var(--red);
     border-color: var(--red);
 }
 
-/* ------------------------------
-   SECTION HEADINGS
------------------------------- */
+/* SECTION HEADINGS */
 
 .destination-section-heading > span {
     display: block;
-    color: var(--red);
-    font-size: 10px;
+    margin-bottom: 17px;
+    color: var(--gold);
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 2.5px;
-    margin-bottom: 12px;
+    letter-spacing: 3px;
 }
 
 .destination-section-heading h2 {
+    color: var(--navy);
     font-family: "Playfair Display", serif;
-    font-size: clamp(30px, 3.5vw, 43px);
-    font-weight: 500;
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 600;
     line-height: 1.15;
 }
 
-/* ------------------------------
-   CITY OVERVIEW
------------------------------- */
+/* CITY OVERVIEW */
 
 .destination-overview {
-    background: var(--ice);
-    color: var(--dark-text);
-    padding: 65px 9% 58px;
+    padding: 90px 10% 105px;
+    background: var(--cream);
 }
 
 .destination-overview-inner {
-    max-width: 1180px;
+    max-width: 1450px;
     margin: 0 auto;
 }
 
 .destination-overview .destination-section-heading {
-    margin-bottom: 32px;
+    margin-bottom: 30px;
 }
 
-.destination-overview-content {
-    display: grid;
-    grid-template-columns: 1.35fr 1fr;
-    gap: 75px;
-    align-items: start;
-}
-
-#destinationDescription {
-    max-width: 650px;
-    color: #52636a;
-    font-size: 15px;
+.destination-description {
+    max-width: 1120px;
+    margin-bottom: 55px;
+    color: var(--muted);
+    font-size: 17px;
     line-height: 1.9;
-    padding-left: 20px;
-    border-left: 2px solid var(--red);
 }
 
 .destination-facts {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding-top: 5px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
 }
 
 .destination-fact {
+    min-height: 155px;
+    padding: 30px 32px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--gold);
     display: flex;
     flex-direction: column;
-    gap: 9px;
-    padding-left: 15px;
-    border-left: 1px solid var(--dark-line);
+    justify-content: flex-start;
+    gap: 17px;
 }
 
 .destination-fact span {
-    color: #8a9698;
-    font-size: 9px;
+    color: var(--gold);
+    font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1.2px;
+    letter-spacing: 2px;
 }
 
 .destination-fact strong {
-    color: var(--dark-text);
+    color: var(--navy);
     font-family: "Playfair Display", serif;
-    font-size: 16px;
+    font-size: 23px;
     font-weight: 600;
-    line-height: 1.4;
+    line-height: 1.35;
 }
 
-/* ------------------------------
-   ATTRACTIONS
------------------------------- */
+/* ATTRACTIONS */
 
 .destination-attractions {
-    background: var(--fjord);
-    padding: 68px 9% 78px;
+    padding: 85px 6% 100px;
+    background: var(--light);
 }
 
 .destination-attractions-inner {
-    max-width: 1180px;
+    max-width: 1550px;
     margin: 0 auto;
 }
 
 .destination-attractions .destination-section-heading {
-    max-width: 600px;
-    margin-bottom: 30px;
+    margin-bottom: 45px;
 }
-
-.destination-attractions .destination-section-heading h2 {
-    color: var(--white);
-}
-
-/* Numbered editorial list */
 
 .attractions-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 65px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
 }
 
 .attraction-card {
-    display: grid;
-    grid-template-columns: 42px 1fr;
-    gap: 15px;
-    padding: 22px 0;
-    border-top: 1px solid var(--line);
-    align-items: start;
+    min-height: 245px;
+    padding: 38px 35px;
+    background: var(--white);
+    border: 1px solid #deddd5;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.attraction-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(20, 43, 58, 0.07);
 }
 
 .attraction-number {
-    color: #d17a7e;
+    display: block;
+    margin-bottom: 28px;
+    color: var(--gold);
     font-family: "Playfair Display", serif;
-    font-size: 22px;
-    line-height: 1.2;
+    font-size: 20px;
+    font-weight: 700;
 }
 
 .attraction-content h3 {
-    color: #f2f0e9;
+    margin-bottom: 13px;
+    color: var(--navy);
     font-family: "Playfair Display", serif;
-    font-size: 20px;
-    font-weight: 500;
-    margin-bottom: 7px;
+    font-size: 24px;
+    font-weight: 600;
 }
 
 .attraction-content p {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.8;
-    max-width: 450px;
 }
 
-/* ------------------------------
-   FOOTER
------------------------------- */
+/* FOOTER */
 
 .destination-footer {
-    background: #0b202c;
-    border-top: 1px solid var(--line);
-    padding: 24px 9%;
+    padding: 30px 7%;
+    background: var(--navy);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .destination-footer-inner {
-    max-width: 1180px;
+    max-width: 1550px;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 25px;
 }
 
 .footer-brand {
+    color: white;
     font-family: "Playfair Display", serif;
-    font-size: 15px;
-    letter-spacing: 1.5px;
+    font-size: 21px;
+    font-weight: 700;
+    white-space: nowrap;
 }
 
 .footer-message {
-    color: #8fa2aa;
-    font-size: 9px;
-    letter-spacing: 2px;
+    color: #d3d9d9;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-align: center;
 }
 
-/* ------------------------------
-   TABLET
------------------------------- */
+.footer-flag {
+    font-size: 27px;
+}
 
-@media (max-width: 900px) {
+/* TABLET */
+
+@media (max-width: 1000px) {
 
     .destination-header {
         padding: 0 5%;
     }
 
     .site-nav {
-        gap: 20px;
+        gap: 24px;
     }
 
-    .destination-hero {
-        padding-left: 7%;
-        padding-right: 7%;
+    .destination-overview {
+        padding: 75px 6%;
     }
 
-    .destination-overview,
     .destination-attractions {
-        padding-left: 7%;
-        padding-right: 7%;
-    }
-
-    .destination-overview-content {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .destination-facts {
-        max-width: 650px;
+        padding: 75px 5%;
     }
 
     .attractions-grid {
-        column-gap: 35px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .destination-fact {
+        padding: 25px 22px;
     }
 }
 
-/* ------------------------------
-   MOBILE
------------------------------- */
+/* MOBILE */
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
 
     .destination-header {
+        min-height: 78px;
         height: auto;
-        min-height: 70px;
-        padding: 15px 5%;
+        padding: 17px 5%;
         flex-wrap: wrap;
-        row-gap: 15px;
+        row-gap: 17px;
     }
 
     .site-logo {
-        font-size: 18px;
+        font-size: 21px;
+    }
+
+    #languageSwitcher {
+        min-width: 95px;
+        padding: 9px;
     }
 
     .site-nav {
@@ -427,83 +409,95 @@ a {
     }
 
     .site-nav a {
-        font-size: 10px;
-    }
-
-    #languageSwitcher {
-        padding: 7px 9px;
+        font-size: 12px;
     }
 
     .destination-hero {
-        height: 68vh;
-        min-height: 470px;
-        padding: 0 7% 55px;
+        min-height: 560px;
+        height: 72vh;
+        padding: 60px 7%;
         background-position: center;
     }
 
     .destination-hero h1 {
-        font-size: 58px;
+        font-size: 67px;
+        letter-spacing: -1px;
     }
 
     .destination-label {
         font-size: 9px;
-        letter-spacing: 2px;
+        letter-spacing: 2.5px;
+    }
+
+    .destination-back-button {
+        padding: 14px 16px;
+        font-size: 9px;
     }
 
     .destination-overview {
-        padding: 48px 7%;
+        padding: 60px 7%;
     }
 
-    .destination-overview .destination-section-heading {
-        margin-bottom: 25px;
+    .destination-section-heading h2 {
+        font-size: 37px;
     }
 
-    #destinationDescription {
-        font-size: 14px;
+    .destination-description {
+        margin-bottom: 35px;
+        font-size: 15px;
     }
 
     .destination-facts {
         grid-template-columns: 1fr;
-        gap: 17px;
+        gap: 15px;
     }
 
     .destination-fact {
-        padding: 0 0 14px 13px;
-        border-left: 1px solid var(--dark-line);
-        border-bottom: 1px solid var(--dark-line);
+        min-height: 120px;
+        padding: 24px;
     }
 
     .destination-fact strong {
-        font-size: 15px;
+        font-size: 21px;
     }
 
     .destination-attractions {
-        padding: 48px 7% 55px;
+        padding: 60px 6%;
     }
 
     .destination-attractions .destination-section-heading {
-        margin-bottom: 22px;
+        margin-bottom: 30px;
     }
 
     .attractions-grid {
         grid-template-columns: 1fr;
+        gap: 15px;
     }
 
     .attraction-card {
-        padding: 19px 0;
+        min-height: 190px;
+        padding: 27px;
+    }
+
+    .attraction-number {
+        margin-bottom: 19px;
     }
 
     .attraction-content h3 {
-        font-size: 19px;
+        font-size: 22px;
     }
 
     .destination-footer {
-        padding: 22px 7%;
+        padding: 27px 6%;
     }
 
     .destination-footer-inner {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 9px;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-message {
+        line-height: 1.7;
     }
 }
