@@ -6,6 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="theme-color" content="#101e2b">
+    <meta name="description" content="Discover Norway's most fascinating cities, landmarks and experiences with Norway Explore.">
+
     <title>Norway Explore | Discover Norway</title>
 
     <link rel="icon" href="../favicon.png">
@@ -26,20 +29,34 @@
 
     <header class="destination-header">
 
-        <a href="norway.html" class="site-logo">
+        <a href="norway.html" class="site-logo" aria-label="Norway Explore home">
             NORWAY <span>EXPLORE</span>
         </a>
 
-        <nav class="site-nav">
-            <a href="norway.html" data-en="Home" data-no="Hjem">Home</a>
-            <a href="cities.html" data-en="Destinations" data-no="Destinasjoner">Destinations</a>
-            <a href="cities.html" data-en="Discover" data-no="Oppdag">Discover</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="norway.html" data-en="Home" data-no="Hjem">
+                Home
+            </a>
+
+            <a href="cities.html" data-en="Destinations" data-no="Destinasjoner">
+                Destinations
+            </a>
+
+            <a href="cities.html" data-en="Discover" data-no="Oppdag">
+                Discover
+            </a>
         </nav>
 
-        <select id="languageSwitcher" aria-label="Select language">
-            <option value="en">EN English</option>
-            <option value="no">NO Norsk</option>
-        </select>
+        <div class="header-language">
+
+            <span class="language-symbol" aria-hidden="true">◎</span>
+
+            <select id="languageSwitcher" aria-label="Select language">
+                <option value="en">EN</option>
+                <option value="no">NO</option>
+            </select>
+
+        </div>
 
     </header>
 
@@ -56,20 +73,44 @@
 
             <div class="destination-hero-content">
 
-                <span class="destination-label">
-                    NORWAY · TRAVEL GUIDE
-                </span>
+                <div class="hero-top-label">
+                    <span class="hero-line"></span>
 
-                <h1 id="destinationName">Oslo</h1>
+                    <span class="destination-label">
+                        NORWAY · TRAVEL GUIDE
+                    </span>
+                </div>
 
-                <p id="destinationSubtitle">
-                    The Heart of Norway
+                <h1 id="destinationName">
+                    Oslo
+                </h1>
+
+                <p class="destination-subtitle" id="destinationSubtitle">
+                    The Capital of Norway
                 </p>
 
-                <a href="cities.html" class="destination-back-button">
-                    ← BACK TO DESTINATIONS
-                </a>
+                <div class="hero-bottom">
 
+                    <a href="cities.html" class="destination-back-button">
+                        <span aria-hidden="true">←</span>
+                        BACK TO CITIES
+                    </a>
+
+                    <span class="hero-country">
+                        NORWAY / NORGE
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-side-text" aria-hidden="true">
+                NORWAY EXPLORE
+            </div>
+
+            <div class="hero-scroll-indicator" aria-hidden="true">
+                <span></span>
+                <small>SCROLL TO DISCOVER</small>
             </div>
 
         </section>
@@ -81,11 +122,29 @@
 
             <div class="destination-overview-inner">
 
-                <div class="destination-section-heading">
+                <div class="overview-top">
 
-                    <span>THE DESTINATION</span>
+                    <div class="destination-section-heading">
 
-                    <h2>Discover the city</h2>
+                        <span class="section-eyebrow">
+                            01 / THE DESTINATION
+                        </span>
+
+                        <h2>
+                            Discover the city
+                        </h2>
+
+                        <p class="section-intro">
+                            A closer look at this destination
+                        </p>
+
+                    </div>
+
+                    <div class="overview-decoration" aria-hidden="true">
+                        <span>N</span>
+                        <span class="decoration-line"></span>
+                        <small>60° N</small>
+                    </div>
 
                 </div>
 
@@ -98,35 +157,61 @@
 
                 <div class="destination-facts">
 
-                    <div class="destination-fact">
+                    <article class="destination-fact">
 
-                        <span>REGION</span>
+                        <span class="fact-index">01</span>
 
-                        <strong id="destinationRegion">
-                            Eastern Norway
-                        </strong>
+                        <div class="fact-content">
 
-                    </div>
+                            <span class="fact-label">
+                                REGION
+                            </span>
 
-                    <div class="destination-fact">
+                            <strong id="destinationRegion">
+                                Eastern Norway
+                            </strong>
 
-                        <span>EXPERIENCE</span>
+                        </div>
 
-                        <strong id="destinationType">
-                            Culture & Nature
-                        </strong>
+                    </article>
 
-                    </div>
 
-                    <div class="destination-fact">
+                    <article class="destination-fact">
 
-                        <span>BEST TIME TO VISIT</span>
+                        <span class="fact-index">02</span>
 
-                        <strong id="destinationSeason">
-                            Summer
-                        </strong>
+                        <div class="fact-content">
 
-                    </div>
+                            <span class="fact-label">
+                                EXPERIENCE
+                            </span>
+
+                            <strong id="destinationType">
+                                Culture & Modern Life
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="destination-fact">
+
+                        <span class="fact-index">03</span>
+
+                        <div class="fact-content">
+
+                            <span class="fact-label">
+                                BEST TIME TO VISIT
+                            </span>
+
+                            <strong id="destinationSeason">
+                                May – September
+                            </strong>
+
+                        </div>
+
+                    </article>
 
                 </div>
 
@@ -141,18 +226,32 @@
 
             <div class="destination-attractions-inner">
 
-                <div class="destination-section-heading">
+                <div class="attractions-heading">
 
-                    <span>PLACES & EXPERIENCES</span>
+                    <div class="destination-section-heading">
 
-                    <h2>
-                        Explore the best places in this destination
-                    </h2>
+                        <span class="section-eyebrow">
+                            02 / PLACES & EXPERIENCES
+                        </span>
+
+                        <h2>
+                            Places to discover
+                        </h2>
+
+                        <p class="section-intro">
+                            Explore the highlights of this destination
+                        </p>
+
+                    </div>
+
+                    <span class="attractions-count">
+                        06 <small>PLACES</small>
+                    </span>
 
                 </div>
 
 
-                <!-- SIX ATTRACTIONS GENERATED BY JAVASCRIPT -->
+                <!-- ATTRACTIONS GENERATED BY JAVASCRIPT -->
 
                 <div class="attractions-grid" id="attractionsContainer">
 
@@ -171,16 +270,32 @@
 
         <div class="destination-footer-inner">
 
-            <a href="norway.html" class="footer-brand">
-                NORWAY <span>EXPLORE</span>
-            </a>
+            <div class="footer-top">
 
-            <p class="footer-message">
-                DISCOVER THE BEAUTY OF NORWAY
-            </p>
+                <a href="norway.html" class="footer-brand">
+                    NORWAY <span>EXPLORE</span>
+                </a>
 
-            <div class="footer-flag">
-                <span>🇳🇴</span>
+                <span class="footer-country">
+                    THE LAND OF FJORDS
+                </span>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p class="footer-message">
+                    DISCOVER THE BEAUTY OF NORWAY
+                </p>
+
+                <div class="footer-flag">
+                    <span aria-label="Norwegian flag">🇳🇴</span>
+                </div>
+
+                <a href="cities.html" class="footer-back">
+                    EXPLORE MORE <span aria-hidden="true">↗</span>
+                </a>
+
             </div>
 
         </div>
