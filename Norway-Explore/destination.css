@@ -71,7 +71,7 @@ button {
     z-index: 20;
 
     width: 100%;
-    height: 88px;
+    height: 82px;
     padding: 0 var(--page-padding);
 
     display: flex;
@@ -87,9 +87,9 @@ button {
     gap: 7px;
 
     font-family: var(--font-heading);
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 800;
-    letter-spacing: 1.5px;
+    letter-spacing: 1.4px;
 }
 
 .site-logo span {
@@ -100,16 +100,16 @@ button {
 .site-nav {
     display: flex;
     align-items: center;
-    gap: 42px;
+    gap: 35px;
 }
 
 .site-nav a {
     position: relative;
 
     color: rgba(240,245,242,0.72);
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
-    letter-spacing: 1px;
+    letter-spacing: 0.9px;
 
     transition: color 0.3s ease;
 }
@@ -118,7 +118,7 @@ button {
     content: "";
     position: absolute;
     left: 0;
-    bottom: -8px;
+    bottom: -7px;
 
     width: 0;
     height: 1px;
@@ -141,17 +141,17 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 9px;
 
-    min-width: 62px;
-    padding: 9px 12px;
+    min-width: 60px;
+    padding: 8px 11px;
 
     background: transparent;
     border: 1px solid rgba(255,255,255,0.35);
     border-radius: 2px;
 
     color: var(--white);
-    font-size: 11px;
+    font-size: 10px;
     letter-spacing: 1px;
 
     cursor: pointer;
@@ -160,7 +160,7 @@ button {
 
 .language-arrow {
     display: inline-block;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 10px;
     color: var(--aurora);
     transform: translateY(-2px);
@@ -186,9 +186,9 @@ button {
 .destination-hero {
     position: relative;
 
-    min-height: 760px;
+    min-height: 700px;
     height: 100vh;
-    max-height: 1050px;
+    max-height: 950px;
 
     background-color: #102832;
 
@@ -234,7 +234,6 @@ button {
     width: 100%;
     height: 100%;
 
-    /* Testo spostato verso l'alto, sempre a sinistra */
     padding: 88px var(--page-padding) 120px;
 
     display: flex;
@@ -246,41 +245,41 @@ button {
 .hero-location {
     display: flex;
     align-items: center;
-    gap: 13px;
+    gap: 12px;
 
-    margin-bottom: 25px;
+    margin-bottom: 21px;
 
     color: var(--aurora);
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 600;
-    letter-spacing: 4px;
+    letter-spacing: 3.5px;
 }
 
 .location-line {
-    width: 38px;
+    width: 32px;
     height: 1px;
     background: var(--aurora);
 }
 
 .hero-title-wrapper {
-    max-width: 1000px;
+    max-width: 850px;
 }
 
 .hero-eyebrow {
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 
     color: var(--ice);
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 600;
-    letter-spacing: 5px;
+    letter-spacing: 4px;
 }
 
 .hero-title-wrapper h1 {
     font-family: var(--font-heading);
-    font-size: clamp(76px, 12vw, 165px);
+    font-size: clamp(64px, 9vw, 125px);
     font-weight: 300;
-    line-height: 0.98;
-    letter-spacing: -7px;
+    line-height: 1.02;
+    letter-spacing: -5px;
 
     color: var(--white);
 
@@ -288,34 +287,34 @@ button {
 }
 
 .hero-subtitle {
-    margin-top: 25px;
+    margin-top: 19px;
 
     color: rgba(240,245,242,0.82);
-    font-size: clamp(15px, 1.6vw, 20px);
+    font-size: clamp(14px, 1.3vw, 17px);
     font-weight: 400;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
 }
 
 .hero-bottom {
     position: absolute;
     left: var(--page-padding);
     right: var(--page-padding);
-    bottom: 45px;
+    bottom: 38px;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
 
     border-top: 1px solid rgba(255,255,255,0.25);
-    padding-top: 18px;
+    padding-top: 15px;
 }
 
 .hero-edition,
 .hero-scroll {
     color: rgba(240,245,242,0.72);
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 600;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
 }
 
 .hero-scroll {
@@ -328,35 +327,25 @@ button {
 ======================================== */
 
 .section-topline {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding-bottom: 18px;
-    border-bottom: 1px solid var(--line);
-
-    color: var(--muted);
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 2.5px;
+    display: none;
 }
 
 .section-kicker {
-    margin-bottom: 15px;
+    margin-bottom: 11px;
 
     color: var(--aurora);
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
 }
 
 .overview-heading h2,
 .highlights-heading h2 {
     font-family: var(--font-heading);
-    font-size: clamp(36px, 5vw, 65px);
+    font-size: clamp(30px, 3.8vw, 49px);
     font-weight: 400;
-    line-height: 1.12;
-    letter-spacing: -2px;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
 }
 
 
@@ -365,77 +354,77 @@ button {
 ======================================== */
 
 .city-overview {
-    padding: 90px var(--page-padding) 105px;
+    padding: 72px var(--page-padding) 78px;
     background: var(--background);
 }
 
 .overview-layout {
     display: grid;
     grid-template-columns: 0.85fr 1.15fr;
-    gap: 7%;
+    gap: 6%;
 
-    padding-top: 65px;
+    padding-top: 42px;
     align-items: start;
 }
 
 .overview-heading {
-    max-width: 450px;
+    max-width: 400px;
 }
 
 .overview-content {
-    padding-top: 5px;
+    padding-top: 3px;
 }
 
 .city-description {
-    max-width: 680px;
+    max-width: 650px;
 
     color: var(--muted);
-    font-size: clamp(16px, 1.5vw, 19px);
-    line-height: 1.85;
+    font-size: clamp(14px, 1.2vw, 16px);
+    line-height: 1.8;
     font-weight: 400;
 }
 
-/* Le tre informazioni sono unite visivamente alla descrizione */
+/* City information */
 
 .city-information {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
 
-    margin-top: 42px;
+    margin-top: 30px;
     border-top: 1px solid var(--line);
 }
 
 .information-item {
     display: flex;
     flex-direction: column;
-    gap: 17px;
+    gap: 12px;
 
-    padding: 23px 15px 10px 0;
+    padding: 18px 12px 8px 0;
 }
 
 .information-number {
     color: var(--aurora);
     font-family: var(--font-heading);
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 600;
 }
 
 .information-label {
     display: block;
-    margin-bottom: 10px;
+    margin-bottom: 7px;
 
     color: var(--muted-dark);
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 700;
-    letter-spacing: 1.3px;
+    letter-spacing: 1.2px;
 }
 
 .information-item p {
     color: var(--white);
     font-family: var(--font-heading);
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
-    line-height: 1.65;
+    line-height: 1.55;
 }
 
 
@@ -444,7 +433,7 @@ button {
 ======================================== */
 
 .city-highlights {
-    padding: 90px var(--page-padding) 115px;
+    padding: 72px var(--page-padding) 85px;
     background: var(--background-light);
 }
 
@@ -452,26 +441,25 @@ button {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    gap: 40px;
+    gap: 30px;
 
-    padding: 65px 0 45px;
+    padding: 38px 0 30px;
 }
 
 .highlights-heading > div {
-    max-width: 650px;
+    max-width: 580px;
 }
 
 .highlights-intro {
-    max-width: 280px;
-    padding-bottom: 8px;
+    max-width: 260px;
+    padding-bottom: 5px;
 
     color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
+    font-size: 12px;
+    line-height: 1.7;
 }
 
-/* Attrazioni: numero e titolo insieme a sinistra,
-   descrizione allineata a destra */
+/* Attractions */
 
 .highlights-list {
     border-top: 1px solid var(--line);
@@ -479,12 +467,12 @@ button {
 
 .attraction-item {
     display: grid;
-    grid-template-columns: 55px minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-columns: 42px minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
-    gap: 28px;
+    gap: 22px;
 
-    min-height: 125px;
-    padding: 25px 10px;
+    min-height: 100px;
+    padding: 19px 8px;
 
     border-bottom: 1px solid var(--line);
 
@@ -494,15 +482,15 @@ button {
 }
 
 .attraction-item:hover {
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
     background: rgba(155,216,189,0.045);
 }
 
 .attraction-number {
     color: var(--aurora);
     font-family: var(--font-heading);
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 500;
     letter-spacing: 1px;
 }
@@ -510,17 +498,17 @@ button {
 .attraction-title {
     color: var(--white);
     font-family: var(--font-heading);
-    font-size: clamp(19px, 2.1vw, 27px);
-    font-weight: 400;
+    font-size: clamp(16px, 1.5vw, 21px);
+    font-weight: 500;
     line-height: 1.35;
 }
 
 .attraction-description {
-    max-width: 490px;
+    max-width: 460px;
 
     color: var(--muted);
-    font-size: 13px;
-    line-height: 1.85;
+    font-size: 12px;
+    line-height: 1.75;
 }
 
 
@@ -529,7 +517,7 @@ button {
 ======================================== */
 
 .site-footer {
-    padding: 35px var(--page-padding);
+    padding: 28px var(--page-padding);
     background: #040d13;
 }
 
@@ -542,16 +530,16 @@ button {
 
 .footer-logo {
     font-family: var(--font-heading);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
 }
 
 .footer-caption {
     color: var(--muted-dark);
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 600;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
 }
 
 
@@ -587,7 +575,7 @@ button {
     }
 
     .destination-hero {
-        min-height: 680px;
+        min-height: 650px;
     }
 
     .hero-content {
@@ -595,10 +583,14 @@ button {
         padding-bottom: 115px;
     }
 
+    .hero-title-wrapper h1 {
+        font-size: clamp(60px, 10vw, 95px);
+    }
+
     .overview-layout {
         grid-template-columns: 1fr;
-        gap: 32px;
-        padding-top: 50px;
+        gap: 25px;
+        padding-top: 32px;
     }
 
     .overview-content {
@@ -608,11 +600,16 @@ button {
     .highlights-heading {
         align-items: flex-start;
         flex-direction: column;
-        gap: 22px;
+        gap: 16px;
     }
 
     .highlights-intro {
         max-width: 500px;
+    }
+
+    .attraction-item {
+        grid-template-columns: 38px minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 16px;
     }
 
 }
@@ -633,7 +630,7 @@ button {
     }
 
     .site-logo {
-        font-size: 12px;
+        font-size: 11px;
         gap: 4px;
     }
 
@@ -642,7 +639,7 @@ button {
     }
 
     .site-nav a {
-        font-size: 10px;
+        font-size: 9px;
         letter-spacing: 0;
     }
 
@@ -650,7 +647,7 @@ button {
         min-width: 52px;
         gap: 6px;
         padding: 7px 8px;
-        font-size: 10px;
+        font-size: 9px;
     }
 
     .language-arrow {
@@ -659,8 +656,8 @@ button {
 
     .destination-hero {
         height: 85vh;
-        min-height: 620px;
-        max-height: 850px;
+        min-height: 600px;
+        max-height: 800px;
     }
 
     .hero-content {
@@ -668,63 +665,68 @@ button {
     }
 
     .hero-title-wrapper h1 {
-        font-size: clamp(65px, 16vw, 95px);
-        letter-spacing: -4px;
+        font-size: clamp(55px, 14vw, 82px);
+        letter-spacing: -3.5px;
     }
 
     .hero-location {
-        margin-bottom: 20px;
-        font-size: 9px;
+        margin-bottom: 17px;
+        font-size: 8px;
     }
 
     .hero-subtitle {
-        margin-top: 18px;
-        font-size: 14px;
+        margin-top: 15px;
+        font-size: 13px;
     }
 
     .hero-bottom {
-        bottom: 28px;
-        gap: 15px;
+        bottom: 25px;
+        gap: 12px;
     }
 
     .hero-edition,
     .hero-scroll {
-        font-size: 8px;
-        letter-spacing: 1px;
+        font-size: 7px;
+        letter-spacing: 0.8px;
     }
 
     .city-overview {
-        padding-top: 70px;
-        padding-bottom: 75px;
+        padding-top: 55px;
+        padding-bottom: 60px;
     }
 
     .overview-layout {
-        padding-top: 45px;
-        gap: 28px;
+        padding-top: 30px;
+        gap: 22px;
     }
 
     .overview-heading h2,
     .highlights-heading h2 {
-        font-size: 39px;
-        letter-spacing: -1.5px;
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .section-kicker {
+        font-size: 8px;
+        margin-bottom: 9px;
     }
 
     .city-description {
-        font-size: 15px;
-        line-height: 1.8;
+        font-size: 14px;
+        line-height: 1.75;
     }
 
     .city-information {
         grid-template-columns: 1fr;
-        margin-top: 30px;
+        margin-top: 24px;
     }
 
     .information-item {
         display: grid;
-        grid-template-columns: 40px 1fr;
-        gap: 10px;
+        grid-template-columns: 35px 1fr;
+        gap: 9px;
 
-        padding: 19px 0;
+        padding: 15px 0;
         border-bottom: 1px solid var(--line);
     }
 
@@ -733,51 +735,66 @@ button {
     }
 
     .information-label {
-        margin-bottom: 7px;
+        margin-bottom: 6px;
+    }
+
+    .information-item p {
+        font-size: 12px;
     }
 
     .city-highlights {
-        padding-top: 70px;
-        padding-bottom: 80px;
+        padding-top: 55px;
+        padding-bottom: 65px;
     }
 
     .highlights-heading {
-        padding: 45px 0 30px;
+        padding: 30px 0 24px;
+        gap: 13px;
+    }
+
+    .highlights-intro {
+        font-size: 11px;
+        line-height: 1.65;
     }
 
     .attraction-item {
-        grid-template-columns: 32px minmax(0, 1fr);
-        gap: 10px;
+        grid-template-columns: 28px minmax(0, 1fr);
+        gap: 9px;
 
         min-height: auto;
-        padding: 23px 0;
+        padding: 18px 0;
     }
 
     .attraction-item:hover {
-        padding-left: 8px;
-        padding-right: 8px;
+        padding-left: 7px;
+        padding-right: 7px;
     }
 
     .attraction-number {
         align-self: start;
-        padding-top: 4px;
+        padding-top: 3px;
+        font-size: 10px;
     }
 
     .attraction-title {
-        font-size: 19px;
+        font-size: 16px;
     }
 
     .attraction-description {
         grid-column: 2;
-        font-size: 12px;
-        line-height: 1.8;
-        margin-top: 3px;
+        font-size: 11px;
+        line-height: 1.7;
+        margin-top: 2px;
+    }
+
+    .site-footer {
+        padding: 24px var(--page-padding);
     }
 
     .footer-inner {
         flex-direction: column;
         align-items: flex-start;
-        gap: 12px;
+        gap: 10px;
     }
 
 }
