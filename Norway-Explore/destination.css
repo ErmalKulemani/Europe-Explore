@@ -1,17 +1,24 @@
 
+/* =========================================
+   NORWAY EXPLORE — DESTINATION PAGE
+========================================= */
+
 :root {
-    --navy: #091b2b;
-    --navy-light: #122b40;
-    --blue: #1d4058;
-    --red: #c52e43;
-    --ice: #eaf1f4;
+    --navy: #102b3e;
+    --navy-dark: #091c2b;
+    --blue: #36576b;
+    --red: #bd3043;
+    --ice: #edf2f4;
+    --ice-dark: #e2e9ed;
     --white: #ffffff;
     --text: #263b47;
-    --muted: #71818b;
-    --border: #dce5e9;
+    --muted: #6d7c85;
+    --border: #dce4e8;
+    --font-title: "Playfair Display", serif;
+    --font-body: "DM Sans", sans-serif;
 }
 
-/* GENERAL */
+/* RESET */
 
 * {
     margin: 0;
@@ -21,12 +28,13 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body.destination-page {
     background: var(--white);
     color: var(--text);
-    font-family: "DM Sans", sans-serif;
+    font-family: var(--font-body);
     overflow-x: hidden;
 }
 
@@ -35,28 +43,41 @@ a {
     text-decoration: none;
 }
 
-/* HEADER */
+button,
+select {
+    font: inherit;
+}
+
+::selection {
+    background: var(--red);
+    color: var(--white);
+}
+
+/* =========================================
+   HEADER
+========================================= */
 
 .destination-header {
-    min-height: 88px;
     width: 100%;
+    min-height: 84px;
     padding: 0 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
-    background: #ffffff;
+    gap: 35px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
     position: relative;
     z-index: 10;
-    border-bottom: 1px solid var(--border);
 }
 
 .site-logo {
+    flex-shrink: 0;
     color: var(--navy);
-    font-family: "Playfair Display", serif;
+    font-family: var(--font-title);
     font-size: 25px;
     font-weight: 700;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.3px;
     white-space: nowrap;
 }
 
@@ -68,13 +89,14 @@ a {
 .site-nav {
     display: flex;
     align-items: center;
-    gap: 42px;
+    justify-content: center;
+    gap: 38px;
 }
 
 .site-nav a {
     position: relative;
     color: #53636d;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
     transition: color 0.25s ease;
@@ -99,14 +121,18 @@ a {
     width: 100%;
 }
 
+.header-language {
+    flex-shrink: 0;
+}
+
 #languageSwitcher {
-    min-width: 105px;
+    min-width: 95px;
     padding: 11px 13px;
+    background: var(--white);
     border: 1px solid var(--border);
     border-radius: 2px;
-    background: #ffffff;
     color: var(--navy);
-    font-family: "DM Sans", sans-serif;
+    font-family: var(--font-body);
     font-size: 11px;
     font-weight: 700;
     cursor: pointer;
@@ -114,59 +140,52 @@ a {
 }
 
 #languageSwitcher:focus {
-    border-color: var(--blue);
+    border-color: var(--red);
 }
 
 #languageSwitcher option {
     color: var(--navy);
 }
 
-/* HERO */
+/* =========================================
+   HERO
+========================================= */
 
 .destination-hero {
-    min-height: 680px;
-    height: 78vh;
-    max-height: 850px;
-    width: 100%;
     position: relative;
+    width: 100%;
+    height: 760px;
+    min-height: 620px;
+    max-height: 850px;
+    padding: 80px 9%;
     display: flex;
     align-items: center;
-    padding: 90px 9%;
-    background-color: var(--navy);
-    background-size: cover;
-    background-position: center;
     overflow: hidden;
+
+    /*
+       Fallback neutro:
+       non deve apparire un riquadro blu
+       se la fotografia non viene caricata.
+    */
+    background-color: #dce4e8;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
 }
 
-.destination-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5, 19, 31, 0.88) 0%,
-            rgba(5, 19, 31, 0.57) 48%,
-            rgba(5, 19, 31, 0.12) 100%
-        ),
-        linear-gradient(
-            0deg,
-            rgba(5, 19, 31, 0.42),
-            transparent 55%
-        );
-    z-index: 1;
-}
+/* Overlay leggero sopra la fotografia */
 
 .destination-hero-overlay {
     position: absolute;
     inset: 0;
+    z-index: 1;
     background: linear-gradient(
-        135deg,
-        rgba(13, 43, 62, 0.12),
-        transparent 65%
+        90deg,
+        rgba(5, 18, 28, 0.43) 0%,
+        rgba(5, 18, 28, 0.20) 55%,
+        rgba(5, 18, 28, 0.04) 100%
     );
     pointer-events: none;
-    z-index: 1;
 }
 
 .destination-hero-content {
@@ -181,83 +200,81 @@ a {
     display: flex;
     align-items: center;
     gap: 13px;
-    margin-bottom: 38px;
-    color: #dce8ed;
+    margin-bottom: 32px;
+    color: #ffffff;
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 3.5px;
 }
 
 .hero-line {
     display: inline-block;
-    width: 42px;
-    height: 1px;
+    width: 38px;
+    height: 2px;
     background: var(--red);
 }
 
 .destination-label {
     display: block;
-    margin-bottom: 20px;
-    color: #d5e4eb;
-    font-size: 11px;
+    margin-bottom: 18px;
+    color: #f0f3f4;
+    font-size: 10px;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     text-transform: uppercase;
 }
 
 .destination-hero h1 {
     margin-bottom: 18px;
-    color: #ffffff;
-    font-family: "Playfair Display", serif;
-    font-size: clamp(76px, 9vw, 130px);
+    color: var(--white);
+    font-family: var(--font-title);
+    font-size: clamp(70px, 9vw, 125px);
     font-weight: 600;
-    line-height: 0.98;
-    letter-spacing: -3px;
+    line-height: 1;
+    letter-spacing: -2px;
+    overflow-wrap: break-word;
 }
 
 .destination-hero-content > p {
-    max-width: 650px;
-    margin-bottom: 45px;
-    color: #e5edf1;
-    font-family: "Playfair Display", serif;
-    font-size: clamp(20px, 2.2vw, 29px);
-    font-weight: 400;
+    max-width: 620px;
+    margin-bottom: 38px;
+    color: #f1f3f4;
+    font-family: var(--font-title);
+    font-size: clamp(20px, 2.2vw, 28px);
     line-height: 1.5;
 }
 
 .hero-bottom {
     display: flex;
     align-items: center;
-    gap: 25px;
+    flex-wrap: wrap;
+    gap: 22px;
 }
 
 .destination-back-button {
+    min-height: 48px;
+    padding: 0 23px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 16px 23px;
-    border: 1px solid rgba(255, 255, 255, 0.65);
-    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    color: var(--white);
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1.5px;
-    transition:
-        background 0.25s ease,
-        border-color 0.25s ease,
-        transform 0.25s ease;
+    letter-spacing: 1.2px;
+    transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .destination-back-button:hover {
     background: var(--red);
     border-color: var(--red);
-    transform: translateY(-2px);
 }
 
 .hero-country {
-    color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.85);
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 3px;
+    letter-spacing: 2.5px;
 }
 
 .hero-side-text {
@@ -267,21 +284,21 @@ a {
     top: 50%;
     transform: translateY(-50%);
     writing-mode: vertical-rl;
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(255, 255, 255, 0.8);
     font-size: 9px;
     font-weight: 600;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
 }
 
 .hero-scroll-indicator {
     position: absolute;
     z-index: 2;
     right: 9%;
-    bottom: 38px;
+    bottom: 35px;
     display: flex;
     align-items: center;
-    gap: 13px;
-    color: rgba(255, 255, 255, 0.8);
+    gap: 12px;
+    color: var(--white);
     font-size: 9px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -289,49 +306,54 @@ a {
 
 .hero-scroll-indicator::after {
     content: "";
-    width: 42px;
+    width: 38px;
     height: 1px;
     background: var(--red);
 }
 
-/* SECTION HEADINGS */
+/* =========================================
+   GENERAL SECTION HEADINGS
+========================================= */
 
 .destination-section-heading > span {
     display: block;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
     color: var(--red);
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 3.5px;
+    letter-spacing: 3px;
     text-transform: uppercase;
 }
 
 .destination-section-heading h2 {
     color: var(--navy);
-    font-family: "Playfair Display", serif;
-    font-size: clamp(38px, 4vw, 58px);
+    font-family: var(--font-title);
+    font-size: clamp(36px, 4vw, 55px);
     font-weight: 600;
-    line-height: 1.13;
-    letter-spacing: -1px;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
 }
 
 .destination-section-heading p {
     max-width: 650px;
-    margin-top: 17px;
+    margin-top: 15px;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.8;
 }
 
-/* CITY OVERVIEW */
+/* =========================================
+   CITY OVERVIEW
+========================================= */
 
 .destination-overview {
-    padding: 110px 9% 115px;
-    background: #ffffff;
+    padding: 100px 9% 105px;
+    background: var(--white);
 }
 
 .destination-overview-inner {
-    max-width: 1450px;
+    width: 100%;
+    max-width: 1350px;
     margin: 0 auto;
 }
 
@@ -339,8 +361,8 @@ a {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 40px;
-    margin-bottom: 38px;
+    gap: 35px;
+    margin-bottom: 32px;
 }
 
 .destination-overview .destination-section-heading {
@@ -348,70 +370,69 @@ a {
 }
 
 .overview-decoration {
+    position: relative;
     flex-shrink: 0;
-    width: 95px;
-    height: 95px;
+    width: 76px;
+    height: 76px;
     margin-bottom: 5px;
     border: 1px solid var(--border);
     border-radius: 50%;
-    position: relative;
 }
 
 .overview-decoration::before,
 .overview-decoration::after {
     content: "";
     position: absolute;
+    top: 50%;
+    left: 50%;
     background: var(--red);
+    transform: translate(-50%, -50%);
 }
 
 .overview-decoration::before {
     width: 1px;
-    height: 45px;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    height: 34px;
 }
 
 .overview-decoration::after {
-    width: 45px;
+    width: 34px;
     height: 1px;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
 }
 
 .destination-description {
-    max-width: 1100px;
-    margin-bottom: 60px;
+    max-width: 1050px;
+    margin-bottom: 48px;
     color: #657681;
-    font-size: 16px;
-    line-height: 2;
+    font-size: 15px;
+    line-height: 1.95;
 }
+
+/* FACTS */
 
 .destination-facts {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    align-items: stretch;
+    gap: 20px;
 }
 
 .destination-fact {
-    min-height: 165px;
-    padding: 31px 32px;
-    background: #f5f8fa;
-    border: 1px solid #e4ebef;
-    border-top: 2px solid var(--red);
+    min-width: 0;
+    min-height: 155px;
+    padding: 27px 28px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    gap: 22px;
-    transition:
-        transform 0.25s ease,
-        border-color 0.25s ease;
+    justify-content: space-between;
+    gap: 20px;
+    background: #f5f7f8;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--red);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .destination-fact:hover {
-    transform: translateY(-4px);
-    border-color: #cbd9e0;
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(16, 43, 62, 0.06);
 }
 
 .fact-index {
@@ -424,34 +445,38 @@ a {
 .fact-content {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 8px;
 }
 
 .destination-fact .fact-label {
     color: var(--muted);
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 700;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
     text-transform: uppercase;
 }
 
 .destination-fact strong {
     color: var(--navy);
-    font-family: "Playfair Display", serif;
-    font-size: 24px;
+    font-family: var(--font-title);
+    font-size: 22px;
     font-weight: 600;
     line-height: 1.35;
+    overflow-wrap: break-word;
 }
 
-/* ATTRACTIONS */
+/* =========================================
+   ATTRACTIONS
+========================================= */
 
 .destination-attractions {
-    padding: 105px 7% 115px;
+    padding: 95px 7% 105px;
     background: var(--ice);
 }
 
 .destination-attractions-inner {
-    max-width: 1500px;
+    width: 100%;
+    max-width: 1450px;
     margin: 0 auto;
 }
 
@@ -459,8 +484,8 @@ a {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 35px;
-    margin-bottom: 50px;
+    gap: 30px;
+    margin-bottom: 42px;
 }
 
 .destination-attractions .destination-section-heading {
@@ -469,97 +494,86 @@ a {
 
 .attractions-count {
     flex-shrink: 0;
-    padding-bottom: 8px;
+    padding-bottom: 5px;
     color: var(--navy);
-    font-family: "Playfair Display", serif;
+    font-family: var(--font-title);
     font-size: 15px;
     font-style: italic;
 }
 
+/* GRID */
+
 .attractions-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    align-items: stretch;
+    gap: 20px;
 }
+
+/* CARD */
 
 .attraction-card {
-    min-height: 260px;
-    padding: 36px 34px;
     position: relative;
-    overflow: hidden;
-    background: #ffffff;
-    border: 1px solid #e0e8ec;
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
-
-.attraction-card::after {
-    content: "";
-    position: absolute;
-    right: -25px;
-    bottom: -35px;
-    width: 105px;
-    height: 105px;
-    border: 1px solid rgba(29, 64, 88, 0.08);
-    border-radius: 50%;
-    transition: transform 0.3s ease;
+    min-width: 0;
+    min-height: 245px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid #dfe7eb;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .attraction-card:hover {
-    transform: translateY(-6px);
-    border-color: #cbd9e0;
-    box-shadow: 0 18px 35px rgba(9, 27, 43, 0.07);
-}
-
-.attraction-card:hover::after {
-    transform: scale(1.25);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(16, 43, 62, 0.07);
 }
 
 .attraction-number {
     display: block;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
     color: var(--red);
-    font-family: "Playfair Display", serif;
+    font-family: var(--font-title);
     font-size: 21px;
     font-weight: 600;
 }
 
 .attraction-content {
-    position: relative;
-    z-index: 1;
+    flex: 1;
 }
 
 .attraction-content h3 {
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     color: var(--navy);
-    font-family: "Playfair Display", serif;
-    font-size: 25px;
+    font-family: var(--font-title);
+    font-size: 23px;
     font-weight: 600;
-    line-height: 1.25;
+    line-height: 1.3;
+    overflow-wrap: break-word;
 }
 
 .attraction-content p {
     color: var(--muted);
     font-size: 13px;
-    line-height: 1.9;
+    line-height: 1.85;
 }
 
-/* FOOTER */
+/* =========================================
+   FOOTER
+========================================= */
 
 .destination-footer {
-    padding: 34px 7%;
-    background: var(--navy);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 32px 7%;
+    background: var(--navy-dark);
 }
 
 .destination-footer-inner {
-    max-width: 1500px;
+    width: 100%;
+    max-width: 1450px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 25px;
+    gap: 23px;
 }
 
 .footer-top,
@@ -571,30 +585,29 @@ a {
 }
 
 .footer-brand {
-    color: #ffffff;
-    font-family: "Playfair Display", serif;
+    color: var(--white);
+    font-family: var(--font-title);
     font-size: 22px;
     font-weight: 700;
-    white-space: nowrap;
 }
 
 .footer-country {
-    color: #cbd8df;
+    color: #c8d4dc;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 3px;
 }
 
 .footer-bottom {
-    padding-top: 22px;
+    padding-top: 20px;
     border-top: 1px solid rgba(255, 255, 255, 0.13);
 }
 
 .footer-message {
-    color: #cbd8df;
+    color: #c5d0d7;
     font-size: 9px;
     font-weight: 600;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
 }
 
 .footer-flag {
@@ -602,7 +615,7 @@ a {
 }
 
 .footer-back {
-    color: #ffffff;
+    color: var(--white);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -613,29 +626,33 @@ a {
     color: #e56a79;
 }
 
-/* TABLET */
+/* =========================================
+   TABLET
+========================================= */
 
 @media (max-width: 1000px) {
 
     .destination-header {
         padding: 0 5%;
+        gap: 20px;
     }
 
     .site-nav {
-        gap: 23px;
+        gap: 22px;
     }
 
     .destination-hero {
-        min-height: 620px;
-        padding: 75px 7%;
+        height: 700px;
+        min-height: 580px;
+        padding: 70px 7%;
     }
 
     .destination-overview {
-        padding: 85px 6%;
+        padding: 80px 6%;
     }
 
     .destination-attractions {
-        padding: 85px 5%;
+        padding: 80px 5%;
     }
 
     .attractions-grid {
@@ -643,24 +660,26 @@ a {
     }
 
     .destination-fact {
-        padding: 26px 23px;
+        padding: 24px 21px;
     }
 
     .destination-fact strong {
-        font-size: 21px;
+        font-size: 20px;
     }
 }
 
-/* MOBILE */
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 650px) {
 
     .destination-header {
-        min-height: 76px;
-        height: auto;
-        padding: 17px 5%;
+        min-height: 75px;
+        padding: 15px 5%;
+        display: flex;
         flex-wrap: wrap;
-        row-gap: 17px;
+        row-gap: 16px;
     }
 
     .site-logo {
@@ -668,65 +687,82 @@ a {
     }
 
     #languageSwitcher {
-        min-width: 85px;
+        min-width: 82px;
         padding: 9px;
+        font-size: 10px;
     }
 
     .site-nav {
         order: 3;
         width: 100%;
         justify-content: space-between;
-        gap: 10px;
+        gap: 8px;
     }
 
     .site-nav a {
         font-size: 10px;
-        letter-spacing: 0.5px;
+        letter-spacing: 0.3px;
     }
+
+    /* HERO */
 
     .destination-hero {
-        min-height: 570px;
-        height: 75vh;
-        padding: 65px 7%;
-        background-position: center;
+        width: 100%;
+        height: 650px;
+        min-height: 540px;
+        max-height: 760px;
+        padding: 60px 7%;
+        background-position: center center;
     }
 
-    .destination-hero h1 {
-        font-size: clamp(58px, 14vw, 78px);
-        letter-spacing: -1.5px;
-        overflow-wrap: anywhere;
+    .destination-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(5, 18, 28, 0.48),
+            rgba(5, 18, 28, 0.15)
+        );
     }
 
     .hero-top-label {
-        margin-bottom: 28px;
+        margin-bottom: 25px;
         font-size: 8px;
-        letter-spacing: 2.5px;
+        letter-spacing: 2px;
+    }
+
+    .hero-line {
+        width: 27px;
     }
 
     .destination-label {
-        margin-bottom: 16px;
+        margin-bottom: 15px;
         font-size: 9px;
-        letter-spacing: 2.5px;
+        letter-spacing: 2px;
+    }
+
+    .destination-hero h1 {
+        font-size: clamp(55px, 13vw, 76px);
+        letter-spacing: -1px;
+        line-height: 1.05;
     }
 
     .destination-hero-content > p {
-        margin-bottom: 32px;
-        font-size: 21px;
+        margin-bottom: 30px;
+        font-size: 20px;
     }
 
     .hero-bottom {
-        flex-wrap: wrap;
-        gap: 15px;
+        gap: 13px;
     }
 
     .destination-back-button {
-        padding: 14px 16px;
+        min-height: 44px;
+        padding: 0 15px;
         font-size: 9px;
     }
 
     .hero-country {
         font-size: 8px;
-        letter-spacing: 2px;
+        letter-spacing: 1.5px;
     }
 
     .hero-side-text {
@@ -735,104 +771,114 @@ a {
 
     .hero-scroll-indicator {
         right: 7%;
-        bottom: 24px;
+        bottom: 23px;
         font-size: 8px;
     }
 
+    /* OVERVIEW */
+
     .destination-overview {
-        padding: 70px 7%;
+        padding: 65px 7%;
     }
 
     .overview-top {
         align-items: flex-start;
-        margin-bottom: 27px;
+        gap: 15px;
+        margin-bottom: 25px;
     }
 
     .overview-decoration {
-        width: 55px;
-        height: 55px;
+        width: 48px;
+        height: 48px;
     }
 
     .overview-decoration::before {
-        height: 25px;
+        height: 22px;
     }
 
     .overview-decoration::after {
-        width: 25px;
+        width: 22px;
     }
 
     .destination-section-heading h2 {
-        font-size: 38px;
+        font-size: 36px;
     }
 
     .destination-section-heading p {
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .destination-description {
-        margin-bottom: 38px;
+        margin-bottom: 32px;
         font-size: 14px;
-        line-height: 1.9;
+        line-height: 1.85;
     }
+
+    /* FACTS */
 
     .destination-facts {
         grid-template-columns: 1fr;
-        gap: 14px;
+        gap: 13px;
     }
 
     .destination-fact {
-        min-height: 125px;
-        padding: 24px;
+        min-height: 120px;
+        padding: 22px;
         gap: 15px;
     }
 
     .destination-fact strong {
-        font-size: 22px;
+        font-size: 21px;
     }
 
+    /* ATTRACTIONS */
+
     .destination-attractions {
-        padding: 70px 6%;
+        padding: 65px 6%;
     }
 
     .attractions-heading {
         align-items: flex-start;
         flex-direction: column;
-        gap: 15px;
-        margin-bottom: 32px;
+        gap: 13px;
+        margin-bottom: 28px;
     }
 
     .attractions-count {
-        padding-bottom: 0;
+        padding: 0;
+        font-size: 13px;
     }
 
     .attractions-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 13px;
     }
 
     .attraction-card {
-        min-height: 205px;
-        padding: 28px;
+        min-height: 185px;
+        padding: 25px;
     }
 
     .attraction-number {
-        margin-bottom: 22px;
+        margin-bottom: 19px;
     }
 
     .attraction-content h3 {
-        font-size: 23px;
+        font-size: 22px;
     }
 
     .attraction-content p {
         font-size: 13px;
     }
 
+    /* FOOTER */
+
     .destination-footer {
-        padding: 28px 6%;
+        padding: 27px 6%;
     }
 
     .destination-footer-inner {
-        gap: 20px;
+        gap: 18px;
     }
 
     .footer-top,
@@ -843,11 +889,37 @@ a {
     }
 
     .footer-bottom {
-        padding-top: 20px;
+        padding-top: 18px;
     }
 
     .footer-message {
         line-height: 1.8;
+        font-size: 8px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .site-logo {
+        font-size: 19px;
+    }
+
+    .site-nav a {
+        font-size: 9px;
+    }
+
+    .destination-hero h1 {
+        font-size: 53px;
+    }
+
+    .destination-section-heading h2 {
+        font-size: 32px;
+    }
+
+    .overview-decoration {
+        display: none;
     }
 }
 
