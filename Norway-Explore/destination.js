@@ -1,7 +1,7 @@
 
 const destinationData = {
     oslo: {
-        image: "assets/images/Norway/oslo-destination.jpg",
+        image: "../assets/images/Norway/oslo-destination.jpg",
         name: { en: "Oslo", no: "Oslo" },
         subtitle: { en: "The Capital of Norway", no: "Norges hovedstad" },
         region: { en: "Eastern Norway", no: "Østlandet" },
@@ -22,7 +22,7 @@ const destinationData = {
     },
 
     bergen: {
-        image: "assets/images/Norway/bergen-destination.jpg",
+        image: "../assets/images/Norway/bergen-destination.jpg",
         name: { en: "Bergen", no: "Bergen" },
         subtitle: { en: "The Gateway to the Fjords", no: "Porten til fjordene" },
         region: { en: "Western Norway", no: "Vestlandet" },
@@ -43,7 +43,7 @@ const destinationData = {
     },
 
     tromso: {
-        image: "assets/images/Norway/tromso-destination.jpg",
+        image: "../assets/images/Norway/tromso-destination.jpg",
         name: { en: "Tromsø", no: "Tromsø" },
         subtitle: { en: "The Arctic Capital", no: "Nordens arktiske hovedstad" },
         region: { en: "Northern Norway", no: "Nord-Norge" },
@@ -64,7 +64,7 @@ const destinationData = {
     },
 
     stavanger: {
-        image: "assets/images/Norway/stavanger-destination.jpg",
+        image: "../assets/images/Norway/stavanger-destination.jpg",
         name: { en: "Stavanger", no: "Stavanger" },
         subtitle: { en: "Where City Meets the Sea", no: "Der byen møter havet" },
         region: { en: "Rogaland", no: "Rogaland" },
@@ -85,7 +85,7 @@ const destinationData = {
     },
 
     trondheim: {
-        image: "assets/images/Norway/trondheim-destination.jpg",
+        image: "../assets/images/Norway/trondheim-destination.jpg",
         name: { en: "Trondheim", no: "Trondheim" },
         subtitle: { en: "A City of History and Innovation", no: "En by med historie og innovasjon" },
         region: { en: "Trøndelag", no: "Trøndelag" },
@@ -106,7 +106,7 @@ const destinationData = {
     },
 
     alesund: {
-        image: "assets/images/Norway/alesund-destination.jpg",
+        image: "../assets/images/Norway/alesund-destination.jpg",
         name: { en: "Ålesund", no: "Ålesund" },
         subtitle: { en: "The Art Nouveau City", no: "Jugendstilbyen" },
         region: { en: "Møre og Romsdal", no: "Møre og Romsdal" },
@@ -127,7 +127,7 @@ const destinationData = {
     },
 
     kristiansand: {
-        image: "assets/images/Norway/kristiansand-destination.jpg",
+        image: "../assets/images/Norway/kristiansand-destination.jpg",
         name: { en: "Kristiansand", no: "Kristiansand" },
         subtitle: { en: "The Norwegian Summer City", no: "Norges sommerby" },
         region: { en: "Agder", no: "Agder" },
@@ -148,7 +148,7 @@ const destinationData = {
     },
 
     bodo: {
-        image: "assets/images/Norway/bodo-destination.jpg",
+        image: "../assets/images/Norway/bodo-destination.jpg",
         name: { en: "Bodø", no: "Bodø" },
         subtitle: { en: "The Gateway to the Arctic", no: "Porten til Arktis" },
         region: { en: "Nordland", no: "Nordland" },
@@ -169,7 +169,7 @@ const destinationData = {
     },
 
     lillehammer: {
-        image: "assets/images/Norway/lillehammer-destination.jpg",
+        image: "../assets/images/Norway/lillehammer-destination.jpg",
         name: { en: "Lillehammer", no: "Lillehammer" },
         subtitle: { en: "A Mountain Town with Olympic Spirit", no: "En fjellby med olympisk ånd" },
         region: { en: "Innlandet", no: "Innlandet" },
@@ -190,7 +190,7 @@ const destinationData = {
     },
 
     molde: {
-        image: "assets/images/Norway/molde-destination.jpg",
+        image: "../assets/images/Norway/molde-destination.jpg",
         name: { en: "Molde", no: "Molde" },
         subtitle: { en: "The City of Roses", no: "Rosenes by" },
         region: { en: "Møre og Romsdal", no: "Møre og Romsdal" },
@@ -211,7 +211,7 @@ const destinationData = {
     },
 
     fredrikstad: {
-        image: "assets/images/Norway/fredrikstad-destination.jpg",
+        image: "../assets/images/Norway/fredrikstad-destination.jpg",
         name: { en: "Fredrikstad", no: "Fredrikstad" },
         subtitle: { en: "A Historic Fortress Town", no: "En historisk festningsby" },
         region: { en: "Østfold", no: "Østfold" },
@@ -232,7 +232,7 @@ const destinationData = {
     },
 
     drammen: {
-        image: "assets/images/Norway/drammen-destination.jpg",
+        image: "../assets/images/Norway/drammen-destination.jpg",
         name: { en: "Drammen", no: "Drammen" },
         subtitle: { en: "A City by the River", no: "En by ved elven" },
         region: { en: "Buskerud", no: "Buskerud" },
@@ -255,38 +255,46 @@ const destinationData = {
 
 const destinationInterface = {
     en: {
-        back: "BACK TO CITIES",
+        back: "ALL CITIES",
         overview: "Discover the city",
-        overviewText: "A closer look at this destination",
+        overviewText: "Get to know this Norwegian destination.",
         region: "REGION",
         type: "EXPERIENCE",
         season: "BEST TIME TO VISIT",
         attractions: "Places to discover",
-        attractionsText: "Explore the highlights of this destination",
+        attractionsText: "Discover the places that make this city unique.",
         label: "NORWAY"
     },
     no: {
-        back: "TILBAKE TIL BYENE",
+        back: "ALLE BYER",
         overview: "Oppdag byen",
-        overviewText: "Bli bedre kjent med reisemålet",
+        overviewText: "Bli bedre kjent med dette norske reisemålet.",
         region: "REGION",
         type: "OPPLEVELSE",
         season: "BESTE REISETID",
         attractions: "Steder å oppdage",
-        attractionsText: "Utforsk høydepunktene på reisemålet",
+        attractionsText: "Oppdag stedene som gjør denne byen unik.",
         label: "NORGE"
     }
 };
 
 function getNorwayLanguage() {
-    const savedLanguage = localStorage.getItem("norwayLanguage");
-    return savedLanguage === "no" ? "no" : "en";
+    try {
+        return localStorage.getItem("norwayLanguage") === "no" ? "no" : "en";
+    } catch (error) {
+        return "en";
+    }
 }
 
 function setNorwayLanguage(language) {
     if (language !== "en" && language !== "no") return;
 
-    localStorage.setItem("norwayLanguage", language);
+    try {
+        localStorage.setItem("norwayLanguage", language);
+    } catch (error) {
+        console.warn("Language preference could not be saved.");
+    }
+
     renderDestination();
 }
 
@@ -321,41 +329,22 @@ function renderDestination() {
 
     name.textContent = getText(city.name, language);
 
-    if (subtitle) {
-        subtitle.textContent = getText(city.subtitle, language);
-    }
+    if (subtitle) subtitle.textContent = getText(city.subtitle, language);
+    if (description) description.textContent = getText(city.description, language);
+    if (region) region.textContent = getText(city.region, language);
+    if (type) type.textContent = getText(city.type, language);
+    if (season) season.textContent = getText(city.season, language);
 
-    if (description) {
-        description.textContent = getText(city.description, language);
-    }
-
-    if (region) {
-        region.textContent = getText(city.region, language);
-    }
-
-    if (type) {
-        type.textContent = getText(city.type, language);
-    }
-
-    if (season) {
-        season.textContent = getText(city.season, language);
-    }
-
-    // CITY HERO IMAGE
+    // HERO IMAGE
     if (hero) {
-        if (city.image) {
-            hero.style.backgroundImage =
-                `linear-gradient(rgba(5, 15, 27, 0.30), rgba(5, 15, 27, 0.65)), url("${city.image}")`;
-        } else {
-            hero.style.backgroundImage = "none";
-        }
+        hero.style.backgroundImage = `url("${city.image}")`;
     }
 
     // BACK BUTTON
     const backButton = document.querySelector(".destination-back-button");
 
     if (backButton) {
-        backButton.textContent = `← ${ui.back}`;
+        backButton.innerHTML = `<span aria-hidden="true">←</span><span>${ui.back}</span>`;
         backButton.href = "cities.html";
     }
 
@@ -363,7 +352,7 @@ function renderDestination() {
     const label = document.querySelector(".destination-label");
 
     if (label) {
-        label.textContent = `${ui.label} · TRAVEL GUIDE`;
+        label.textContent = ui.label;
     }
 
     // SECTION HEADINGS
@@ -385,14 +374,12 @@ function renderDestination() {
         if (paragraph) paragraph.textContent = ui.attractionsText;
     }
 
-    // FACT LABELS
-    const factLabels = document.querySelectorAll(".destination-fact span");
+    // FACT LABELS: update only the actual labels
+    const factLabels = document.querySelectorAll(".destination-fact .fact-label");
 
-    if (factLabels.length >= 3) {
-        factLabels[0].textContent = ui.region;
-        factLabels[1].textContent = ui.type;
-        factLabels[2].textContent = ui.season;
-    }
+    if (factLabels[0]) factLabels[0].textContent = ui.region;
+    if (factLabels[1]) factLabels[1].textContent = ui.type;
+    if (factLabels[2]) factLabels[2].textContent = ui.season;
 
     // ATTRACTIONS
     attractionsContainer.innerHTML = city.attractions.map((attraction, index) => `
@@ -400,7 +387,6 @@ function renderDestination() {
             <span class="attraction-number">
                 ${String(index + 1).padStart(2, "0")}
             </span>
-
             <div class="attraction-content">
                 <h3>${getText(attraction.name, language)}</h3>
                 <p>${getText(attraction.description, language)}</p>
@@ -413,8 +399,7 @@ function renderDestination() {
 
     if (languageSwitcher) {
         languageSwitcher.value = language;
-
-        languageSwitcher.onchange = (event) => {
+        languageSwitcher.onchange = event => {
             setNorwayLanguage(event.target.value);
         };
     }
@@ -422,13 +407,13 @@ function renderDestination() {
     // NAVIGATION
     const navLinks = document.querySelectorAll(".site-nav a");
 
+    const navLabels = language === "no"
+        ? ["Hjem", "Byer", "Utforsk"]
+        : ["Home", "Cities", "Explore"];
+
     navLinks.forEach((link, index) => {
-        if (index === 0) {
-            link.textContent = language === "no" ? "Hjem" : "Home";
-        } else if (index === 1) {
-            link.textContent = language === "no" ? "Destinasjoner" : "Destinations";
-        } else if (index === 2) {
-            link.textContent = language === "no" ? "Oppdag" : "Discover";
+        if (navLabels[index]) {
+            link.textContent = navLabels[index];
         }
     });
 }
