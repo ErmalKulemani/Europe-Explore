@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Norway Explore | Discover Norway</title>
+
+    <meta name="description"
+          content="Discover the cities of Norway through Norway Explore.">
+
+    <link rel="icon" href="../favicon.png">
+    <link rel="stylesheet" href="destination.css">
+
+    <script src="destination.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="../index.html" class="site-logo">
+            NORWAY<span>EXPLORE</span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="../index.html" data-i18n="home">Home</a>
+            <a href="cities.html" data-i18n="cities">Cities</a>
+            <a href="norway.html" data-i18n="explore">Explore</a>
+        </nav>
+
+        <div class="header-language">
+            <button id="languageSwitcher" type="button">
+                EN
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="destination-hero" id="destinationHero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-location">
+                    <span class="location-line"></span>
+                    <span id="heroCountry">NORWAY</span>
+                </div>
+
+                <div class="hero-title-wrapper">
+
+                    <p class="hero-eyebrow" id="destinationRegion">
+                        NORWAY
+                    </p>
+
+                    <h1 id="destinationName">
+                        Oslo
+                    </h1>
+
+                    <p id="destinationSubtitle" class="hero-subtitle">
+                        The Capital of Norway
+                    </p>
+
+                </div>
+
+                <div class="hero-bottom">
+
+                    <span class="hero-edition">
+                        NORWAY EXPLORE
+                    </span>
+
+                    <span class="hero-scroll" data-i18n="scroll">
+                        SCROLL TO DISCOVER
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CITY OVERVIEW -->
+        <section class="city-overview" id="overview">
+
+            <div class="section-topline">
+                <span>01 / THE CITY</span>
+                <span data-i18n="introduction">INTRODUCTION</span>
+            </div>
+
+            <div class="overview-layout">
+
+                <div class="overview-heading">
+
+                    <p class="section-kicker" data-i18n="discover">
+                        DISCOVER
+                    </p>
+
+                    <h2 data-i18n="discoverCity">
+                        Discover the city
+                    </h2>
+
+                </div>
+
+                <div class="overview-content">
+
+                    <p
+                        id="destinationDescription"
+                        class="city-description">
+                    </p>
+
+                    <div class="city-information">
+
+                        <div class="information-item">
+                            <span class="information-number">01</span>
+
+                            <div>
+                                <span class="information-label"
+                                      data-i18n="region">
+                                    REGION
+                                </span>
+
+                                <p id="destinationFactRegion"></p>
+                            </div>
+                        </div>
+
+                        <div class="information-item">
+                            <span class="information-number">02</span>
+
+                            <div>
+                                <span class="information-label"
+                                      data-i18n="experience">
+                                    EXPERIENCE
+                                </span>
+
+                                <p id="destinationType"></p>
+                            </div>
+                        </div>
+
+                        <div class="information-item">
+                            <span class="information-number">03</span>
+
+                            <div>
+                                <span class="information-label"
+                                      data-i18n="bestTime">
+                                    BEST TIME TO VISIT
+                                </span>
+
+                                <p id="destinationSeason"></p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CITY HIGHLIGHTS -->
+        <section class="city-highlights" id="highlights">
+
+            <div class="section-topline">
+                <span>02 / EXPLORE</span>
+                <span data-i18n="cityHighlights">
+                    CITY HIGHLIGHTS
+                </span>
+            </div>
+
+            <div class="highlights-heading">
+
+                <div>
+                    <p class="section-kicker" data-i18n="places">
+                        PLACES
+                    </p>
+
+                    <h2 data-i18n="placesToDiscover">
+                        Places to discover
+                    </h2>
+                </div>
+
+                <p class="highlights-intro"
+                   data-i18n="highlightsDescription">
+                    Discover the places that make this city unique.
+                </p>
+
+            </div>
+
+            <div class="highlights-list" id="attractionsContainer">
+
+                <!-- Le sei attrazioni saranno inserite dal JavaScript -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <a href="../index.html" class="footer-logo">
+                NORWAY EXPLORE
+            </a>
+
+            <span class="footer-caption">
+                BEYOND THE ORDINARY
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
