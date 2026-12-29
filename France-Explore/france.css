@@ -1,20 +1,19 @@
 
+/* ==========================================
+   FRANCE EXPLORE
+   FRENCH ELEGANCE
+========================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
 
-/* =========================================
-   FRANCE EXPLORE
-   FRENCH EDITORIAL IDENTITY
-========================================= */
-
 :root {
-    --blue: #18345b;
-    --blue-dark: #10233e;
-    --red: #bd293d;
-    --ivory: #f3efe6;
-    --paper: #e9e3d7;
-    --gold: #b89a65;
+    --navy: #091525;
+    --navy-light: #14263d;
+    --blue: #193d70;
+    --red: #c62840;
+    --ivory: #f5f0e7;
+    --gold: #c5a56b;
     --white: #ffffff;
-    --text: #26344a;
 }
 
 * {
@@ -27,827 +26,597 @@ html,
 body {
     width: 100%;
     height: 100%;
+    overflow: hidden;
 }
 
 body {
-    overflow: hidden;
-    background: var(--ivory);
-    color: var(--text);
+    background: var(--navy);
+    color: var(--white);
     font-family: 'DM Sans', sans-serif;
 }
 
-/* =========================================
-   NAVIGATION
-========================================= */
+/* ==========================================
+   HEADER
+========================================== */
 
 .navbar {
-    height: 88px;
+    height: 106px;
     width: 100%;
-    padding: 0 6%;
-
+    padding: 0 5.2%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     position: relative;
     z-index: 10;
-
-    background: var(--ivory);
-    border-bottom: 1px solid rgba(24, 52, 91, 0.15);
+    background: rgba(8, 20, 36, 0.97);
+    border-bottom: 2px solid var(--red);
 }
 
-.logo {
+.brand {
     display: flex;
     align-items: center;
-    gap: 13px;
-
-    color: var(--blue);
+    gap: 15px;
     text-decoration: none;
+    color: var(--ivory);
 }
 
-.logo-mark {
-    width: 43px;
-    height: 43px;
-
+.brand-symbol {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 25px;
+    height: 29px;
+    overflow: hidden;
+    transform: skewY(-12deg);
+}
 
-    background: var(--blue);
-    color: var(--ivory);
+.brand-symbol span {
+    flex: 1;
+}
 
+.brand-symbol span:nth-child(1) {
+    background: #193d70;
+}
+
+.brand-symbol span:nth-child(2) {
+    background: var(--ivory);
+}
+
+.brand-symbol span:nth-child(3) {
+    background: var(--red);
+}
+
+.brand-name {
     font-family: 'Playfair Display', serif;
     font-size: 27px;
     font-weight: 700;
-
-    border-radius: 50%;
+    letter-spacing: 1.5px;
 }
 
-.logo-name {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-
-    font-size: 19px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
-.logo-name span {
-    color: var(--red);
+.brand-name strong {
+    color: #d33b50;
+    font-weight: 700;
 }
 
 .nav-right {
     display: flex;
     align-items: center;
-    gap: 29px;
+    gap: 34px;
 }
 
-.back-link {
-    color: var(--blue);
+.home-link {
+    color: var(--ivory);
     text-decoration: none;
-
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
     transition: color 0.3s ease;
 }
 
-.back-link:hover {
-    color: var(--red);
+.home-link:hover {
+    color: var(--gold);
 }
 
-.nav-divider {
-    width: 1px;
-    height: 23px;
-    background: rgba(24, 52, 91, 0.25);
+.back-arrow {
+    font-size: 23px;
+    font-weight: 400;
 }
-
-/* LANGUAGE */
 
 .language-switch {
     display: flex;
     align-items: center;
-    gap: 8px;
-}
-
-.language-switch button {
-    border: none;
-    background: transparent;
-
-    padding: 7px 9px;
-
-    color: var(--blue);
-
-    font-family: inherit;
+    gap: 9px;
+    border: 1px solid rgba(245, 240, 231, 0.35);
+    border-radius: 30px;
+    padding: 12px 15px;
     font-size: 11px;
     font-weight: 700;
-
-    cursor: pointer;
+    color: rgba(245, 240, 231, 0.55);
 }
 
-.language-switch button.active {
+.language-active {
     color: var(--white);
-    background: var(--blue);
 }
 
-.language-switch span {
-    height: 13px;
+.language-divider {
+    height: 14px;
     width: 1px;
-    background: rgba(24, 52, 91, 0.3);
+    background: rgba(245, 240, 231, 0.35);
 }
 
-/* NAV BUTTON */
+.nav-explore {
+    min-width: 174px;
+    height: 58px;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: var(--red);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
 
-.nav-button {
-    height: 43px;
+.nav-explore:hover {
+    background: #a91e34;
+    transform: translateY(-2px);
+}
 
+.nav-explore span {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    height: calc(100vh - 106px);
+    min-height: 480px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Background image */
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+    background-image: url('../assets/images/France/france-hero.jpg');
+    background-size: cover;
+    background-position: center 48%;
+    transform: scale(1.015);
+    animation: heroReveal 1.3s ease-out both;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 15, 29, 0.94) 0%,
+            rgba(7, 20, 37, 0.83) 31%,
+            rgba(8, 22, 39, 0.48) 56%,
+            rgba(8, 20, 35, 0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5, 14, 26, 0.42),
+            transparent 45%
+        );
+}
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.hero-content {
+    width: min(760px, 58%);
+    margin-left: 7.1%;
+    margin-top: -5px;
+    position: relative;
+    z-index: 2;
+    animation: contentReveal 1s ease-out both;
+}
+
+.welcome-line {
     display: flex;
     align-items: center;
     gap: 17px;
-
-    padding: 0 19px;
-
-    background: transparent;
-    border: 1px solid var(--blue);
-
-    color: var(--blue);
-    text-decoration: none;
-
-    font-size: 10px;
+    margin-bottom: 35px;
+    color: #e8dfd0;
+    font-size: 13px;
     font-weight: 800;
-    letter-spacing: 1px;
-
-    transition: all 0.3s ease;
+    letter-spacing: 4px;
 }
 
-.nav-button span {
-    color: var(--red);
-    font-size: 18px;
-}
-
-.nav-button:hover {
-    background: var(--blue);
-    color: var(--ivory);
-}
-
-.nav-button:hover span {
-    color: var(--ivory);
-}
-
-/* =========================================
-   MAIN HERO
-========================================= */
-
-.hero {
-    position: relative;
-
-    width: 100%;
-    height: calc(100vh - 88px);
-
-    display: grid;
-    grid-template-columns: 47% 53%;
-
-    overflow: hidden;
-}
-
-/* =========================================
-   LEFT CONTENT
-========================================= */
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-
-    padding: 35px 7% 35px 13%;
-
-    background: linear-gradient(
-        135deg,
-        #f3efe6 0%,
-        #f3efe6 75%,
-        #eee8dc 100%
-    );
-
-    animation: contentEnter 0.9s ease both;
-}
-
-.hero-kicker {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-
-    margin-bottom: 38px;
-
-    color: var(--blue);
-
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 3px;
-}
-
-.tricolor-line {
-    width: 42px;
+.welcome-flag {
+    width: 35px;
     height: 4px;
-
-    background: linear-gradient(
-        90deg,
-        #244b85 0%,
-        #244b85 33.33%,
-        #f9f7f0 33.33%,
-        #f9f7f0 66.66%,
-        #bd293d 66.66%,
-        #bd293d 100%
-    );
+    display: flex;
 }
 
-/* TITLE */
+.welcome-flag i {
+    flex: 1;
+    display: block;
+}
+
+.welcome-flag i:nth-child(1) {
+    background: #244b82;
+}
+
+.welcome-flag i:nth-child(2) {
+    background: #ffffff;
+}
+
+.welcome-flag i:nth-child(3) {
+    background: #d52b45;
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.title-wrapper {
+    margin-bottom: 22px;
+}
 
 .edition-label {
     display: block;
-    margin-bottom: 12px;
-
+    margin-bottom: 10px;
     color: var(--gold);
-
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-}
-
-.hero-heading h1 {
-    white-space: nowrap;
-
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(70px, 8vw, 125px);
-    line-height: 0.95;
-
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: -5px;
+    letter-spacing: 5px;
 }
 
-.title-blue {
-    color: #244b85;
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(76px, 8.3vw, 132px);
+    line-height: 0.98;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--ivory);
+    text-shadow: 0 5px 35px rgba(0,0,0,0.18);
 }
 
-.title-white {
-    color: #d3c8b7;
+.france-f {
+    color: #37639a;
 }
 
-.title-red {
-    color: var(--red);
+.title-decoration {
+    display: flex;
+    width: 115px;
+    height: 4px;
+    margin-top: 20px;
 }
 
-.heading-line {
-    width: 76px;
-    height: 2px;
+.title-decoration span {
+    flex: 1;
+}
 
-    margin-top: 23px;
+.title-decoration span:nth-child(1) {
+    background: #244b82;
+}
 
+.title-decoration span:nth-child(2) {
+    background: var(--ivory);
+}
+
+.title-decoration span:nth-child(3) {
     background: var(--red);
 }
 
-/* SUBTITLE */
+/* ==========================================
+   DESCRIPTION
+========================================== */
 
-.hero-heading h2 {
-    margin-top: 23px;
-
-    color: var(--blue);
-
+.hero-content h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(27px, 3vw, 43px);
+    font-size: clamp(25px, 2.3vw, 37px);
+    line-height: 1.3;
     font-weight: 500;
-    line-height: 1.2;
+    color: var(--ivory);
+    margin-bottom: 19px;
 }
 
-/* DESCRIPTION */
-
 .hero-description {
-    max-width: 410px;
-    margin-top: 24px;
-
-    color: #586171;
-
-    font-size: 13px;
+    max-width: 610px;
+    color: rgba(255,255,255,0.84);
+    font-size: 16px;
     line-height: 1.9;
     font-weight: 500;
 }
 
-/* =========================================
-   ACTION BUTTONS
-========================================= */
+/* ==========================================
+   EXPLORE BUTTON
+========================================== */
 
-.hero-actions {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 22px;
-
-    margin-top: 32px;
-}
-
-/* PRIMARY BUTTON */
-
-.primary-button {
-    min-width: 220px;
-    height: 56px;
-
+.hero-button {
+    margin-top: 34px;
+    width: 238px;
+    height: 65px;
+    padding: 0 25px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 28px;
-
-    padding: 0 21px;
-
-    background: var(--blue);
-    color: var(--ivory);
-
-    border: none;
-    border-left: 5px solid var(--red);
-
     text-decoration: none;
-
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-
-    transition: all 0.3s ease;
-}
-
-.primary-button span {
-    color: var(--ivory);
-    font-size: 20px;
-}
-
-.primary-button:hover {
-    background: var(--red);
-    border-left-color: var(--blue);
-    padding-left: 27px;
-}
-
-/* SECONDARY LINK */
-
-.secondary-link {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-
-    color: var(--blue);
-    text-decoration: none;
-
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-
-    border-bottom: 1px solid rgba(24, 52, 91, 0.3);
-    padding-bottom: 7px;
-
-    transition: color 0.3s ease;
-}
-
-.secondary-link span {
-    color: var(--red);
-    font-size: 17px;
-}
-
-.secondary-link:hover {
-    color: var(--red);
-}
-
-/* =========================================
-   BOTTOM INFORMATION
-========================================= */
-
-.hero-bottom-info {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-
-    margin-top: 42px;
-
-    color: #7a7c80;
-
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-}
-
-.info-separator {
-    color: var(--red);
-    font-size: 15px;
-}
-
-/* =========================================
-   RIGHT VISUAL
-========================================= */
-
-.hero-visual {
-    position: relative;
-
-    height: 100%;
-    padding: 25px 6% 25px 0;
-
-    display: flex;
-    align-items: center;
-
-    background: var(--ivory);
-}
-
-.image-frame {
-    position: relative;
-
-    width: 100%;
-    height: 91%;
-
-    overflow: hidden;
-
-    background: var(--blue-dark);
-}
-
-.image-frame img {
-    width: 100%;
-    height: 100%;
-
-    display: block;
-
-    object-fit: cover;
-    object-position: center;
-
-    transition: transform 1.2s ease;
-}
-
-.image-frame:hover img {
-    transform: scale(1.035);
-}
-
-.image-shade {
-    position: absolute;
-    inset: 0;
-
-    background: linear-gradient(
-        0deg,
-        rgba(10, 23, 42, 0.8) 0%,
-        rgba(10, 23, 42, 0.12) 48%,
-        transparent 75%
-    );
-}
-
-/* IMAGE CAPTION */
-
-.image-caption {
-    position: absolute;
-    left: 7%;
-    bottom: 8%;
-
     color: var(--white);
-}
-
-.image-caption span {
-    display: block;
-    margin-bottom: 10px;
-
-    color: #e7cda2;
-
-    font-size: 9px;
+    background: var(--red);
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 3px;
+    font-size: 13px;
     font-weight: 800;
-    letter-spacing: 3px;
-}
-
-.image-caption h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(40px, 5vw, 68px);
-    font-weight: 500;
-    line-height: 1;
-}
-
-.image-caption p {
-    margin-top: 12px;
-
-    color: rgba(255,255,255,0.85);
-
-    font-size: 12px;
-    letter-spacing: 0.3px;
-}
-
-.image-corner {
-    position: absolute;
-    top: 22px;
-    right: 22px;
-
-    padding: 9px 13px;
-
-    background: rgba(16, 35, 62, 0.75);
-    color: var(--ivory);
-
-    font-size: 9px;
-    font-weight: 700;
     letter-spacing: 1.5px;
-
-    border: 1px solid rgba(255,255,255,0.3);
+    transition: background 0.3s ease, transform 0.3s ease;
 }
 
-/* =========================================
-   VISUAL DECORATION
-========================================= */
+.hero-button:hover {
+    background: #a91e34;
+    transform: translateY(-3px);
+}
 
-.visual-decoration {
-    position: absolute;
-    right: 2%;
-    bottom: 7%;
+.button-arrow {
+    font-size: 25px;
+    font-weight: 400;
+    transition: transform 0.3s ease;
+}
 
+.hero-button:hover .button-arrow {
+    transform: translateX(5px);
+}
+
+/* ==========================================
+   LOCATION DETAILS
+========================================== */
+
+.hero-location {
     display: flex;
     align-items: center;
-    gap: 9px;
-
-    color: var(--blue);
-
-    font-family: 'Playfair Display', serif;
-    font-size: 14px;
-}
-
-.visual-decoration div {
-    width: 38px;
-    height: 3px;
-
-    background: linear-gradient(
-        90deg,
-        #244b85 0%,
-        #244b85 33.33%,
-        #f9f7f0 33.33%,
-        #f9f7f0 66.66%,
-        #bd293d 66.66%,
-        #bd293d 100%
-    );
-}
-
-/* =========================================
-   SIDE LABEL
-========================================= */
-
-.side-label {
-    position: absolute;
-    top: 50%;
-    right: 1.2%;
-
-    transform: translateY(-50%) rotate(90deg);
-    transform-origin: center;
-
-    color: var(--blue);
-
-    font-size: 8px;
-    font-weight: 800;
+    gap: 17px;
+    margin-top: 48px;
+    color: rgba(255,255,255,0.72);
+    font-size: 10px;
+    font-weight: 700;
     letter-spacing: 2px;
-
-    z-index: 5;
 }
 
-/* =========================================
-   ANIMATION
-========================================= */
+.location-separator {
+    width: 24px;
+    height: 1px;
+    background: var(--gold);
+}
 
-@keyframes contentEnter {
+/* ==========================================
+   SIGNATURE
+========================================== */
+
+.hero-signature {
+    position: absolute;
+    right: 5.2%;
+    bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(255,255,255,0.75);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+.signature-line {
+    height: 1px;
+    width: 38px;
+    background: var(--gold);
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes heroReveal {
     from {
         opacity: 0;
-        transform: translateX(-22px);
+        transform: scale(1.06);
     }
 
     to {
         opacity: 1;
-        transform: translateX(0);
+        transform: scale(1.015);
     }
 }
 
-/* =========================================
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
    RESPONSIVE
-========================================= */
+========================================== */
 
 @media (max-width: 1050px) {
 
     .navbar {
-        padding: 0 4%;
+        padding: 0 3.5%;
     }
 
     .nav-right {
-        gap: 17px;
+        gap: 18px;
     }
 
-    .hero {
-        grid-template-columns: 50% 50%;
-    }
-
-    .hero-content {
-        padding-left: 8%;
-        padding-right: 5%;
-    }
-
-    .hero-heading h1 {
-        font-size: clamp(65px, 8vw, 95px);
-    }
-
-    .hero-visual {
-        padding-right: 5%;
-    }
-
-    .side-label {
-        display: none;
-    }
-}
-
-@media (max-width: 700px) {
-
-    body {
-        overflow: hidden;
-    }
-
-    .navbar {
-        height: 72px;
-        padding: 0 18px;
-    }
-
-    .logo {
-        gap: 8px;
-    }
-
-    .logo-mark {
-        width: 35px;
-        height: 35px;
+    .brand-name {
         font-size: 22px;
     }
 
-    .logo-name {
-        font-size: 14px;
-        gap: 5px;
+    .hero-content {
+        margin-left: 5%;
+        width: 68%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(75px, 10vw, 110px);
+    }
+}
+
+@media (max-width: 760px) {
+
+    html,
+    body {
+        overflow: auto;
+    }
+
+    .navbar {
+        height: 78px;
+        padding: 0 20px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-symbol {
+        width: 20px;
+        height: 23px;
     }
 
     .nav-right {
         gap: 10px;
     }
 
-    .back-link,
-    .nav-divider {
+    .home-link,
+    .language-switch {
         display: none;
     }
 
-    .language-switch button {
-        padding: 6px;
-        font-size: 9px;
-    }
-
-    .nav-button {
-        height: 37px;
-        padding: 0 9px;
-        gap: 7px;
-        font-size: 8px;
+    .nav-explore {
+        min-width: auto;
+        height: 43px;
+        padding: 0 14px;
+        font-size: 10px;
+        gap: 8px;
     }
 
     .hero {
-        height: calc(100vh - 72px);
-        display: flex;
-        flex-direction: column;
+        min-height: calc(100svh - 78px);
+        height: auto;
+        padding: 65px 0 75px;
+        align-items: center;
+    }
+
+    .hero-background {
+        background-position: 60% center;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(5, 15, 29, 0.91),
+                rgba(5, 15, 29, 0.57)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(5, 15, 29, 0.6),
+                transparent
+            );
     }
 
     .hero-content {
-        position: relative;
-        z-index: 2;
-
-        width: 100%;
-        height: 56%;
-
-        padding: 20px 7%;
-
-        justify-content: center;
-
-        background: var(--ivory);
+        width: 88%;
+        margin: 0 auto;
     }
 
-    .hero-kicker {
-        margin-bottom: 15px;
-        font-size: 8px;
-        letter-spacing: 2px;
+    .welcome-line {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        margin-bottom: 27px;
     }
 
-    .hero-heading h1 {
-        font-size: clamp(62px, 16vw, 95px);
-        letter-spacing: -3px;
+    .hero-content h1 {
+        font-size: clamp(65px, 17vw, 100px);
     }
 
     .edition-label {
-        font-size: 8px;
-        margin-bottom: 8px;
+        font-size: 9px;
+        letter-spacing: 3px;
     }
 
-    .heading-line {
-        margin-top: 13px;
-        width: 55px;
-    }
-
-    .hero-heading h2 {
-        margin-top: 12px;
-        font-size: clamp(23px, 6vw, 31px);
+    .hero-content h2 {
+        font-size: 25px;
     }
 
     .hero-description {
-        margin-top: 12px;
-        font-size: 11px;
-        line-height: 1.6;
+        font-size: 14px;
+        line-height: 1.8;
     }
 
-    .hero-actions {
-        flex-direction: row;
-        align-items: center;
+    .hero-button {
+        width: 210px;
+        height: 58px;
+        margin-top: 27px;
+    }
+
+    .hero-location {
         flex-wrap: wrap;
-        gap: 15px;
-        margin-top: 17px;
-    }
-
-    .primary-button {
-        min-width: 155px;
-        height: 43px;
-        padding: 0 12px;
         gap: 10px;
         font-size: 9px;
+        margin-top: 35px;
     }
 
-    .secondary-link {
-        font-size: 8px;
-        gap: 6px;
-    }
-
-    .hero-bottom-info {
-        display: none;
-    }
-
-    .hero-visual {
-        width: 100%;
-        height: 44%;
-        padding: 0;
-    }
-
-    .image-frame {
-        height: 100%;
-        width: 100%;
-    }
-
-    .image-caption {
-        bottom: 8%;
-        left: 7%;
-    }
-
-    .image-caption h3 {
-        font-size: 39px;
-    }
-
-    .image-caption p {
-        font-size: 10px;
-    }
-
-    .image-corner,
-    .visual-decoration {
-        display: none;
+    .hero-signature {
+        right: 6%;
+        bottom: 20px;
+        font-size: 9px;
     }
 }
 
-@media (max-height: 650px) and (min-width: 701px) {
+@media (max-height: 650px) and (min-width: 761px) {
 
     .navbar {
-        height: 70px;
+        height: 82px;
     }
 
     .hero {
-        height: calc(100vh - 70px);
+        height: calc(100vh - 82px);
     }
 
     .hero-content {
-        padding-top: 15px;
-        padding-bottom: 15px;
+        transform: scale(0.86);
+        transform-origin: left center;
     }
 
-    .hero-kicker {
-        margin-bottom: 17px;
+    .welcome-line {
+        margin-bottom: 20px;
     }
 
-    .hero-heading h1 {
-        font-size: 75px;
-    }
-
-    .hero-heading h2 {
-        margin-top: 12px;
-        font-size: 28px;
-    }
-
-    .hero-description {
-        margin-top: 13px;
-    }
-
-    .hero-actions {
-        margin-top: 17px;
-        gap: 13px;
-    }
-
-    .hero-bottom-info {
-        margin-top: 20px;
+    .hero-location {
+        margin-top: 25px;
     }
 }
