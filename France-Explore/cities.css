@@ -1,0 +1,839 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   FRANCE EXPLORE
+   FRENCH LUXURY EDITORIAL
+========================================= */
+
+:root {
+    --background: #080d17;
+    --surface: #101927;
+    --white: #f7f5f0;
+    --muted: #a4a9b1;
+
+    --blue: #244b80;
+    --blue-light: #759ac4;
+    --red: #b82038;
+
+    --font-main: 'DM Sans', sans-serif;
+    --font-display: 'Playfair Display', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: var(--font-main);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.main-header {
+    height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.brand {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.brand span {
+    color: var(--blue-light);
+    margin-left: 5px;
+}
+
+.navigation {
+    display: flex;
+    gap: 42px;
+}
+
+.navigation a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.65);
+    transition: color .3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: white;
+}
+
+.navigation a.active::after {
+    content: "";
+    display: block;
+    width: 18px;
+    height: 1px;
+    background: var(--red);
+    margin-top: 7px;
+}
+
+.header-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.75);
+}
+
+.flag-blue,
+.flag-white,
+.flag-red {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.flag-blue {
+    background: #244b80;
+}
+
+.flag-white {
+    background: #ffffff;
+}
+
+.flag-red {
+    background: #b82038;
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    position: relative;
+    min-height: 760px;
+    height: 100svh;
+    max-height: 1000px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+    background: #111a26;
+}
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        url("../assets/images/France/Francepanorama.jpg");
+
+    background-size: cover;
+    background-position: center 48%;
+
+    transform: scale(1.02);
+    animation: heroReveal 2s ease-out forwards;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5,10,19,0.88) 0%,
+            rgba(5,10,19,0.62) 42%,
+            rgba(5,10,19,0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5,10,19,0.72) 0%,
+            transparent 40%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 86%;
+    max-width: 1300px;
+    margin: 65px auto 0;
+
+    animation: contentReveal 1.2s ease both;
+}
+
+.hero-eyebrow {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #d3d9e2;
+    margin-bottom: 30px;
+}
+
+.hero-content h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(75px, 11vw, 155px);
+    line-height: 0.94;
+    letter-spacing: -5px;
+}
+
+.hero-content h1 span {
+    font-style: italic;
+    color: #d9e2ed;
+}
+
+.hero-description {
+    max-width: 450px;
+    margin-top: 32px;
+
+    color: rgba(255,255,255,0.76);
+    font-size: 14px;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+.discover-button {
+    margin-top: 38px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 17px 22px;
+
+    border: 1px solid rgba(255,255,255,0.55);
+    background: rgba(255,255,255,0.04);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    transition:
+        background .35s ease,
+        border-color .35s ease,
+        transform .35s ease;
+}
+
+.discover-button:hover {
+    background: rgba(36,75,128,0.7);
+    border-color: white;
+    transform: translateY(-3px);
+}
+
+.button-arrow {
+    font-size: 17px;
+}
+
+.hero-bottom {
+    position: absolute;
+    z-index: 2;
+
+    bottom: 38px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: rgba(255,255,255,0.72);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-line {
+    height: 1px;
+    width: 70px;
+    background: rgba(255,255,255,0.45);
+}
+
+.hero-index {
+    position: absolute;
+    z-index: 2;
+
+    right: 7%;
+    bottom: 38px;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.65);
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.introduction {
+    padding: 125px 9% 85px;
+}
+
+.intro-top {
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid rgba(255,255,255,0.16);
+    padding-top: 18px;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9299a5;
+}
+
+.intro-content {
+    margin-top: 80px;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: end;
+    gap: 80px;
+}
+
+.section-eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--blue-light);
+}
+
+.intro-heading h2 {
+    font-family: var(--font-display);
+    font-size: clamp(45px, 6vw, 78px);
+    font-weight: 400;
+    line-height: 1.12;
+
+    margin-top: 22px;
+}
+
+.intro-heading h2 em {
+    color: #9cabc0;
+}
+
+.intro-description {
+    max-width: 420px;
+    padding-bottom: 8px;
+
+    color: #aeb5bf;
+    font-size: 14px;
+    line-height: 2;
+    font-weight: 300;
+}
+
+
+/* =========================================
+   CITY GRID
+========================================= */
+
+.cities-section {
+    padding: 15px 7% 140px;
+}
+
+.cities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.city-card {
+    position: relative;
+    height: 430px;
+
+    display: block;
+    overflow: hidden;
+
+    background: #16202c;
+    isolation: isolate;
+}
+
+.city-card.city-large {
+    grid-column: span 2;
+    height: 610px;
+}
+
+.city-card img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 1s cubic-bezier(.2,.7,.2,1),
+        filter .8s ease;
+
+    filter: brightness(.83);
+}
+
+.city-card:hover img {
+    transform: scale(1.055);
+    filter: brightness(1);
+}
+
+.city-shade {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            0deg,
+            rgba(4,8,15,0.88) 0%,
+            rgba(4,8,15,0.35) 45%,
+            transparent 100%
+        );
+
+    transition: background .5s ease;
+}
+
+.city-card:hover .city-shade {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(4,8,15,0.91) 0%,
+            rgba(4,8,15,0.25) 55%,
+            rgba(4,8,15,0.04) 100%
+        );
+}
+
+.city-number {
+    position: absolute;
+    top: 28px;
+    left: 30px;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.85);
+}
+
+.city-info {
+    position: absolute;
+    left: 38px;
+    bottom: 38px;
+
+    z-index: 2;
+}
+
+.city-info > span {
+    display: block;
+
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #c3cedb;
+
+    margin-bottom: 12px;
+}
+
+.city-info h3 {
+    font-family: var(--font-display);
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+
+    transition: transform .4s ease;
+}
+
+.city-info p {
+    margin-top: 12px;
+
+    color: rgba(255,255,255,0.75);
+    font-size: 12px;
+    letter-spacing: .5px;
+    font-weight: 300;
+}
+
+.city-card:hover .city-info h3 {
+    transform: translateX(7px);
+}
+
+.city-arrow {
+    position: absolute;
+    right: 32px;
+    bottom: 39px;
+
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 50%;
+
+    font-size: 17px;
+
+    transition:
+        background .35s ease,
+        transform .35s ease,
+        border-color .35s ease;
+}
+
+.city-card:hover .city-arrow {
+    background: var(--blue);
+    border-color: var(--blue);
+    transform: rotate(45deg);
+}
+
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.closing-section {
+    position: relative;
+    overflow: hidden;
+
+    padding: 145px 8%;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(36,75,128,0.28),
+            transparent 65%
+        ),
+        #0b1421;
+
+    border-top: 1px solid rgba(255,255,255,0.09);
+}
+
+.closing-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--blue-light);
+}
+
+.closing-section h2 {
+    margin-top: 30px;
+
+    font-family: var(--font-display);
+    font-size: clamp(45px, 7vw, 90px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.closing-section h2 em {
+    color: #a7b6c8;
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+
+    margin-top: 45px;
+    padding: 17px 24px;
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    transition: .3s ease;
+}
+
+.back-button:hover {
+    background: var(--red);
+    border-color: var(--red);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    min-height: 100px;
+    padding: 25px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-brand {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer > span {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: #818a98;
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes heroReveal {
+    from {
+        opacity: .5;
+        transform: scale(1.08);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.02);
+    }
+}
+
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (min-width: 1500px) {
+
+    .cities-grid {
+        gap: 28px;
+    }
+
+    .city-card {
+        height: 490px;
+    }
+
+    .city-card.city-large {
+        height: 700px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .main-header {
+        padding: 0 5%;
+    }
+
+    .hero {
+        min-height: 680px;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .introduction {
+        padding: 100px 6% 65px;
+    }
+
+    .intro-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 55px;
+    }
+
+    .cities-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .city-card {
+        height: 350px;
+    }
+
+    .city-card.city-large {
+        height: 480px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .main-header {
+        height: 70px;
+    }
+
+    .brand {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .navigation a {
+        font-size: 9px;
+        letter-spacing: .5px;
+    }
+
+    .header-label {
+        display: none;
+    }
+
+    .hero {
+        height: 88svh;
+        min-height: 600px;
+    }
+
+    .hero-content {
+        margin-top: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(70px, 17vw, 100px);
+        letter-spacing: -3px;
+    }
+
+    .hero-eyebrow {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+        max-width: 320px;
+    }
+
+    .hero-bottom {
+        left: 5%;
+        right: 5%;
+        gap: 10px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .hero-line {
+        width: 25px;
+    }
+
+    .hero-index {
+        display: none;
+    }
+
+    .introduction {
+        padding: 85px 6% 55px;
+    }
+
+    .intro-top {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .intro-content {
+        margin-top: 45px;
+    }
+
+    .intro-heading h2 {
+        font-size: 48px;
+    }
+
+    .intro-description {
+        font-size: 12px;
+    }
+
+    .cities-section {
+        padding: 10px 5% 90px;
+    }
+
+    .cities-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .city-card,
+    .city-card.city-large {
+        grid-column: span 1;
+        height: 390px;
+    }
+
+    .city-info {
+        left: 23px;
+        bottom: 27px;
+    }
+
+    .city-info h3 {
+        font-size: 47px;
+    }
+
+    .city-number {
+        left: 23px;
+        top: 22px;
+    }
+
+    .city-arrow {
+        right: 20px;
+        bottom: 28px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .closing-section {
+        padding: 100px 6%;
+    }
+
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 30px 15px;
+        gap: 14px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
