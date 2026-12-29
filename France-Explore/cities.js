@@ -1,7 +1,7 @@
 
 /* =========================================
    FRANCE EXPLORE
-   CITIES INTERACTIONS
+   CITIES — INTERACTIONS
 ========================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -12,11 +12,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================
-       LANGUAGE SYSTEM — EN / FR
+       LANGUAGE — EN / FR
     ===================================== */
 
     const languageButtons = document.querySelectorAll(".language-btn");
-    const translatableElements = document.querySelectorAll("[data-en][data-fr]");
+    const translatableElements = document.querySelectorAll(
+        "[data-en][data-fr]"
+    );
 
     function changeLanguage(language) {
 
@@ -25,17 +27,15 @@ document.addEventListener("DOMContentLoaded", () => {
         document.documentElement.lang = language;
 
         translatableElements.forEach(element => {
-
             element.textContent = element.dataset[language];
-
         });
 
         languageButtons.forEach(button => {
 
-            const isActive = button.dataset.lang === language;
+            const active = button.dataset.lang === language;
 
-            button.classList.toggle("active", isActive);
-            button.setAttribute("aria-pressed", String(isActive));
+            button.classList.toggle("active", active);
+            button.setAttribute("aria-pressed", String(active));
 
         });
 
@@ -44,9 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
     languageButtons.forEach(button => {
 
         button.addEventListener("click", () => {
-
             changeLanguage(button.dataset.lang);
-
         });
 
     });
@@ -59,21 +57,15 @@ document.addEventListener("DOMContentLoaded", () => {
     ===================================== */
 
     const viewport = document.querySelector(".cities-viewport");
-    const track = document.querySelector(".cities-track");
-
     const previousButton = document.querySelector("[data-carousel-prev]");
     const nextButton = document.querySelector("[data-carousel-next]");
 
     const progressContainer = document.querySelector(".carousel-progress");
     const progressFill = document.querySelector(".carousel-progress-fill");
 
-    if (viewport && track) {
+    if (viewport) {
 
-        function getScrollStep() {
-
-            return viewport.clientWidth * 0.85;
-
-        }
+        const getScrollStep = () => viewport.clientWidth * 0.85;
 
         function updateCarousel() {
 
@@ -85,15 +77,11 @@ document.addEventListener("DOMContentLoaded", () => {
             const currentScroll = viewport.scrollLeft;
 
             if (previousButton) {
-
                 previousButton.disabled = currentScroll <= 2;
-
             }
 
             if (nextButton) {
-
                 nextButton.disabled = currentScroll >= maxScroll - 2;
-
             }
 
             if (progressContainer && progressFill) {
@@ -111,9 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         viewport.clientWidth / viewport.scrollWidth;
 
                     const thumbWidth = containerWidth * visibleRatio;
-
                     const maxTravel = containerWidth - thumbWidth;
-
                     const progress = currentScroll / maxScroll;
 
                     progressFill.style.width =
@@ -128,20 +114,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
-
         if (previousButton) {
 
             previousButton.addEventListener("click", () => {
 
                 viewport.scrollBy({
                     left: -getScrollStep(),
-                    behavior: reducedMotion ? "instant" : "smooth"
+                    behavior: reducedMotion ? "auto" : "smooth"
                 });
 
             });
 
         }
-
 
         if (nextButton) {
 
@@ -149,13 +133,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 viewport.scrollBy({
                     left: getScrollStep(),
-                    behavior: reducedMotion ? "instant" : "smooth"
+                    behavior: reducedMotion ? "auto" : "smooth"
                 });
 
             });
 
         }
-
 
         viewport.addEventListener("scroll", updateCarousel, {
             passive: true
@@ -166,58 +149,6 @@ document.addEventListener("DOMContentLoaded", () => {
         window.addEventListener("load", updateCarousel);
 
         updateCarousel();
-
-    }
-
-
-    /* =====================================
-       SCROLL REVEAL
-    ===================================== */
-
-    const revealElements = document.querySelectorAll(
-        ".intro-top, .intro-content, .cities-heading, .closing-section"
-    );
-
-    if (!reducedMotion && "IntersectionObserver" in window) {
-
-        revealElements.forEach(element => {
-
-            element.style.opacity = "0";
-            element.style.transform = "translateY(22px)";
-
-            element.style.transition =
-                "opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)";
-
-        });
-
-        const revealObserver = new IntersectionObserver(
-            (entries, observer) => {
-
-                entries.forEach(entry => {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.style.opacity = "1";
-                        entry.target.style.transform = "translateY(0)";
-
-                        observer.unobserve(entry.target);
-
-                    }
-
-                });
-
-            },
-            {
-                threshold: 0.12,
-                rootMargin: "0px 0px -25px 0px"
-            }
-        );
-
-        revealElements.forEach(element => {
-
-            revealObserver.observe(element);
-
-        });
 
     }
 
@@ -239,9 +170,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (scrollPosition < hero.offsetHeight) {
 
-            heroBackground.style.transform = reducedMotion
+            const movement = reducedMotion
                 ? "scale(1.02)"
-                : `scale(1.02) translateY(${scrollPosition * 0.12}px)`;
+                : `scale(1.02) translateY(${scrollPosition * 0.10}px)`;
+
+            heroBackground.style.transform = movement;
 
         }
 
@@ -249,7 +182,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    if (!reducedMotion) {
+    if (!reducedMotion && hero && heroBackground) {
 
         window.addEventListener("scroll", () => {
 
@@ -266,29 +199,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================
-       CITY CARD INTERACTIONS
-    ===================================== */
-
-    const cityCards = document.querySelectorAll(".city-card");
-
-    cityCards.forEach(card => {
-
-        card.addEventListener("mouseenter", () => {
-
-            card.classList.add("is-hovered");
-
-        });
-
-        card.addEventListener("mouseleave", () => {
-
-            card.classList.remove("is-hovered");
-
-        });
-
-    });
-
-
-    /* =====================================
        DISCOVER BUTTON
     ===================================== */
 
@@ -300,18 +210,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const destination = document.querySelector("#destinations");
 
-            if (destination) {
+            if (!destination) return;
 
-                event.preventDefault();
+            event.preventDefault();
 
-                destination.scrollIntoView({
-
-                    behavior: reducedMotion ? "auto" : "smooth",
-                    block: "start"
-
-                });
-
-            }
+            destination.scrollIntoView({
+                behavior: reducedMotion ? "auto" : "smooth",
+                block: "start"
+            });
 
         });
 
@@ -319,12 +225,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================
-       IMAGE LOADING
+       IMAGE OPTIMIZATION
     ===================================== */
 
-    const cityImages = document.querySelectorAll(".city-card img");
-
-    cityImages.forEach(image => {
+    document.querySelectorAll(".city-card img").forEach(image => {
 
         image.loading = "lazy";
         image.decoding = "async";
@@ -333,21 +237,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================
-       CURRENT YEAR
+       FOOTER YEAR
     ===================================== */
 
-    const footer = document.querySelector(".footer");
+    const footerText = document.querySelector(
+        ".footer span:last-child"
+    );
 
-    if (footer) {
+    if (footerText) {
 
-        const footerText = footer.querySelector("span:last-child");
-
-        if (footerText) {
-
-            footerText.textContent =
-                `© ${new Date().getFullYear()} FRANCE EXPLORE`;
-
-        }
+        footerText.textContent =
+            `© ${new Date().getFullYear()} FRANCE EXPLORE`;
 
     }
 
@@ -358,6 +258,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     updateHero();
 
-    console.log("France Explore — Cities initialized successfully.");
+    console.log("France Explore — Cities initialized.");
 
 });
