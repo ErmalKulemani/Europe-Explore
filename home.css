@@ -280,6 +280,12 @@ button {
     background-image: url('assets/images/norway-card.jpg');
 }
 
+/* FRANCE */
+
+.destination-france .destination-image {
+    background-image: url('assets/images/france-card.jpg');
+}
+
 /* CARD OVERLAY */
 
 .destination-card::after {
