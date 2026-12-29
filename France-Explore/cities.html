@@ -7,17 +7,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Discover the most beautiful destinations in France with France Explore.">
+        content="Discover 12 extraordinary French cities with France Explore.">
 
-    <title>Discover French Cities | France Explore</title>
-
-    <link rel="stylesheet" href="cities.css">
+    <title>French Cities | France Explore</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
+
+    <link rel="stylesheet" href="cities.css">
 </head>
 
 <body>
@@ -31,24 +31,45 @@
         </a>
 
         <nav class="navigation">
-            <a href="france.html" data-en="Home" data-fr="Accueil">Home</a>
-            <a href="cities.html" class="active"
-                data-en="Destinations" data-fr="Destinations">Destinations</a>
+            <a href="france.html"
+                data-en="Home"
+                data-fr="Accueil">
+                Home
+            </a>
+
+            <a href="cities.html"
+                class="active"
+                data-en="Destinations"
+                data-fr="Destinations">
+                Destinations
+            </a>
         </nav>
 
         <div class="header-right">
 
             <div class="language-switch">
-                <button class="language-btn active" data-lang="en">EN</button>
+                <button class="language-btn active"
+                    data-lang="en"
+                    aria-pressed="true">
+                    EN
+                </button>
+
                 <span>/</span>
-                <button class="language-btn" data-lang="fr">FR</button>
+
+                <button class="language-btn"
+                    data-lang="fr"
+                    aria-pressed="false">
+                    FR
+                </button>
             </div>
 
             <div class="header-label">
                 <span class="flag-blue"></span>
                 <span class="flag-white"></span>
                 <span class="flag-red"></span>
-                <span data-en="DISCOVER FRANCE" data-fr="DÉCOUVREZ LA FRANCE">
+
+                <span data-en="DISCOVER FRANCE"
+                    data-fr="DÉCOUVREZ LA FRANCE">
                     DISCOVER FRANCE
                 </span>
             </div>
@@ -76,7 +97,11 @@
                 </span>
 
                 <h1>
-                    <span data-en="Discover" data-fr="Découvrez">Discover</span><br>
+                    <span data-en="Discover"
+                        data-fr="Découvrez">
+                        Discover
+                    </span>
+                    <br>
                     <span class="hero-country">France.</span>
                 </h1>
 
@@ -88,93 +113,30 @@
                 </p>
 
                 <a href="#destinations" class="discover-button">
+
                     <span data-en="EXPLORE THE CITIES"
                         data-fr="EXPLORER LES VILLES">
                         EXPLORE THE CITIES
                     </span>
+
                     <span class="button-arrow">↓</span>
+
                 </a>
 
             </div>
 
-            <div class="hero-bottom">
-                <span data-en="12 DESTINATIONS" data-fr="12 DESTINATIONS">
-                    12 DESTINATIONS
-                </span>
-
-                <span class="hero-line"></span>
-
-                <span data-en="ONE EXTRAORDINARY COUNTRY"
-                    data-fr="UN PAYS EXTRAORDINAIRE">
-                    ONE EXTRAORDINARY COUNTRY
-                </span>
-            </div>
-
-            <div class="hero-index">FRANCE / 001</div>
-
         </section>
 
 
-        <!-- DESTINATIONS INTRO -->
+        <!-- CITIES -->
 
-        <section class="introduction" id="destinations">
-
-            <div class="intro-top">
-
-                <span data-en="01 — THE DESTINATIONS"
-                    data-fr="01 — LES DESTINATIONS">
-                    01 — THE DESTINATIONS
-                </span>
-
-                <span data-en="EXPLORE THE UNEXPECTED"
-                    data-fr="EXPLOREZ L'INATTENDU">
-                    EXPLORE THE UNEXPECTED
-                </span>
-
-            </div>
-
-            <div class="intro-content">
-
-                <div class="intro-heading">
-
-                    <span class="section-eyebrow"
-                        data-en="A JOURNEY THROUGH FRANCE"
-                        data-fr="UN VOYAGE À TRAVERS LA FRANCE">
-                        A JOURNEY THROUGH FRANCE
-                    </span>
-
-                    <h2>
-                        <span data-en="Twelve cities."
-                            data-fr="Douze villes.">Twelve cities.</span><br>
-                        <em data-en="Infinite stories."
-                            data-fr="Des histoires infinies.">Infinite stories.</em>
-                    </h2>
-
-                </div>
-
-                <p class="intro-description"
-                    data-en="Every city reveals a different side of France. Discover remarkable architecture, unforgettable coastlines, historic streets and places that deserve to be experienced."
-                    data-fr="Chaque ville révèle un visage différent de la France. Découvrez une architecture remarquable, des côtes inoubliables, des rues historiques et des lieux qui méritent d'être explorés.">
-                    Every city reveals a different side of France.
-                    Discover remarkable architecture, unforgettable
-                    coastlines, historic streets and places that
-                    deserve to be experienced.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- CITY CAROUSEL -->
-
-        <section class="cities-section">
+        <section class="cities-section" id="destinations">
 
             <div class="cities-heading">
 
-                <span data-en="THE COLLECTION — 12 CITIES"
-                    data-fr="LA COLLECTION — 12 VILLES">
-                    THE COLLECTION — 12 CITIES
+                <span data-en="12 CITIES — ONE COUNTRY"
+                    data-fr="12 VILLES — UN PAYS">
+                    12 CITIES — ONE COUNTRY
                 </span>
 
                 <div class="carousel-controls">
@@ -207,22 +169,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/paris-destination.jpg"
-                            alt="Paris">
+                            alt="Paris"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
 
                         <span class="city-number">01 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="THE CITY OF LIGHT"
                                 data-fr="LA VILLE LUMIÈRE">
                                 THE CITY OF LIGHT
                             </span>
+
                             <h3>Paris</h3>
+
                             <p data-en="Elegance without an end."
                                 data-fr="Une élégance intemporelle.">
                                 Elegance without an end.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -236,21 +203,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/lyon-destination.jpg"
-                            alt="Lyon">
+                            alt="Lyon"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">02 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="HISTORIC ELEGANCE"
                                 data-fr="ÉLÉGANCE HISTORIQUE">
                                 HISTORIC ELEGANCE
                             </span>
+
                             <h3>Lyon</h3>
+
                             <p data-en="Where history meets modern life."
                                 data-fr="Là où l'histoire rencontre la modernité.">
                                 Where history meets modern life.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -264,21 +237,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/marseille-destination.jpg"
-                            alt="Marseille">
+                            alt="Marseille"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">03 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="MEDITERRANEAN SOUL"
                                 data-fr="ÂME MÉDITERRANÉENNE">
                                 MEDITERRANEAN SOUL
                             </span>
+
                             <h3>Marseille</h3>
+
                             <p data-en="A city shaped by the sea."
                                 data-fr="Une ville façonnée par la mer.">
                                 A city shaped by the sea.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -292,21 +271,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/nice-destination.jpg"
-                            alt="Nice">
+                            alt="Nice"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">04 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="FRENCH RIVIERA"
                                 data-fr="CÔTE D'AZUR">
                                 FRENCH RIVIERA
                             </span>
+
                             <h3>Nice</h3>
+
                             <p data-en="The Mediterranean in colour."
                                 data-fr="La Méditerranée en couleurs.">
                                 The Mediterranean in colour.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -320,21 +305,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/bordeaux-destination.jpg"
-                            alt="Bordeaux">
+                            alt="Bordeaux"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">05 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="TIMELESS CHARACTER"
                                 data-fr="CHARME INTEMPOREL">
                                 TIMELESS CHARACTER
                             </span>
+
                             <h3>Bordeaux</h3>
+
                             <p data-en="Architecture and refinement."
                                 data-fr="Architecture et raffinement.">
                                 Architecture and refinement.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -348,21 +339,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/toulouse-destination.jpg"
-                            alt="Toulouse">
+                            alt="Toulouse"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">06 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="THE PINK CITY"
                                 data-fr="LA VILLE ROSE">
                                 THE PINK CITY
                             </span>
+
                             <h3>Toulouse</h3>
+
                             <p data-en="Warm colours, vibrant spirit."
                                 data-fr="Des couleurs chaudes, un esprit vibrant.">
                                 Warm colours, vibrant spirit.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -376,21 +373,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/strasbourg-destination.jpg"
-                            alt="Strasbourg">
+                            alt="Strasbourg"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">07 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="EUROPEAN HERITAGE"
                                 data-fr="PATRIMOINE EUROPÉEN">
                                 EUROPEAN HERITAGE
                             </span>
+
                             <h3>Strasbourg</h3>
+
                             <p data-en="A story between two cultures."
                                 data-fr="Une histoire entre deux cultures.">
                                 A story between two cultures.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -404,21 +407,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/lille-destination.jpg"
-                            alt="Lille">
+                            alt="Lille"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">08 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="NORTHERN CHARM"
                                 data-fr="CHARME DU NORD">
                                 NORTHERN CHARM
                             </span>
+
                             <h3>Lille</h3>
+
                             <p data-en="Character in every corner."
                                 data-fr="Du caractère à chaque coin de rue.">
                                 Character in every corner.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -432,21 +441,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/nantes-destination.jpg"
-                            alt="Nantes">
+                            alt="Nantes"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">09 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="CREATIVE SPIRIT"
                                 data-fr="ESPRIT CRÉATIF">
                                 CREATIVE SPIRIT
                             </span>
+
                             <h3>Nantes</h3>
+
                             <p data-en="Tradition meets imagination."
                                 data-fr="La tradition rencontre l'imagination.">
                                 Tradition meets imagination.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -460,21 +475,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/montpellier-destination.jpg"
-                            alt="Montpellier">
+                            alt="Montpellier"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">10 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="SOUTHERN LIGHT"
                                 data-fr="LUMIÈRE DU SUD">
                                 SOUTHERN LIGHT
                             </span>
+
                             <h3>Montpellier</h3>
+
                             <p data-en="Sunshine and Mediterranean life."
                                 data-fr="Soleil et art de vivre méditerranéen.">
                                 Sunshine and Mediterranean life.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -488,21 +509,27 @@
                         class="city-card">
 
                         <img src="../assets/images/France/biarritz-destination.jpg"
-                            alt="Biarritz">
+                            alt="Biarritz"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">11 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="ATLANTIC ESCAPE"
                                 data-fr="ÉVASION ATLANTIQUE">
                                 ATLANTIC ESCAPE
                             </span>
+
                             <h3>Biarritz</h3>
+
                             <p data-en="Where the ocean takes the stage."
                                 data-fr="Là où l'océan est à l'honneur.">
                                 Where the ocean takes the stage.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
@@ -516,67 +543,41 @@
                         class="city-card">
 
                         <img src="../assets/images/France/annecy-destination.jpg"
-                            alt="Annecy">
+                            alt="Annecy"
+                            loading="lazy">
 
                         <div class="city-shade"></div>
+
                         <span class="city-number">12 / FR</span>
 
                         <div class="city-info">
+
                             <span data-en="ALPINE SERENITY"
                                 data-fr="SÉRÉNITÉ ALPINE">
                                 ALPINE SERENITY
                             </span>
+
                             <h3>Annecy</h3>
+
                             <p data-en="A fairytale beside the mountains."
                                 data-fr="Un conte de fées au pied des montagnes.">
                                 A fairytale beside the mountains.
                             </p>
+
                         </div>
 
                         <span class="city-arrow">↗</span>
 
                     </a>
 
-
                 </div>
 
             </div>
 
+
             <div class="carousel-progress">
                 <span class="carousel-progress-fill"></span>
             </div>
-
-        </section>
-
-
-        <!-- CLOSING -->
-
-        <section class="closing-section">
-
-            <span class="closing-eyebrow"
-                data-en="YOUR FRENCH JOURNEY STARTS HERE"
-                data-fr="VOTRE VOYAGE EN FRANCE COMMENCE ICI">
-                YOUR FRENCH JOURNEY STARTS HERE
-            </span>
-
-            <h2>
-                <span data-en="France is waiting"
-                    data-fr="La France vous attend">
-                    France is waiting
-                </span><br>
-                <em data-en="to be discovered."
-                    data-fr="à être découverte.">
-                    to be discovered.
-                </em>
-            </h2>
-
-            <a href="france.html" class="back-button">
-                <span data-en="RETURN TO FRANCE EXPLORE"
-                    data-fr="RETOUR À FRANCE EXPLORE">
-                    RETURN TO FRANCE EXPLORE
-                </span>
-                <span>↗</span>
-            </a>
 
         </section>
 
